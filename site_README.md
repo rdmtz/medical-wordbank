@@ -5,25 +5,24 @@ free, open medical vocabulary (~44.7k specialty terms) you upload into **Wispr
 Flow's** Dictionary so speech-to-text stops mangling clinical words. Live at
 **https://staghorn.ai/treasure/medical-wordbank-for-wispr/**.
 
-Like POPper it has its own brand, not the main Staghorn green (built from a Claude
-Design handoff). No backend, no build step, no framework, no tracking — HTML +
-inline CSS + a little vanilla JS (the word shuffler and the specialty picker).
-Google Fonts is the only external dependency.
+Its own brand (built from a Claude Design handoff), no backend, no build step, no
+framework, no tracking — HTML + inline CSS + a little vanilla JS (the word
+shuffler and the specialty picker). Google Fonts is the only external dependency.
+
+This is an **independent project**. It shares exactly one thing with Staghorn:
+the domain it is served on. Source, pipeline, licence and deploy all live in
+**https://github.com/rdmtz/medical-wordbank**.
 
 ## ⚠️ This folder is GENERATED — do not hand-edit it
 
-Everything here is emitted by the pipeline in a **separate repo**:
-
-> **https://github.com/rdmtz/medical-wordbank** → `pipeline/build_site.py`
-
-`index.html`, `packs/`, `master/` and `assets/` are all build output. Editing them
-here works until the next build, which silently overwrites your change. To change
-the page, edit the generator and re-run it:
+`index.html`, `packs/`, `master/` and `assets/` are all build output from
+`pipeline/build_site.py`. Editing them works until the next build, which silently
+overwrites your change. To change the page, edit the generator and re-run it — or
+just `./deploy`, which rebuilds, gates and publishes in one step:
 
 ```sh
-cd ~/projects/medical-wordbank
-python3 pipeline/build_site.py                       # regenerates site/
-rsync -a --delete site/ ~/projects/staghorn.ai/treasure/medical-wordbank-for-wispr/
+python3 pipeline/build_site.py   # regenerates this folder
+./deploy                         # rebuild + sanity-gate + publish
 ```
 
 The page's specialty list, filenames, term counts and hero stats are **injected

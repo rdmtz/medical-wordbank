@@ -1,0 +1,49 @@
+#!/usr/bin/env bash
+#
+# deploy — publish Dr. M's Super Duper Medical Wordbank to the live site.
+#
+# Run  ./deploy  from the project folder. It:
+#   1. regenerates site/ from the current data (so the page can never ship
+#      counts that disagree with the files it links to),
+#   2. sanity-gates the build (refuses to publish a broken/empty page),
+#   3. rsyncs site/ straight to the server.
+#
+# This project is INDEPENDENT of the staghorn.ai repo. It shares exactly one
+# thing with Staghorn: the domain. The page is served out of Staghorn's nginx
+# docroot, so the deploy target path lives under /docker/staghorn/ — that path
+# is the whole of the coupling. Nothing here reads or writes the staghorn.ai
+# repo, and staghorn.ai holds none of this project's files.
+#
+# See DEPLOY.md for the details and the failure modes.
+
+set -euo pipefail
+cd "$(dirname "$0")"
+
+REMOTE="root@31.97.13.197"
+# The live docroot is shared with Staghorn's own site and with POPper. We only
+# ever write our own subdirectory.
+DOCROOT="/docker/staghorn/site/treasure/medical-wordbank-for-wispr/"
+
+echo "· rebuilding site/ from current data"
+python3 pipeline/build_site.py
+
+# --- sanity gate: never publish a broken page -------------------------------
+if ! grep -q "Super Duper" site/index.html; then
+  echo "✗ site/index.html looks wrong (title missing) — refusing to publish." >&2
+  exit 1
+fi
+PACKS=$(find site/packs -name '*.csv' | wc -l | tr -d ' ')
+if [ "$PACKS" -lt 50 ]; then
+  echo "✗ only $PACKS pack files in site/packs — refusing to publish." >&2
+  echo "  Run pipeline/build_master.py && pipeline/build_packs.py first." >&2
+  exit 1
+fi
+echo "· gate passed ($PACKS packs)"
+
+# --- publish ----------------------------------------------------------------
+# --delete IS correct here: we own this directory exclusively, and stale packs
+# from an older build must not linger. It is scoped to our own subdirectory, so
+# it can never touch Staghorn's homepage or POPper.
+rsync -av --delete site/ "$REMOTE:$DOCROOT"
+
+echo "✓ live at https://staghorn.ai/treasure/medical-wordbank-for-wispr/"
