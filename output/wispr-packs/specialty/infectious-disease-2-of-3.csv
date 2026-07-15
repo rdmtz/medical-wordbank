@@ -1,25 +1,3 @@
-Photobacterium
-Phyllachorales
-Pichinde virus
-Picobirnavirus
-Picornavirales
-Picornaviridae
-Planctomycetes
-Planococcaceae
-Plum Pox Virus
-Polydnaviridae
-Polymenophorea
-Polyomaviridae
-Prochlorothrix
-Propionigenium
-Proteobacteria
-Pseudonocardia
-Rat-Bite Fever
-Rauscher Virus
-Rhinosinusitis
-Rhizobium etli
-Rhodocyclaceae
-Rhodomicrobium
 Rhodospirillum
 Rickettsiaceae
 Scopulariopsis
@@ -60,7 +38,6 @@ Chromobacterium
 Chytridiomycota
 Closteroviridae
 Corynebacterium
-Cross Infection
 Cryptosporidium
 Cytomegalovirus
 Dehalococcoides
@@ -76,7 +53,6 @@ Enterococcaceae
 Ephemeral Fever
 Exiguobacterium
 Fascioloidiasis
-Focal Infection
 Gallionellaceae
 Gammaretrovirus
 Gingival Pocket
@@ -139,9 +115,7 @@ Uukuniemi virus
 Veillonellaceae
 Verrucomicrobia
 Vibrio cholerae
-West Nile Fever
 West Nile virus
-Wound Infection
 Yersinia pestis
 Acetobacteraceae
 Actinobacillosis
@@ -306,7 +280,6 @@ Metastrongyloidea
 Mycoplasma dispar
 Neisseria cinerea
 Neurospora crassa
-Newcastle Disease
 Nitrosomonadaceae
 Oligohymenophorea
 Orthohepadnavirus
@@ -321,7 +294,6 @@ Pseudomonas fragi
 Purpura Fulminans
 Rhizobium tropici
 Rhodospirillaceae
-Rift Valley Fever
 Saccharomycetales
 Saccharopolyspora
 Shigella flexneri
@@ -380,6 +352,7 @@ Heartwater Disease
 Helicobacter felis
 HIV Seropositivity
 Hydrogenophilaceae
+Influenza in Birds
 Klebsiella oxytoca
 Lacticaseibacillus
 Lactococcus lactis
@@ -437,12 +410,10 @@ Borna disease virus
 Brucella melitensis
 Burkholderia mallei
 Campylobacter fetus
-Cat-Scratch Disease
 Chlamydia muridarum
 Chromoblastomycosis
 Clonorchis sinensis
 Clostridium tertium
-Colorado Tick Fever
 Cryptococcus gattii
 Cupriavidus necator
 Delftia acidovorans
@@ -503,7 +474,6 @@ Trichostrongyloidea
 Zoster Sine Herpete
 Actinomyces viscosus
 Aeromonas hydrophila
-AIDS-Related Complex
 Alcaligenes faecalis
 Alfalfa mosaic virus
 Ascaris lumbricoides
@@ -534,11 +504,9 @@ Escherichia coli K12
 Feline Panleukopenia
 Haemophilus parasuis
 Herpes Zoster Oticus
-HIV Wasting Syndrome
 Hymenolepis diminuta
 Keratoconjunctivitis
 Kinetofragminophorea
-Laboratory Infection
 Lambdapapillomavirus
 Maus Elberfeld virus
 Megasphaera elsdenii
@@ -551,7 +519,6 @@ Mycoplasma hyorhinis
 Mycoplasma penetrans
 Neuroschistosomiasis
 Paenibacillus larvae
-Persistent Infection
 Pfiesteria piscicida
 Planococcus Bacteria
 Plasmodium cynomolgi
@@ -559,7 +526,6 @@ Pneumocystis carinii
 Propionibacteriaceae
 Pseudomonas stutzeri
 Pseudomonas syringae
-Screw Worm Infection
 Semliki forest virus
 Shigella dysenteriae
 Sinorhizobium fredii
@@ -570,7 +536,6 @@ Streptomyces rimosus
 Tannerella forsythia
 Thermus thermophilus
 Tobacco Mosaic Virus
-Tuberculosis Disease
 Vesicular Stomatitis
 Vibrio alginolyticus
 Wuchereria bancrofti
@@ -578,7 +543,6 @@ Zika Virus Infection
 Acanthocheilonemiasis
 Actinobacillus equuli
 Aeromonas salmonicida
-AIDS Dementia Complex
 Aleutian Mink Disease
 Aspergillus fumigatus
 Aspergillus ochraceus
@@ -621,7 +585,6 @@ Mycoplasma fermentans
 Mycoplasma genitalium
 Mycoplasma pneumoniae
 Mycoplasma salivarium
-Nairobi Sheep Disease
 Neisseria gonorrhoeae
 Neocallimastigomycota
 Nitrosomonas europaea
@@ -650,7 +613,6 @@ Viridans Streptococci
 Acanthamoeba Keratitis
 Acholeplasma laidlawii
 Actinobacillus seminis
-African Horse Sickness
 Aggregatibacter segnis
 Aliivibrio salmonicida
 Azospirillum lipoferum
@@ -667,7 +629,6 @@ Cryptosporidium parvum
 Desulfovibrio vulgaris
 Ectothiorhodospiraceae
 Enterobacter aerogenes
-Foot-and-Mouth Disease
 Francisella tularensis
 Gram-Negative Bacteria
 Gram-Positive Bacteria
@@ -814,7 +775,6 @@ Streptococcus agalactiae
 Streptococcus pneumoniae
 Streptococcus salivarius
 Sulfur-Reducing Bacteria
-Surgical Wound Infection
 Taylorella equigenitalis
 Thiocapsa roseopersicina
 Acute Retroviral Syndrome
@@ -877,7 +837,6 @@ Peste-des-Petits-Ruminants
 Porphyromonas endodontalis
 Post-Lyme Disease Syndrome
 Postpoliomyelitis Syndrome
-Ross River Virus Infection
 Sandfly fever Naples virus
 Schistosomiasis haematobia
 Staphylococcus epidermidis
@@ -923,7 +882,6 @@ Clostridium botulinum type D
 Clostridium botulinum type E
 Clostridium botulinum type F
 Clostridium botulinum type G
-Community-Acquired Pneumonia
 Faecalibacterium prausnitzii
 Foot-and-Mouth Disease Virus
 Friend murine leukemia virus
@@ -939,8 +897,6 @@ Lymphocytic Choriomeningitis
 Methylophilus methylotrophus
 Moloney murine sarcoma virus
 Paraclostridium bifermentans
-Post-Acute COVID-19 Syndrome
-Rocky Mountain Spotted Fever
 Staphylococcus saprophyticus
 Stenotrophomonas maltophilia
 Vesicular Exanthema of Swine
@@ -972,7 +928,6 @@ Uropathogenic Escherichia coli
 Actinobacillus pleuropneumoniae
 Epidermodysplasia Verruciformis
 Gram-Positive Asporogenous Rods
-Healthcare-Associated Pneumonia
 Infectious bursal disease virus
 Porcine epidemic diarrhea virus
 Porcine Respiratory Coronavirus
@@ -993,8 +948,53 @@ Bifidobacterium pseudocatenulatum
 Ectothiorhodospira shaposhnikovii
 Enteropathogenic Escherichia coli
 Infectious Bovine Rhinotracheitis
-Severe Acute Respiratory Syndrome
 Spotted Fever Group Rickettsiosis
 Trager duck spleen necrosis virus
 Acquired Immunodeficiency Syndrome
 Bovine Respiratory Disease Complex
+Corynebacterium pseudotuberculosis
+Enterohemorrhagic Escherichia coli
+Lymphocytic choriomeningitis virus
+Poult Enteritis Mortality Syndrome
+Vesicular exanthema of swine virus
+Vesicular stomatitis Indiana virus
+Subacute Sclerosing Panencephalitis
+Transmissible gastroenteritis virus
+Central Nervous System Helminthiasis
+Gram-Negative Aerobic Rods and Cocci
+Gram-Positive Endospore-Forming Rods
+Infectious pancreatic necrosis virus
+Staphylococcal Scalded Skin Syndrome
+Aggregatibacter actinomycetemcomitans
+Bovine Virus Diarrhea-Mucosal Disease
+Hemorrhagic Fever with Renal Syndrome
+HIV-Associated Lipodystrophy Syndrome
+Lactate dehydrogenase-elevating virus
+Leptospira interrogans serovar pomona
+Vesicular stomatitis New Jersey virus
+Gerstmann-Straussler-Scheinker Disease
+Yersinia pseudotuberculosis Infections
+Carbapenem-Resistant Enterobacteriaceae
+Infectious hematopoietic necrosis virus
+Leptospira interrogans serovar canicola
+Central Nervous System Fungal Infections
+Gram-Negative Chemolithotrophic Bacteria
+Gram-Positive Endospore-Forming Bacteria
+Leptospira interrogans serovar australis
+Feline Acquired Immunodeficiency Syndrome
+Leptospira interrogans serovar autumnalis
+Leptospira interrogans serovar hebdomadis
+Murine Acquired Immunodeficiency Syndrome
+Simian Acquired Immunodeficiency Syndrome
+Bifidobacterium longum subspecies infantis
+Gram-Negative Facultatively Anaerobic Rods
+Vancomycin-Resistant Staphylococcus aureus
+Central Nervous System Parasitic Infections
+Central Nervous System Protozoal Infections
+Extraintestinal Pathogenic Escherichia coli
+Methicillin-Resistant Staphylococcus aureus
+Mycobacterium avium subsp. paratuberculosis
+Severe Fever with Thrombocytopenia Syndrome
+Middle East Respiratory Syndrome Coronavirus
+Mycobacterium avium-intracellulare Infection
+Porcine Reproductive and Respiratory Syndrome

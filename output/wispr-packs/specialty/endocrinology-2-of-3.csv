@@ -1,140 +1,13 @@
-Glycogenosis 3
-Glycogenosis 4
-Glycogenosis 5
-Glycogenosis 6
-Glycogenosis 7
-Glycogenosis 8
-GPD Deficiency
-Graefe Disease
-Granulosa Cell
-Hemochromatose
-Hepatic Stupor
-Hurler Disease
-Hypercorticism
-Hyperhydration
-Hyperlysinemia
-Hypernutrition
-Hypoadrenalism
-Hypoascorbemia
-Hypopotassemia
-I-Cell Disease
-I2S Deficiency
-Infant Obesity
-Intersexuality
-Kaposi Disease
-Kearn Syndrome
-LAL Deficiency
-Laron Dwarfism
-Lebers Disease
-Leigh Syndrome
-Leighs Disease
-Lobus Anterior
-Lobus Nervosus
-Luft's Disease
-Lynch Syndrome
-Madelungs Neck
-Malnourishment
-Menkes Disease
-Morbid Obesity
-Nodular Goiter
-Omenn Syndrome
-OTC Deficiency
-Ovarian Cancer
-Ovary Neoplasm
-PAH Deficiency
-PCC Deficiency
-PDH Deficiency
-Pompes Disease
-POR Deficiency
-Rotor Syndrome
-Royer Syndrome
-Severe Obesity
-Sialolipidosis
-Swyer Syndrome
-Taruis Disease
-Tat Deficiency
-Testotoxicosis
-Thesaurismosis
-Thyroid Cancer
-TSH Deficiency
-Undernutrition
-UPS Deficiency
-WAGR Complices
-Acute Porphyria
-ACY2 Deficiency
-Addisons Anemia
-Adenohypophyses
-Adenohypophysis
-Adnexal Torsion
-AIRE Deficiency
-Amylopectinosis
-Anders Syndrome
-Antopol Disease
-ARG1 Deficiency
-Arrhenoblastoma
-ARSA Deficiency
-ARSB Deficiency
-ASPA Deficiency
-Bartter Disease
-Basedow Disease
-BCKD Deficiency
-beta-Cell Tumor
-Bronze Diabetes
-Cancer of Ovary
-Central Obesity
-Charcot Disease
-Chromaffin Cell
-Citrullinemia 1
-Cystine Disease
-Dercums Disease
-DHPR Deficiency
-DHTR Deficiency
-Ectopic Thyroid
-Endocrine Gland
-Enzootic Ataxia
-ETFA Deficiency
-ETFB Deficiency
-Fabry's Disease
-Farbers Disease
-Folling Disease
-G6PD Deficiency
-GALC Deficiency
-GALE Deficiency
-GALK Deficiency
-GALT Deficiency
-Gbe1 Deficiency
-Gehrigs Disease
-Gierkes Disease
-GLB1 Deficiency
-Glycogenosis IV
-Glycogenosis VI
-Gouty Arthritis
-Graves' Disease
-Gunther Disease
-GUSB Deficiency
-HexA Deficiency
-HLCS Deficiency
-Hunter Syndrome
-Hurler Syndrome
-Hyperadrenalism
-Hyperpotassemia
-Hypocatalasemia
-Hypochlorhydria
-Kaposis Disease
-Kearns Syndrome
-Krabbes Disease
 Lactic Acidosis
 LCAT Deficiency
 Leber's Disease
 LIPA Deficiency
 LIPD Deficiency
 Lipoma Dolorosa
-Low T3 Syndrome
 Madelung's Neck
 Medial Eminence
 Meig's Syndrome
 Meigs' Syndrome
-MEN-2A Syndrome
 Menkea Syndrome
 Menkes Syndrome
 Menkes' Disease
@@ -170,29 +43,24 @@ Sipple Syndrome
 Tarui's Disease
 Testis Neoplasm
 Thyroid Adenoma
-Thyroid Disease
-Type 1 Diabetes
-Type 2 Diabetes
+Thyroid Cancers
 UROS Deficiency
 Vipoma Syndrome
 Wermer Syndrome
 Wilsons Disease
 Wolmans Disease
-XX Sex Reversal
 Achylia Gastrica
 Addison's Anemia
 Addisons Disease
 Adrenal Neoplasm
 ALDOB Deficiency
 Alloxan Diabetes
-alpha-Cell Tumor
 Ander's Syndrome
 Andersen Disease
 Argentaffin Cell
 Atretic Follicle
 Bartters Disease
 Basedows Disease
-Bloom's Syndrome
 Cancer of Testis
 Classic Type RTA
 CPS 1 Deficiency
@@ -207,7 +75,6 @@ ETFDH Deficiency
 FALDH Deficiency
 Fanconi's Anemia
 Farber's Disease
-Fish-Eye Disease
 Fukuhara Disease
 G Gangliosidosis
 Galactosemia III
@@ -227,8 +94,6 @@ Haemochromatosis
 Hartnup Disorder
 Hashimoto Struma
 HGPRT Deficiency
-High T4 Syndrome
-Hunters Syndrome
 Hurler's Disease
 Hypercortisolism
 Hyperinsulinemia
@@ -240,12 +105,10 @@ Kearns' Syndrome
 Krabbe's Disease
 LCATA Deficiency
 Liquor Folliculi
-Low Bone Density
-Lynch Syndrome I
 Madelung Disease
-Maternal Obesity
 Mcardle Syndrome
 McArdles Disease
+MEN-2A Syndromes
 Morquio Syndrome
 Morquios Disease
 Mucolipidosis II
@@ -267,7 +130,6 @@ Renal Glucosuria
 Renal Glycosuria
 Royer's Syndrome
 RSH-SLO Syndrome
-Schmidt Syndrome
 Sexual Precocity
 Simmonds Disease
 Takahara Disease
@@ -282,20 +144,18 @@ Werners Syndrome
 Wernicke Disease
 Whipples Disease
 Wolman's Disease
-XX Male Syndrome
+XX Sex Reversals
 a-Synucleinopathy
-Abdominal Obesity
 Addison's Disease
 Andersens Disease
 Bartter's Disease
 Bartters Syndrome
 Basedow's Disease
 beta-Cell Adenoma
+Bloom's Syndromes
 Bronzed Cirrhosis
 Brunzell Syndrome
-Cancer of Thyroid
 Cerebral Beriberi
-Childhood Obesity
 Cushing's Disease
 Cystine Diatheses
 Cystine Diathesis
@@ -310,7 +170,6 @@ Folling's Disease
 Fukuhara Syndrome
 Gaucher's Disease
 Genital Ambiguity
-Gilbert's Disease
 Gilberts Syndrome
 GM2 Gangliosidose
 Graafian Follicle
@@ -318,15 +177,13 @@ Gradient Type RTA
 Gunther's Disease
 Gut Secretin Cell
 Hepatic Porphyria
-Hunter's Syndrome
+High T4 Syndromes
 Hyperphosphaturia
 Hypophyseal Stalk
 Hypophysial Dwarf
-Infant Overweight
 Infantile Obesity
 Infundibular Stem
 Intestinal L Cell
-Island Cell Tumor
 Langerhans Islets
 Large Luteal Cell
 LH-Producing Cell
@@ -335,7 +192,6 @@ Limit Dextrinosis
 Macroprolactinoma
 Madelungs Disease
 McArdle's Disease
-Metabolic Disease
 Metabolic Ketosis
 Mevalonicaciduria
 Microprolactinoma
@@ -382,25 +238,23 @@ Theca-Luteal cell
 Theca-Lutein Cell
 Thyroid Carcinoma
 Thyrotoxic Crisis
-Type 1.5 Diabetes
 Vaginal Hydrocele
+Wasting Syndromes
 Werner's Syndrome
 Wernicke Syndrome
 Westphall Disease
+XX Male Syndromes
 Zellweger Disease
 Acidemia Propionic
-Adolescent Obesity
 Alexanders Disease
 alpha-Cell Adenoma
 Andersen's Disease
 Argentaffin System
-Broad Beta Disease
 Cancer of Pancreas
 Child Malnutrition
 Chromaffin Granule
 CPEO with Myopathy
 Cutaneous Albinism
-Deficiency Disease
 Diabetic Neuralgia
 Dyslipoproteinemia
 Endocrine Pancreas
@@ -413,10 +267,8 @@ Fucosidosis Type I
 Gangliosidoses GM2
 Gangliosidosis GM1
 Gastric delta Cell
-Gilbert's Syndrome
 Gluten Enteropathy
 GM1 Gangliosidosis
-Graves Eye Disease
 Graves Orbitopathy
 Greenfield Disease
 Gut Endocrine Cell
@@ -438,7 +290,6 @@ Kjer Optic Atrophy
 Lactotroph Adenoma
 Langerhans Islands
 Lou Gehrig Disease
-Louis-Bar Syndrome
 Madelung's Disease
 Metabolic Acidosis
 Mevalonic Aciduria
@@ -449,7 +300,6 @@ Morquio Syndrome A
 Morquio Syndrome B
 Morquio's Syndrome
 Mucolipidosis IIIa
-Nutrition Disorder
 Pancreatic Cholera
 Pancreatic PP Cell
 Parathyroid Cancer
@@ -462,7 +312,6 @@ Porphyrin Disorder
 Propionic Aciduria
 Reye-Like Syndrome
 Sandhoff's Disease
-Schmidt's Syndrome
 Sclerocystic Ovary
 Sex Chromosome DSD
 Sheehan's Syndrome
@@ -485,7 +334,6 @@ Adrenal Fasciculata
 Adrenal Glomerulosa
 Adrenal Reticularis
 Adult Reye Syndrome
-Alexander's Disease
 Ambiguous Genitalia
 Arginase Deficiency
 Autoimmune Diabetes
@@ -506,12 +354,10 @@ Gestational Luteoma
 Glucocerebrosidosis
 Hashimoto's Disease
 Hashimotos Syndrome
-HIV Wasting Disease
 Hyperprolactinaemia
 Hypolipoproteinemia
 Hypophysis Cerebrus
 Infant Malnutrition
-Insulin Sensitivity
 Kallmann Syndrome 1
 Kallmann Syndrome 2
 Kallmann Syndrome 3
@@ -524,6 +370,7 @@ Lipase D Deficiency
 Lou-Gehrigs Disease
 Megaconial Myopathy
 Mendenhall Syndrome
+Metabolic Syndromes
 Ovary Brenner Tumor
 Pancreatic Neoplasm
 Parathyroid Adenoma
@@ -542,7 +389,6 @@ Somatotroph Adenoma
 Steely Hair Disease
 Sulfatide Lipidosis
 Testicular Neoplasm
-Thyroid Eye Disease
 Total Lipodystrophy
 Type II Tyrosinemia
 Urea Cycle Disorder
@@ -560,14 +406,12 @@ Benign Brenner Tumor
 Biopterin Deficiency
 Cancer of the Testes
 Cancer of the Testis
-Childhood Overweight
 Citrullinemia Type 1
 Classic Galactosemia
 Corticotroph Adenoma
 Defect of Cystinosin
 Deficient DNA Repair
 Dihydropyrimidinuria
-Elevated Cholesterol
 Enteroendocrine Cell
 Familial Amyloidosis
 Familial Pyrimidemia
@@ -603,17 +447,12 @@ Lipomatosis Dolorosa
 Lou Gehrig's Disease
 Lowe-Bickel Syndrome
 Luteoma of Pregnancy
-Metabolic Syndrome X
-Metabolic X Syndrome
 Milk-Alkali Syndrome
 Mitochondrial Defect
 Monckeberg Sclerosis
 Mucolipidosis Type 1
 Mucolipidosis Type I
 Mönckeberg Sclerosis
-Nutritional Disorder
-Obesity in Childhood
-Obesity in Pregnancy
 Optic Atrophy Type 1
 Organ of Zuckerkandl
 Organum Subfornicale
@@ -640,34 +479,27 @@ Type I Citrullinemia
 Type I Mucolipidosis
 Type III Tyrosinemia
 Type IV Glycogenosis
-Vitamin C Deficiency
 von Gierke's Disease
 Zellweger's Syndrome
-Adolescent Overweight
 Adrenal Cortex Cancer
 Adrenal Gland Disease
 Adrenocortical Cancer
 Adult Reye's Syndrome
-Age-Related Bone Loss
-AIDS Wasting Syndrome
 Aldolase B Deficiency
 alpha-LCAT Deficiency
 alpha-Synucleinopathy
 Angiokeratoma Diffuse
-B6 Vitamin Deficiency
 Berardinelli Syndrome
 Burger-Grutz Syndrome
 Cancer of Parathyroid
-Cancer of the Thyroid
 Ceramidase Deficiency
 Classic Citrullinemia
-Complex IV Deficiency
 Debrancher Deficiency
 Decum-Vitaut Syndrome
 Diabetes Complication
 Diabetic Complication
 Diffuse Angiokeratoma
-DNA Repair-Deficiency
+Elevated Cholesterols
 Enterochromaffin Cell
 Familial Pick Disease
 Fanconi Panmyelopathy
@@ -681,7 +513,6 @@ Granulosa-Luteal Cell
 Granulosa-Lutein Cell
 Hyperbilirubinemia II
 Infantile Fucosidosis
-Iron Storage Disorder
 Islands of Langerhans
 Juvenile Sulfatidosis
 Kerasin Histiocytosis
@@ -729,7 +560,6 @@ Total HPRT Deficiency
 Type II Mucolipidosis
 Type IV Mucolipidosis
 Type V Hyperlipidemia
-Vitamin B6 Deficiency
 Willi-Prader Syndrome
 XO Gonadal Dysgenesis
 Acid Lipase Deficiency
@@ -749,7 +579,6 @@ Chromaffin Paraganglia
 Classic Refsum Disease
 CNS Metabolic Disorder
 Congophilic Angiopathy
-Copper Storage Disease
 Crigler-Najar Syndrome
 Cumulus Granulosa Cell
 Dominant Optic Atrophy
@@ -773,14 +602,11 @@ Glycine Encephalopathy
 Granulosa Cells Cancer
 Hereditary Amyloidosis
 Hereditary Tyrosinemia
-High Cholesterol Level
 Hyperphenylalaninaemia
-Inclusion Cell Disease
 Infantile Malnutrition
 Infectious Thyroiditis
 Insulin-Secreting Cell
 Isolated GH Deficiency
-Juvenile Leigh Disease
 Juvenile Optic Atrophy
 Kerasin thesaurismosis
 Kinnier-Wilson Disease
@@ -790,12 +616,9 @@ Labhart-Willi Syndrome
 Langerhans Tumor Islet
 Latent Iron Deficiency
 Leber Optic Neuropathy
-Low T3-Low T4 Syndrome
 Malabsorption Syndrome
 Malnutrition in Infant
-Metabolic Bone Disease
 Metabolic Ketoacidosis
-Metabolic Skin Disease
 Milk Sugar Intolerance
 Mitochondrial Disorder
 Monckeberg's Sclerosis
@@ -822,16 +645,15 @@ Type I Canavan Disease
 Type III Mucolipidosis
 Ultrahyperferritinemia
 Vasopressin Deficiency
-Vitamin B12 Deficiency
 Wolman's Xanthomatosis
 X-Linked Hyperuricemia
 Yellow-Mutant Albinism
 Acatalasemia Swiss Type
 Acid Maltase Deficiency
 Adrenal Cortex Neoplasm
+Age-Related Bone Losses
 Bronze Schilder Disease
 Cancer of the Pituitary
-Childhood Onset Obesity
 Chronic Gaucher Disease
 Circumventricular Organ
 Classical Citrullinemia
@@ -864,17 +686,13 @@ Inguinal Cryptorchidism
 Interstitial Cell Tumor
 Isolated HGH Deficiency
 Juvenile Batten Disease
-Juvenile-Onset Diabetes
 Ketotic Hyperglycinemia
 Kjer Type Optic Atrophy
 Krabbe's Leukodystrophy
 Lebers Optic Neuropathy
-Low T3-High T4 Syndrome
 Lymphocytic Thyroiditis
 Malignant Brenner Tumor
 Maroteaux-Lamy Syndrome
-Maturity-Onset Diabetes
-Metabolic Brain Disease
 Metabolism Inborn Error
 Mucopolysaccharidosis 1
 Mucopolysaccharidosis 2
@@ -896,7 +714,6 @@ Polydystrophic Dwarfism
 Post-partum Thyroiditis
 Primary Hemochromatosis
 Primary Hyperthyroidism
-Protein Folding Disease
 Pulmonary Hemosiderosis
 Severe GH Insensitivity
 Shprintzen VCF Syndrome
@@ -924,17 +741,13 @@ Bassen-Kornzweig Disease
 Berlin Breakage Syndrome
 Bilateral Cryptorchidism
 Bilirubin Encephalopathy
-Brain Metabolic Disorder
 Cancer of Adrenal Cortex
 Cardiometabolic Syndrome
 Cerebral Cholesterinosis
 Cerebral Pseudosclerosis
-Child Nutrition Disorder
 Cockayne Syndrome Type 3
 Cockayne Syndrome Type C
 Complete HPRT Deficiency
-Copper Transport Disease
-Diabetes-Related Obesity
 Diabetic Microangiopathy
 Ectopic Hormone Syndrome
 Edematous Ophthalmopathy
@@ -959,18 +772,14 @@ Inborn Errors Metabolism
 Infantile Refsum Disease
 Intestinal Lipodystrophy
 Intestinal Secretin Cell
-Iron Metabolism Disorder
 Juvenile Canavan Disease
 Juvenile Gaucher Disease
 Late-Onset Citrullinemia
 Leber's Optic Neuropathy
-Low Bone Mineral Density
 Lymphocytic Hypophysitis
 Lymphomatous Thyroiditis
 Malnutrition in Children
 Maternal Phenylketonuria
-Metabolic Brain Disorder
-Metabolic Brain Syndrome
 Mitochondria Dysfunction
 Mixed Gonadal Dysgenesis
 Morquio's Disease Type B
@@ -980,8 +789,6 @@ Myopathic Ophthalmopathy
 Neonatal Canavan Disease
 Neonatal Hyperinsulinism
 Neurohypophyseal Disease
-Obesity-Induced Diabetes
-Obesity-Related Diabetes
 Papillary Thyroid Cancer
 Pathologic Calcification
 Perimenopausal Bone Loss
@@ -989,7 +796,6 @@ Pituitary Posterior Lobe
 Pituitary Prolactin Cell
 Poikiloderma Congenitale
 Postmenopausal Bone Loss
-Protein Folding Disorder
 Proteostasis Dysfunction
 Refsum-Thiebaut Syndrome
 Renal Tubular Acidosis 1
@@ -998,3 +804,197 @@ Resistant Ovary Syndrome
 Richner-Hanhart Syndrome
 Schilder-Addison Complex
 Secondary Hypothyroidism
+Sjögren-Larsson Syndrome
+Stable Diabetes Mellitus
+Stein-Leventhal Syndrome
+Type 1 Diabetes Mellitus
+Type 2 Diabetes Mellitus
+Type A Cockayne Syndrome
+Type B Cockayne Syndrome
+Type C Cockayne Syndrome
+Type I Cockayne Syndrome
+Type III Canavan Disease
+Verner-Morrison Syndrome
+Watery Diarrhea Syndrome
+Wilhelmsen-Lynch Disease
+X-Linked Addison Disease
+22q11.2 Deletion Syndrome
+Adipose Tissue Rheumatism
+alpha Synuclein Pathology
+Amaurotic Familial Idiocy
+Aminoacylase 2 Deficiency
+Amyloid Neuropathy Type 1
+Argininosuccinic Acidemia
+Aspartoacylase Deficiency
+Bassen-Kornzweig Syndrome
+Bonnevie-Ullrich Syndrome
+Brittle Diabetes Mellitus
+C-II Anapolipoproteinemia
+Cancer of Endocrine Gland
+Cancer of Granulosa Cells
+Cancer of the Parathyroid
+Congestive Ophthalmopathy
+Dairy Product Intolerance
+Deletion 22q11.2 Syndrome
+Dercum's Disease Type III
+Diabetic Vascular Disease
+DKA Diabetic Ketoacidosis
+Dysthyroid Ophthalmopathy
+Endocrine Gland Carcinoma
+Epithelial Ovarian Cancer
+Exogenous Hyperinsulinism
+Extrapontine Myelinolyses
+Extrapontine Myelinolysis
+Familial Amaurotic Idiocy
+Ferrochelatase Deficiency
+Gamstorp Episodic Adynamy
+Gangliosidosis GM1 Type 3
+Glutaric Acidemia Type II
+Granulomatous Thyroiditis
+Group A Cockayne Syndrome
+Group B Cockayne Syndrome
+Group C Cockayne Syndrome
+Hereditary Coproporphyria
+Hyperimmunoglobulinemia D
+Hypo beta Lipoproteinemia
+Hypophyseal Portal System
+IgG4-Related Hypophysitis
+Infantile Canavan Disease
+Infantile Gaucher Disease
+Infantile Refsums Disease
+Infundibular Hypothalamus
+Islet of Langerhans Tumor
+Juvenile Sandhoff Disease
+Launois-Bensaude Syndrome
+Lipid Metabolism Disorder
+Lipomucopolysaccharidosis
+Lysosomal Enzyme Disorder
+Lysosomal Storage Disease
+Medial Calcific Sclerosis
+Metabolic Brain Syndromes
+Mitochondrial Dysfunction
+Neurohepatic Degeneration
+Ocular Muscular Dystrophy
+Ovarian Epithelial Cancer
+Ovarian Interstitial Cell
+Pancreas Nesidioblastosis
+Pars Nervosa of Pituitary
+Pfaundler-Hurler Syndrome
+Pharyngeal Pouch Syndrome
+Pituitary Cushing Disease
+Pituitary Pars Intermedia
+Poikiloderma Congenitales
+Posterior Pituitary Gland
+Postprandial Hypoglycemia
+Premature Ovarian Failure
+Renal Tubular Acidosis II
+Santavuori-Haltia Disease
+Schwartz-Bartter Syndrome
+Shwachman-Bodian Syndrome
+Spongiform Leukodystrophy
+Type 3 GM1 Gangliosidosis
+Type I GM1-Gangliosidosis
+Type I GM2-Gangliosidosis
+Type II Cockayne Syndrome
+Unilateral Cryptorchidism
+Velocardiofacial Syndrome
+Wohlwill-Andrade Syndrome
+X-Linked Hypophosphatemia
+Acatalasemia Japanese Type
+Acid Ceramidase Deficiency
+Adiposis Dolorosa Type III
+Adrenal Cortical Carcinoma
+Adrenal Gland Hypofunction
+Anterior Lobe of Pituitary
+Anterior Pituitary Disease
+Argininosuccinate Acidemia
+Arginosuccinase Deficiency
+Arylsulfatase A Deficiency
+Arylsulfatase B Deficiency
+Berardinelli-Seip Syndrome
+Central Diabetes Insipidus
+Central Precocious Puberty
+Cerebrooculorenal Syndrome
+Chemoreceptor Trigger Zone
+Cholesterol Thesaurismosis
+Diabetes Mellitus Type 1.5
+Endogenous Hyperinsulinism
+Enterochromaffin-like Cell
+Extrapontine Myelinoclases
+Extrapontine Myelinoclasis
+Fanconi Hypoplastic Anemia
+Friedreich Familial Ataxia
+FTLD with TDP-43 Pathology
+Generalized Gangliosidosis
+Glucosylceramide Lipidosis
+Glycogen Storage Disease V
+Heme Synthetase Deficiency
+HIV Lipodystrophy Syndrome
+Hunter Syndrome Gargoylism
+Hurler Syndrome Gargoylism
+Hyper-beta-Lipoproteinemia
+Hypo alpha Lipoproteinemia
+Hypoprebetalipoproteinemia
+Hyposomatotrophic Dwarfism
+Icelandic Type Amyloidosis
+Inborn Urea Cycle Disorder
+Infantile Refsum's Disease
+Infantile Sandhoff Disease
+Kimmelstiel-Wilson Disease
+Lipofuscin Storage Disease
+Nodular Glomerulosclerosis
+Nonketotic Hyperglycinemia
+Pars Distalis of Pituitary
+Pathologic Decalcification
+Pituitary Cushing Syndrome
+Postpartum Hypopituitarism
+Postprandial Hyperglycemia
+Primary Hyperaldosteronism
+Protein Misfolding Disease
+Rabson-Mendenhall Syndrome
+Spielmeyer-Sjogren Disease
+Tangier Disease Neuropathy
+Tay-Sachs Sphingolipidosis
+Type 1.5 Diabetes Mellitus
+Type II GM1-Gangliosidosis
+Type II GM2-Gangliosidosis
+Type III Cockayne Syndrome
+XY Pure Gonadal Dysgenesis
+Adrenal Gland Hyperfunction
+Alpha-Fucosidase Deficiency
+Apolipoprotein B Deficiency
+Arginase Deficiency Disease
+Ataxia with Lactic Acidosis
+beta-Mannosidase Deficiency
+Branched-Chain Ketoaciduria
+Cancer of the Adrenal Gland
+Cerebrohepatorenal Syndrome
+Chronic Idiopathic Jaundice
+Congenital Amino Acidopathy
+CPEO with Ragged Red Fibers
+Diabetic Glomerulosclerosis
+Dystrophic Calcinosis Cutis
+Endometrioid Adenocarcinoma
+Ethylmalonic-Adipicaciduria
+Familial Amyloid Neuropathy
+Familial Periodic Paralyses
+Familial Periodic Paralysis
+Familial Precocious Puberty
+Friedreichs Familial Ataxia
+Ganglioside Storage Disease
+Globoid Cell Leukodystrophy
+Glycogen Storage Disease II
+Hepatocerebral Degeneration
+Hereditary Spinal Sclerosis
+Hexosaminidase A Deficiency
+Hutchinson-Gilford Syndrome
+Hyperlipoproteinemia Type 2
+Hyperlipoproteinemia Type 5
+Hyperprebetalipoproteinemia
+Hypothalamic-Pituitary Unit
+Iatrogenic Calcinosis Cutis
+Idiopathic Calcinosis Cutis
+Idiopathic Sexual Precocity
+Impaired Glucose Tolerances
+Inborn Errors of Metabolism
+Infiltrative Ophthalmopathy

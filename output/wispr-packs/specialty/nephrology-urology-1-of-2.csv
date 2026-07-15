@@ -112,14 +112,11 @@ Wilms tumor
 Loop of Henle
 Berger disease
 Bowman capsule
-Turner syndrome
 Goodpasture syndrome
 Klinefelter syndrome
 Ovum
 Ovary
-Penis
 Anuria
-Kidney
 Pyuria
 Testis
 Uremia
@@ -144,7 +141,6 @@ Phimosis
 Polyuria
 Priapism
 Prolapse
-Prostate
 Pyelitis
 Syphilis
 Balanitis
@@ -165,9 +161,6 @@ Glycosuria
 Hematocele
 Mastodynia
 Oophoritis
-Polar Body
-Sperm Head
-Sperm Tail
 Urethritis
 Vaginismus
 Varicocele
@@ -186,7 +179,6 @@ Rete Testis
 Salpingitis
 Spermatozoa
 Ureterocele
-Dent Disease
 Dysmenorrhea
 Epididymitis
 Fat Necrosis
@@ -203,7 +195,6 @@ Brenner Tumor
 Endometriosis
 Freemartinism
 Hyperoxaluria
-Kidney Cortex
 Kidney Pelvis
 Perinephritis
 Pyelocystitis
@@ -222,14 +213,12 @@ Pyelonephritis
 Sperm Midpiece
 Spermatic Cord
 Zona Pellucida
-Fraser Syndrome
 Hartnup Disease
 HIV Enteropathy
 Liddle Syndrome
 Lupus Nephritis
 Nephrolithiasis
 Nephrosclerosis
-Solitary Kidney
 Urinary Bladder
 Urinary Calculi
 Urinary Fistula
@@ -269,11 +258,9 @@ Sertoli Cell Tumor
 Sexual Infantilism
 Urethral Stricture
 Zellweger Syndrome
-Acute Kidney Injury
 Granuloma Inguinale
 Renal Insufficiency
 Vulvar Vestibulitis
-AIDS-Related Complex
 Blood-Testis Barrier
 Denys-Drash Syndrome
 Diabetic Nephropathy
@@ -281,12 +268,10 @@ Erectile Dysfunction
 Glomerular Mesangium
 Granulosa Cell Tumor
 Hepatorenal Syndrome
-HIV Wasting Syndrome
 Testicular Hydrocele
 Ureteral Obstruction
 Urethral Obstruction
 Urinary Incontinence
-AIDS Dementia Complex
 Cardio-Renal Syndrome
 Condylomata Acuminata
 Premature Ejaculation
@@ -320,7 +305,6 @@ Schistosomiasis haematobia
 Sertoli Cell-Only Syndrome
 AIDS-Associated Nephropathy
 Uterine Duplication Anomaly
-Disorders of Sex Development
 Emphysematous Pyelonephritis
 Glomerular Basement Membrane
 Balanitis Xerotica Obliterans
@@ -347,7 +331,6 @@ Torsion
 Postural
 Hydrocele
 Inversion
-Congestion
 Herniation
 Hypoplasia
 Induration
@@ -361,16 +344,13 @@ Benign cyst
 Hydroureter
 Malposition
 Obstructive
-Page kidney
 Perineocele
-Superficial
 Urethrocele
 Vulvar cyst
 Incontinence
 Megaloureter
 Nephroptosis
 Scrotal pain
-Small kidney
 Disproportion
 Fibroadenosis
 Hematosalpinx
@@ -384,7 +364,6 @@ Fibrosclerosis
 Postprocedural
 Alport Syndrome
 Balanoposthitis
-Crossing vessel
 Hermaphroditism
 Renal sclerosis
 Testicular pain
@@ -393,7 +372,6 @@ Abnormal uterine
 Acquired atrophy
 Acquired torsion
 Adherent prepuce
-Bladder disorder
 Deep dyspareunia
 Fournier Disease
 Hyperstimulation
@@ -407,7 +385,6 @@ Urinary Calculus
 Bartholin's Gland
 Polycystic Kidney
 Toxic nephropathy
-Turner's Syndrome
 Urethral caruncle
 Urethral disorder
 Urethral syndrome
@@ -417,14 +394,11 @@ Continuous leakage
 Corpus Luteum Cyst
 Deep endometriosis
 Deficient foreskin
-Disorder resulting
 Encysted hydrocele
 Epididymo-orchitis
-Excessive bleeding
 Female Infertility
 Infected hydrocele
 Mixed incontinence
-Muscular disorders
 Overactive Bladder
 Ovulation bleeding
 Tight hymenal ring
@@ -440,7 +414,6 @@ Anejaculatory orgasm
 Cystostomy infection
 Extravaginal torsion
 Glomerular disorders
-Inflammatory disease
 Intravaginal torsion
 Irradiation cystitis
 Isolated proteinuria
@@ -449,12 +422,10 @@ Organic oligospermia
 Prostatosis syndrome
 Renal Osteodystrophy
 Retarded ejaculation
-Acquired buried penis
 Analgesic nephropathy
 C3 glomerulonephritis
 Cystic Kidney Disease
 Cystostomy hemorrhage
-Inflammatory disorder
 Interstitial Cystitis
 Mild vulvar dysplasia
 Nonobstructive reflux
@@ -483,7 +454,6 @@ Pyeloureteritis cystica
 Residual ovary syndrome
 Urinary Tract Infection
 Zellweger-Like Syndrome
-Bladder Neck Obstruction
 Noninflammatory disorder
 Postprocedural adhesions
 Vesicointestinal fistula
@@ -548,8 +518,6 @@ Postinfective membranous urethral stricture
 Post-traumatic membranous urethral stricture
 Postprocedural membranous urethral stricture
 Corporo-venous occlusive erectile dysfunction
-ARC
-Egg
 Ova
 STI
 STDs
@@ -557,16 +525,15 @@ ARPKD
 CINAC
 Gonad
 NMIBC
-Sperm
 Gamete
 KDUCAL
 MPGNII
 Oocyte
 Testes
-Bladder
 CKD-MBD
 DIDMOAD
 Genital
+Kidneys
 Nephron
 Ovocyte
 Oxalosis
@@ -582,6 +549,7 @@ Germ Line
 Great Pox
 Impotence
 Luteinoma
+Prostates
 Spermatid
 Sterility
 XXXY Male
@@ -592,31 +560,27 @@ Hypospadia
 Lacis Cell
 Monosomy X
 Nephrolith
-Polar Cell
 Wilm Tumor
 XXXY Males
-Cake Kidney
 Donovanosis
-Double Womb
 Glans Penis
 Leydig Cell
 Non-Stx-Hus
+Sperm Heads
+Sperm Tails
 Spermiocyte
 XXY Trisomy
+Cake Kidneys
 Cryptorchism
+Double Wombs
 Genital Wart
-HIV Dementia
-Kidney Stone
-Lowe Disease
 Male Genital
 Ovary Cancer
-Penis Cancer
 Phosphaturia
 Renal Cancer
 Renal Fusion
 Renal Pelvis
 Sertoli Cell
-Slim Disease
 Spermatocyte
 Spermatozoon
 Subfertility
@@ -628,9 +592,6 @@ Wilms' Tumor
 XXY Syndrome
 Androblastoma
 Anejaculation
-AR Deficiency
-Bladder Stone
-Bladder Tumor
 Cervix Cancer
 Cryptospermia
 Cystic Kidney
@@ -640,47 +601,36 @@ Double Uterus
 Genital Organ
 Grawitz Tumor
 HBOC Syndrome
-HIV Infection
+HIV Dementias
 HPV Infection
 Hypernephroma
 Kidney Calice
-Kidney Cancer
-Kidney Fusion
 Kidney Tubule
-Lowe Syndrome
 Meig Syndrome
 Penile Cancer
-Penis Disease
+Penis Cancers
 Renal Calculi
 Renal Rickets
-Sex Disorders
-Single Kidney
 Spermatoblast
 Spermatophore
-Sponge Kidney
-Sub-Fertility
 Teratospermia
 Testis Cancer
 Ureter Cancer
 Urinary Stone
 Uterus Cancer
-Vagina Cancer
 Venereal Wart
 Vulvar Cancer
 Wilms Tumor 1
 Xxyy Syndrome
-Bladder Cancer
-Bright Disease
 Cowpers Glands
-Dent's Disease
 Drash Syndrome
 Fertilized Egg
 Genital Herpes
 Genital System
 Germ-Line Cell
 Intersexuality
-Kidney Disease
-Kidney Failure
+Kidney Cancers
+Kidney Fusions
 Kidney Papilla
 Male Genitalia
 Male Impotence
@@ -693,9 +643,12 @@ Penile Disease
 Penis Neoplasm
 Renal Calculus
 Renal Neoplasm
+Single Kidneys
+Sponge Kidneys
 Swyer Syndrome
 Urethra Cancer
 Uterine Cancer
+Vagina Cancers
 Vaginal Cancer
 Vulva Neoplasm
 WAGR Complices
@@ -703,10 +656,9 @@ Arrhenoblastoma
 Bartter Disease
 Bergers Disease
 Bladder Calculi
-Bladder Disease
+Bladder Cancers
 Bowmans Capsule
 Cancer of Ovary
-Cancer of Penis
 Cancer of Vulva
 Cervical Cancer
 Cervix Neoplasm
@@ -722,16 +674,14 @@ Genital Disease
 Globozoospermia
 HIV Coinfection
 IGA Nephropathy
-Kidney Calculus
+Kidney Failures
 Kidney Neoplasm
 Kidney Scarring
 Kraurosis Penis
-Low Sperm Count
 Meig's Syndrome
 Meigs' Syndrome
 Oligozoospermia
 Penile Neoplasm
-Prostate Cancer
 Renal Carcinoma
 Seminal Vesicle
 Sperm Flagellum
@@ -744,40 +694,35 @@ Uterus Neoplasm
 Vagina Neoplasm
 Vesical Calculi
 Vulvar Neoplasm
-X-Bearing Sperm
-XX Sex Reversal
-Y-Bearing Sperm
 AIDS Enteropathy
 AIDS Nephropathy
 Anti-GBM Disease
 Bartters Disease
 Berger's Disease
-Bladder Calculus
 Bladder Extrophy
 Bladder Neoplasm
 Bowman's Capsule
 Cancer of Cervix
-Cancer of Kidney
 Cancer of Testis
 Cancer of Ureter
 Cancer of Uterus
-Cancer of Vagina
 Classic Type RTA
 Cryptozoospermia
 DIDMOAD Syndrome
 Ejaculatory Duct
 Female Sterility
-Fusion of Kidney
 Gassers Syndrome
 Gonadal Agenesis
 Hartnup Disorder
 Horseshoe Kidney
 Lipoid Nephrosis
 Lobulated Kidney
+Low Sperm Counts
 Ovarian Neoplasm
 Peyronie Disease
 Primary Oxalosis
 Primary Oxaluria
+Prostate Cancers
 Prostatic Cancer
 Renal Glucosuria
 Renal Glycosuria
@@ -794,11 +739,12 @@ Uterine Neoplasm
 Vaginal Neoplasm
 Venereal Disease
 Vesical Calculus
-XX Male Syndrome
+X-Bearing Sperms
+XX Sex Reversals
+Y-Bearing Sperms
 Alport's Syndrome
 Bartter's Disease
 Bartters Syndrome
-Cancer of Bladder
 Cancer of Urethra
 Cervical Neoplasm
 Fourniers Disease
@@ -832,9 +778,9 @@ Urogenital Cancer
 Urologic Neoplasm
 Urological Cancer
 Vaginal Hydrocele
+XX Male Syndromes
 Zellweger Disease
 Acute Renal Injury
-Cancer of Prostate
 Circumcaval Ureter
 Ejaculatio Praecox
 Endometrial Cancer
@@ -851,7 +797,6 @@ HTLV-III Infection
 IGA Type Nephritis
 Intersex Condition
 Kallmanns Syndrome
-Male Sub-Fertility
 Multicystic Kidney
 Nephroid Carcinoma
 Neurogenic Bladder
@@ -861,7 +806,6 @@ Phosphate Diabetes
 Prostatic Neoplasm
 Renal Hypertension
 Renal Tuberculosis
-Reproductive Organ
 Scrotal Hematocele
 Sex Chromosome DSD
 Testicular Disease
@@ -874,7 +818,6 @@ Urogenital Disease
 Urological Disease
 Wolfram Syndrome 1
 Zellweger Spectrum
-Accessory Sex Organ
 Acute Renal Failure
 AIDS Encephalopathy
 AIDS Seroconversion
@@ -883,7 +826,6 @@ Ambiguous Genitalia
 Anti-HIV Positivity
 Bulbourethral Gland
 Cancer of the Ovary
-Cancer of the Penis
 Cancer of the Vulva
 Chlamydia Infection
 Delayed Ejaculation
@@ -894,7 +836,6 @@ Genital Infantilism
 Gestational Luteoma
 Gitelman's Syndrome
 Glomerular Necrosis
-HIV Wasting Disease
 Hypospermatogeneses
 Hypospermatogenesis
 Kallmann Syndrome 1
@@ -910,7 +851,6 @@ Overactive Detrusor
 Penile Fibromatosis
 Pseudoaldosteronism
 Renal Aminoaciduria
-Reproductive System
 Seminiferous Tubule
 Testicular Neoplasm
 Underactive Bladder
@@ -919,24 +859,20 @@ Urogenital Neoplasm
 Urological Neoplasm
 Venogenic Impotence
 Abnormal Spermatozoa
-Acute Kidney Failure
 Anosmic Hypogonadism
 Benign Brenner Tumor
 Bladder Neurogenesis
 Cacchi Ricci Disease
 Cancer of the Cervix
-Cancer of the Kidney
 Cancer of the Testes
 Cancer of the Testis
 Cancer of the Ureter
 Cancer of the Uterus
-Cancer of the Vagina
 Cardiorenal Syndrome
 Cystic Renal Disease
 Distal Kidney Tubule
 Endometrial Neoplasm
 Exstrophy Of Bladder
-Female Sub-Fertility
 Genitourinary Cancer
 Genitourinary System
 Gynecologic Neoplasm
@@ -963,18 +899,15 @@ Tumor of Rete Testis
 Underactive Detrusor
 Urinary Tract Cancer
 Zellweger's Syndrome
-AIDS Wasting Syndrome
+Acute Kidney Failures
 Bilateral Wilms Tumor
-Bladder Pain Syndrome
 Cacchi-Ricci Syndrome
 Cancer of Endometrium
-Cancer of the Bladder
 Cancer of the Urethra
 Chronic Renal Disease
 Chronic Renal Failure
 Crossed Fused Ectopia
 Del Castillo Syndrome
-Dense Deposit Disease
 Endometrial Carcinoma
 Endometrium Carcinoma
 Fallopian Tube Cancer
@@ -997,4 +930,71 @@ Proximal Renal Tubule
 Reifensteins Syndrome
 Renal Artery Stenosis
 Renal Tubule Necrosis
-Reno-Cardiac Syndrome
+Testicular Hematocele
+Urinary Bladder Stone
+Urinary Tract Disease
+XO Gonadal Dysgenesis
+Adult Fanconi Syndrome
+Arteriogenic Impotence
+Bladder Pain Syndromes
+Brenner Tumor of Ovary
+Detrusor Underactivity
+Endometrioid Carcinoma
+Fallen Urinary Bladder
+Genital Herpes Simplex
+Genitourinary Neoplasm
+Goldblatt Hypertension
+Goodpasture's Syndrome
+Granulosa Cells Cancer
+HTLV-III-LAV Infection
+IGA Glomerulonephritis
+Interstitial Nephritis
+Klinefelter's Syndrome
+Luder-Sheldon Syndrome
+Membranous Nephropathy
+Proximal Kidney Tubule
+Reifenstein's Syndrome
+Renal Fanconi Syndrome
+Renal Tubular Acidosis
+Reno-Cardiac Syndromes
+Reproductive Sterility
+Uncertain Etiology CKD
+Urinary Bladder Cancer
+Urinary Tract Neoplasm
+Vasculogenic Impotence
+Vasopressin Deficiency
+Vesico-Vaginal Fistula
+Vesicoureteral Reflux1
+Vesicovaginal Fistulae
+Viral Venereal Disease
+Asthenoteratozoospermia
+Bladder Detrusor Muscle
+Cancer of Urinary Tract
+Diabetic Kidney Disease
+Ejaculation Dysfunction
+End-Stage Renal Failure
+Fallopian Tube Neoplasm
+Fanconi Bickel Syndrome
+Female Genital Neoplasm
+Genital Tract Infection
+Genito-urinary Neoplasm
+HIV Antibody Positivity
+HIV-Related Nephropathy
+HTLV-III Seroconversion
+HTLV-III Seropositivity
+Hypernephroid Carcinoma
+Infected Hydronephrosis
+Inguinal Cryptorchidism
+Interstitial Cell Tumor
+Kidney Collecting Ducts
+Lignac-Fanconi Syndrome
+Lower Nephron Nephrosis
+Male Urogenital Disease
+Malignant Brenner Tumor
+Renal Cortical Necrosis
+Status Bonnevie-Ullrich
+Testicular Feminization
+Ullrich-Turner Syndrome
+Urinary Bladder Disease
+Urinary Schistosomiases
+Urinary Schistosomiasis

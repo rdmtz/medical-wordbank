@@ -24,7 +24,6 @@ risedronate
 methotrexate
 hydroxychloroquine
 Berger disease
-Graves disease
 Addison disease
 Marfan syndrome
 Burkitt lymphoma
@@ -37,7 +36,6 @@ Ehlers-Danlos syndrome
 Wegener granulomatosis
 Guillain-Barré syndrome
 Wiskott-Aldrich syndrome
-Asthma
 Keloid
 Lipedema
 Lymphoma
@@ -49,7 +47,6 @@ Anetoderma
 Angioedema
 Cellulitis
 Cutis Laxa
-Drug Fever
 Myofibroma
 Acne Keloid
 Anaphylaxis
@@ -57,24 +54,19 @@ Kernicterus
 Lymphopenia
 Mastocytoma
 Sarcoidosis
-Job Syndrome
 Mastocytosis
 Panniculitis
 Plasmacytoma
-Farmer's Lung
 Marek Disease
 Myopericytoma
-Bloom Syndrome
 Bronchomalacia
 Cold Urticaria
-CREST Syndrome
 Felty Syndrome
 Homocystinuria
 IgA Deficiency
 IgA Vasculitis
 IgG Deficiency
 Laryngomalacia
-POEMS Syndrome
 Scleromyxedema
 Tracheomalacia
 Arthus Reaction
@@ -118,14 +110,10 @@ Sjogren's Syndrome
 Status Asthmaticus
 Wissler's Syndrome
 Bird Fancier's Lung
-Heavy Chain Disease
 Schnitzler Syndrome
-AIDS-Related Complex
-Cough-Variant Asthma
 Dysgammaglobulinemia
 Egg Hypersensitivity
 Giant Cell Arteritis
-HIV Wasting Syndrome
 Intraocular Lymphoma
 Neuromyelitis Optica
 Nut Hypersensitivity
@@ -134,29 +122,23 @@ Scleredema Adultorum
 Transfusion Reaction
 Tumor Lysis Syndrome
 Urticaria Pigmentosa
-AIDS Dementia Complex
 Aleutian Mink Disease
 Ataxia Telangiectasia
-Environmental Illness
 Food Hypersensitivity
 Graft vs Host Disease
 Graves Ophthalmopathy
 Milk Hypersensitivity
 Mucopolysaccharidosis
 Necrobiosis Lipoidica
-Oral Allergy Syndrome
 Rheumatoid Vasculitis
-Stiff-Person Syndrome
 Tracheobronchomalacia
 Hypergammaglobulinemia
 Latex Hypersensitivity
 Lymphomatoid Papulosis
-Miller Fisher Syndrome
 Plasmablastic Lymphoma
 Polymyalgia Rheumatica
 Polyradiculoneuropathy
 Postpartum Thyroiditis
-Sick Building Syndrome
 Venom Hypersensitivity
 Wheat Hypersensitivity
 Autoimmune Hypophysitis
@@ -170,7 +152,6 @@ Chediak-Higashi Syndrome
 Dermatitis Herpetiformis
 Enzootic Bovine Leukosis
 Eosinophilic Esophagitis
-Exercise-Induced Allergy
 Infectious Mononucleosis
 Lymphangioleiomyomatosis
 Microscopic Polyangiitis
@@ -178,7 +159,6 @@ Mucopolysaccharidosis II
 Mucopolysaccharidosis IV
 Mucopolysaccharidosis VI
 Pseudoxanthoma Elasticum
-Stevens-Johnson Syndrome
 Acute Retroviral Syndrome
 Allergic Fungal Sinusitis
 Antiphospholipid Syndrome
@@ -197,13 +177,10 @@ Mevalonate Kinase Deficiency
 Respiratory Hypersensitivity
 Immunoblastic Lymphadenopathy
 Linear IgA Bullous Dermatosis
-Mast Cell Activation Syndrome
-Multiple Chemical Sensitivity
 Waldenstrom Macroglobulinemia
 Drug Hypersensitivity Syndrome
 Hereditary Angioedema Type III
 Macrophage Activation Syndrome
-Mast Cell Activation Disorders
 Mixed Connective Tissue Disease
 Nut and Peanut Hypersensitivity
 Common Variable Immunodeficiency
@@ -239,7 +216,6 @@ Monoclonal Gammopathy of Undetermined Significance
 Autoimmune-Inflammatory Syndrome Induced by Adjuvants
 Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis
 TRALI
-Allergy
 Ganglion
 Pemphigoid
 Rheumatism
@@ -263,12 +239,9 @@ Lymphoid Leukemia
 Scheie's Syndrome
 Anaphylactic Shock
 Bullous Pemphigoid
-Drug-Induced Fever
-Juvenile Arthritis
 Linear Scleroderma
 Mast-Cell Leukemia
 Pemphigus Vulgaris
-Stiff-Man Syndrome
 Systemic Sclerosis
 Angioneurotic Edema
 Dermatopolymyositis
@@ -292,7 +265,6 @@ Autoimmune Thyroiditis
 Cutaneous Mastocytosis
 Hurler-Scheie Syndrome
 Lambert-Eaton Syndrome
-Mushroom Worker's Lung
 Periorbital Cellulitis
 Photocontact Dermatitis
 Posttransfusion Purpura
@@ -306,7 +278,6 @@ Graft-Versus-Host Disease
 Hypersensitivity Angiitis
 Peripheral T-Cell Lymphoma
 Toxic Epidermal Necrolysis
-Adult-Onset Still's Disease
 Allergic Contact Dermatitis
 Autoimmune Hemolytic Anemia
 Discoid Lupus Erythematosus
@@ -327,7 +298,6 @@ Transient Neonatal Myasthenia Gravis
 Delayed Hemolytic Transfusion Reaction
 Relapsing-Remitting Multiple Sclerosis
 Allergic Bronchopulmonary Aspergillosis
-ARC
 EAN
 ATLL
 IDDM
@@ -340,13 +310,9 @@ GEMSS
 HIGM1
 IOMID
 IPSID
-MPS3A
-MPS3B
-MPS3C
 NOMID
 PCJIA
 SCIDX
-T-ALL
 TAGHD
 WDEIA
 XSCID
@@ -354,12 +320,9 @@ APECED
 MPGNII
 SCIDX1
 X-SCID
+Asthmas
 IgG4-RD
 Morphea
-MPS 3 A
-MPS 3 B
-MPS 3 C
-MPS 3 D
 MuSK MG
 nc-MCAS
 Hayfever
@@ -367,16 +330,8 @@ MPS IIIA
 MPS IIIB
 MPS IIIC
 MPS IIID
-MPS IV A
-MPS IV B
 Phlegmon
-Hay Fever
 Lipoedema
-MPS III A
-MPS III B
-MPS III C
-MPS III D
-Pre-B ALL
 APS Type 1
 DDD MPGNII
 Gargoylism
@@ -385,56 +340,44 @@ Pollinosis
 Scleredema
 Type 1 AIP
 Type 2 AIP
-Egg Allergy
-Farmer Lung
 Fetal Edema
 Myxoid Cyst
 Necrobiosis
-Nut Allergy
 Sly Disease
 Dermatolyses
 Dermatolysis
-Farmers Lung
-Food Allergy
 HIE Syndrome
-HIV Dementia
 LGL Leukemia
-Milk Allergy
 Myelomatosis
 Photoallergy
 Plasmocytoma
 Runt Disease
-Slim Disease
 Sly Syndrome
 Type II MPGN
 UDA Syndrome
 VKH Syndrome
 Alper Disease
-ASIA Syndrome
 Atopic Eczema
 Bazin Disease
 BLV Infection
 Boeck Disease
 Boeck Sarcoid
 Burkitt Tumor
-Childhood ALL
 CRST Syndrome
 Dermatomegaly
 Devic Disease
 EGPA Disorder
 Fetal Hydrops
 Ganglion Cyst
-HIV Infection
+HIV Dementias
 Hurst Disease
-Jobs Syndrome
+Job Syndromes
 Keloidal Acne
 Ki-1 Lymphoma
 Latex Allergy
 Lymphosarcoma
 Quincke Edema
 Uveoparotitis
-Venom Allergy
-Wheat Allergy
 X-Linked SCID
 AL Amyloidosis
 Alper Syndrome
@@ -442,14 +385,12 @@ Bazins Disease
 Boecks Disease
 Boecks Sarcoid
 Burkitts Tumor
-CBS Deficiency
 CINCA Syndrome
 CNS Vasculitis
 Cutis Elastica
 Devic Syndrome
 Devics Disease
-DRESS Syndrome
-Duncan Disease
+Farmer's Lungs
 Fowl Paralyses
 Fowl Paralysis
 Henoch Purpura
@@ -462,22 +403,16 @@ HTLV Infection
 Hurler Disease
 Hurst Syndrome
 Hursts Disease
-I2S Deficiency
-Immune Disease
 Immunoblastoma
 IOMID Syndrome
-Job's Syndrome
 Kahler Disease
 Lipolymphedema
 Lyell Syndrome
 Mareks Disease
 Mixed Lymphoma
 Omenn Syndrome
-Peanut Allergy
 Pollen Allergy
 Quinckes Edema
-Rubber Allergy
-Sharp Syndrome
 Sicca Syndrome
 T-LGL Leukemia
 Acne Keloidalis
@@ -498,26 +433,23 @@ Bovine Leukosis
 Bovine Lymphoma
 Burkitt's Tumor
 Castleman Tumor
+CREST Syndromes
 Cryopyrinopathy
 Devic's Disease
 Devics Syndrome
+DRESS Syndromes
 Duhring Disease
 Feltys Syndrome
-Fisher Syndrome
 Ganglionic Cyst
 Germinoblastoma
 Giant Urticaria
 Glandular Fever
-Graves' Disease
 GUSB Deficiency
 HIV Coinfection
 Hortons Disease
-Hughes Syndrome
-Hunter Syndrome
 Hurler Syndrome
 Hurst's Disease
 IGA Nephropathy
-Immune Disorder
 Lupus Profundus
 Marek's Disease
 Morquio Disease
@@ -531,7 +463,6 @@ Scheie Syndrome
 Sezary Lymphoma
 T-Cell Leukemia
 Tietze Syndrome
-Type 1 Diabetes
 Werlhof Disease
 Addisons Disease
 African Lymphoma
@@ -545,25 +476,21 @@ Asthmatic Crises
 Asthmatic Crisis
 Basedows Disease
 Berger's Disease
-Bloom's Syndrome
 Bronchial Asthma
 Buckley Syndrome
 Burkitt Leukemia
 Caplans Syndrome
 Castlemans Tumor
 Collagen Disease
-Cow Milk Allergy
 Dermatosclerosis
 Devic's Syndrome
 Diffuse Lymphoma
 Duhrings Disease
-Franklin Disease
 GALNS Deficiency
 Hashimoto Struma
 Hodgkins Disease
 Horton's Disease
 HTLV-I Infection
-Hunters Syndrome
 Hurler's Disease
 Infantile Eczema
 Lobstein Disease
@@ -571,7 +498,6 @@ Lyell's Syndrome
 Marfans Syndrome
 Morquio Syndrome
 Morquios Disease
-mu-Chain Disease
 Myeloma-Multiple
 NAGLU Deficiency
 Nodular Lymphoma
@@ -580,23 +506,20 @@ Omenn's Syndrome
 Peyronie Disease
 Purtilo Syndrome
 Schilder Disease
-Schmidt Syndrome
 Sezarys Lymphoma
 Skin Mastocytoma
 Startle Syndrome
 Tietzes Syndrome
-Tree Nut Allergy
 Urticarial Wheal
 Werlhofs Disease
 Wiskott Syndrome
 Wissler Syndrome
 Addison's Disease
 Allergic Angiitis
-Allergic Reaction
 Alport's Syndrome
 Basedow's Disease
-Bee Sting Allergy
 Bird Fancier Lung
+Bloom's Syndromes
 Burkitts Leukemia
 Burkitts Lymphoma
 Caplan's Syndrome
@@ -605,10 +528,8 @@ Castleman's Tumor
 Cerebral Angiitis
 Cold Panniculitis
 Costal Chondritis
-Cows Milk Allergy
 Cranial Arteritis
 Duhring's Disease
-Duncan's Syndrome
 Dupuytren Disease
 Fragilitas Ossium
 Franklins Disease
@@ -617,14 +538,12 @@ Hodgkin Granuloma
 Hodgkin's Disease
 Hodgkins Lymphoma
 HTLV-II Infection
-Hunter's Syndrome
 Iga Nephropathy 1
 Juvenile Myositis
 Lobsteins Disease
 Lymphatic Sarcoma
 Macroglobulinemia
 Marfan's Syndrome
-Mast Cell Disease
 Mevalonicaciduria
 Morquio A Disease
 Morquio's Disease
@@ -633,7 +552,6 @@ Morquios Syndrome
 Noonan Syndrome 1
 Papular Mucinosis
 Peyronies Disease
-Plasma Cell Tumor
 Rheumatic Disease
 Schaumann Disease
 Schilders Disease
@@ -642,7 +560,6 @@ Shellfish Allergy
 Sjogrens Syndrome
 Skin Mastocytosis
 Stiffman Syndrome
-Type 1.5 Diabetes
 Werlhof's Disease
 Wisslers Syndrome
 Autoimmune Disease
@@ -652,13 +569,10 @@ Burkitt's Leukemia
 Burkitt's Lymphoma
 Buschke Scleredema
 Castlemans Disease
-Cow's Milk Allergy
 Dupuytrens Disease
 Familial Nephritis
 Feather Duvet Lung
 Fibrous Cavernitis
-Franklin's Disease
-Graves Eye Disease
 Graves Orbitopathy
 Hashimoto Syndrome
 Hashimoto's Struma
@@ -680,7 +594,6 @@ Immunodeficiency 5
 Immunodeficiency 6
 Ledderhose Disease
 Lobstein's Disease
-Louis-Bar Syndrome
 Low-Grade Lymphoma
 Lupus Panniculitis
 Malignant Lymphoma
@@ -695,7 +608,6 @@ Primary Anetoderma
 Rheumatoid Purpura
 Schaumann Syndrome
 Schilder's Disease
-Schmidt's Syndrome
 Smoldering Myeloma
 Takatsuki Syndrome
 Temporal Arteritis
@@ -703,7 +615,6 @@ Wasp Sting Allergy
 AIDS Encephalopathy
 AIDS Seroconversion
 AIDS Seropositivity
-alpha-Chain Disease
 Anaphylactoid Shock
 Anti-HIV Positivity
 Aquagenic Urticaria
@@ -711,16 +622,14 @@ Autoimmune Diabetes
 Buschkes Scleredema
 Castleman's Disease
 Cerebral Vasculitis
-Childhood Arthritis
 Diffuse Scleroderma
+Drug-Induced Fevers
 Dupuytren's Disease
 Exophthalmic Goiter
-gamma-Chain Disease
 Giant Cell Aortitis
 Hashimoto's Disease
 Hashimotos Syndrome
 High-Grade Lymphoma
-HIV Wasting Disease
 Hodgkin's Granuloma
 Immunologic Disease
 Limited Scleroderma
@@ -729,7 +638,6 @@ Malignant Granuloma
 Marchesani Syndrome
 Mixed-Cell Leukemia
 Mixed-Cell Lymphoma
-Occupational Asthma
 Palmar Fibromatosis
 Pemphigus Foliaceus
 Penile Fibromatosis
@@ -740,11 +648,8 @@ Primary Amyloidosis
 Rheumatic Arthritis
 Sanfilippo Syndrome
 Sezary Erythroderma
-Sick House Syndrome
 Small-Cell Lymphoma
-Stiff-Baby Syndrome
 Subsepsis Allergica
-Thyroid Eye Disease
 Transverse Myelitis
 Autoimmune Urticaria
 Bovine Lymphosarcoma
@@ -764,8 +669,6 @@ Hyper-IgM Syndrome 1
 Hyper-IgM Syndrome 2
 Hyper-IgM Syndrome 3
 Hyper-IgM Syndrome 5
-Insect Sting Allergy
-Insect Venom Allergy
 Job-Buckley Syndrome
 Ledderhose's Disease
 Libman-Sacks Disease
@@ -774,13 +677,12 @@ Lipochondrodystrophy
 Lymphangiomyomatosis
 Lymphocytic Leukemia
 Lymphocytic Lymphoma
-Male Turner Syndrome
 Mantle-Zone Lymphoma
-Mushroom Worker Lung
 Necrobiotic Disorder
 Necrotizing Myelitis
 Nonhodgkins Lymphoma
 NSAID-induced Asthma
+Occupational Asthmas
 Omental Panniculitis
 Pigeon Breeders Lung
 Plantar Fibromatosis
@@ -796,15 +698,13 @@ San Filippo Syndrome
 Sanfilippos Syndrome
 Schaumann's Syndrome
 Secondary Anetoderma
-Stiff-Trunk Syndrome
+Stiff-Baby Syndromes
 Systemic Scleroderma
 Takatsuki's Syndrome
 Thrombopenic Purpura
-Turner-Like Syndrome
 Acute Rheumatic Fever
 Acute T-Cell Leukemia
 Adult T-Cell Leukemia
-AIDS Wasting Syndrome
 AIDS-Related Lymphoma
 Anaphylactoid Purpura
 Atopic Conjunctivitis
@@ -814,14 +714,12 @@ Brill-Symmers Disease
 Burkitt Cell Leukemia
 Canale Smith Syndrome
 Cold Antibody Disease
-Complement Deficiency
-Dense Deposit Disease
+Cough-Variant Asthmas
 Ehlers-Danlos Disease
 Goodpastures Syndrome
 Hereditary Angioedema
 Hybrid Acute Leukemia
 Hypogammaglobulinemia
-Immune System Disease
 Immunoblastic Sarcoma
 Immunological Disease
 Larynx Chondromalacia
@@ -830,7 +728,6 @@ Lymphoid Hypophysitis
 Malignant Mastocytoma
 Monoclonal Gammapathy
 Muckle-Wells Syndrome
-Mushroom Workers Lung
 NMO Spectrum Disorder
 Non-Hodgkins Lymphoma
 Nonhodgkin's Lymphoma
@@ -847,6 +744,7 @@ Sanfilippo Syndrome B
 Sanfilippo Syndrome C
 Sanfilippo Syndrome D
 Sanfilippo's Syndrome
+Stiff-Trunk Syndromes
 Subsepsis Hyperergica
 Tumour Lysis Syndrome
 Adult Hodgkin Lymphoma
@@ -862,7 +760,6 @@ Eaton-Lambert Syndrome
 Estrogen-Sensitive HAE
 Familial Hyperekplexia
 Fetal Erythroblastosis
-Fire Ant Sting Allergy
 Germinoblastic Sarcoma
 Goodpasture's Syndrome
 Granulomatous Angiitis
@@ -870,22 +767,18 @@ Hemorrhagic Vasculitis
 Honeybee Venom Allergy
 HTLV-III-LAV Infection
 IGA Glomerulonephritis
-Immune Complex Disease
 Immune Hydrops Fetalis
-Immune System Disorder
 Ketron-Goodman Disease
 Lymphoblastic Leukemia
 Lymphoblastic Lymphoma
-Male Turner's Syndrome
 Marfan Syndrome Type 1
 Marfan Syndrome Type 2
 Mediterranean Lymphoma
 Membranous Nephropathy
 MuSK Myasthenia Gravis
 Non-Hodgkin's Lymphoma
-Nut and Peanut Allergy
+Oral Allergy Syndromes
 Paraimmunoglobulinemia
-Peanut and Nut Allergy
 Primary CNS Vasculitis
 Primary Hypoadrenalism
 Reticulum-Cell Sarcoma
@@ -910,7 +803,6 @@ Chronic B-Cell Leukemia
 Cold Agglutinin Disease
 Dupuytren's Contracture
 Erythroblastosis Fetali
-Exercise-Induced Asthma
 Experimental Myasthenia
 Familial Cold Urticaria
 Familial Felty Syndrome
@@ -926,7 +818,6 @@ Immune Thrombocytopenia
 Inflammatory Rheumatism
 Jellyfish Sting Allergy
 Juvenile Oligoarthritis
-Juvenile-Onset Diabetes
 L1 Lymphocytic Leukemia
 L2 Lymphocytic Leukemia
 L3 Lymphocytic Leukemia
@@ -941,6 +832,7 @@ Mucopolysaccharidosis 5
 Mucopolysaccharidosis 6
 Mucopolysaccharidosis 7
 Mucopolysaccharidosis V
+Mushroom Worker's Lungs
 Nonthrombopenic Purpura
 Paraneoplastic Myelitis
 Pauci-Immune Vasculitis
@@ -956,7 +848,6 @@ Scleredema Diabeticorum
 Type I Hypersensitivity
 Ullrich-Noonan Syndrome
 Uveomeningoencephalitis
-Weber-Christian Disease
 Woringer Kolopp Disease
 AIDS-Associated Lymphoma
 Aleutian Disease of Mink
@@ -973,6 +864,7 @@ Churg-Strauss Vasculitis
 Delayed Hypersensitivity
 Edematous Ophthalmopathy
 Encephalitis Periaxialis
+Exercise-Induced Asthmas
 Familial Feltys Syndrome
 Familial Turner Syndrome
 Granulomatous Slack Skin
@@ -998,3 +890,111 @@ Schonlein-Henoch Purpura
 Secondary CNS Vasculitis
 Sudden Onset Scleroderma
 Thrombocytopenic Purpura
+Toxicodendron Dermatitis
+Type 1 Diabetes Mellitus
+Type IV Hypersensitivity
+Vaccination Encephalitis
+Wissler-Fanconi Syndrome
+X-Linked Alport Syndrome
+Acute Rheumatic Arthritis
+Acute Transverse Myelitis
+Autosomal Recessive HIESs
+Balo Concentric Sclerosis
+Brittle Diabetes Mellitus
+Budgerigar Fancier's Lung
+Chondromalacia of Bronchi
+Chondromalacia of Trachea
+Circumscribed Scleroderma
+Cockayne-Touraine Disease
+Congestive Ophthalmopathy
+Connective Tissue Disease
+Deltaretrovirus Infection
+Drug-Induced Hyperthermia
+Dysthyroid Ophthalmopathy
+Familial Felty's Syndrome
+Giant Follicular Lymphoma
+Hallopeau-Siemens Disease
+Henoch-Schoenlein Purpura
+Hydrops Fetalis Nonimmune
+Hyperimmunoglobulinemia D
+Idiopathic Hydrops Fetali
+IgG4-Related Hypophysitis
+IgG4-related Pancreatitis
+Inborn Errors of Immunity
+Invasive Trichosporonosis
+Linear IgA IgG Dermatosis
+Lupus Meningoencephalitis
+Malignant Lymphogranuloma
+Marchesani-Weill Syndrome
+Membranous Glomerulopathy
+Moersch-Woltmann Syndrome
+Newborn Hemolytic Disease
+Pfaundler-Hurler Syndrome
+Postvaccinal Encephalitis
+Prieur-Griscelli Syndrome
+Primary Effusion Lymphoma
+Primary Macroglobulinemia
+Schoenlein-Henoch Purpura
+Tree Nut Hypersensitivity
+Type III Hypersensitivity
+Undifferentiated Lymphoma
+Acute Articular Rheumatism
+Acute Lymphocytic Leukemia
+Adult Type Dermatomyositis
+Adult-Onset Stills Disease
+Airway Hyperresponsiveness
+Allergic Encephalomyelitis
+ANCA-Associated Vasculitis
+Anti-Phospholipid Syndrome
+Arylsulfatase B Deficiency
+Bee Sting Hypersensitivity
+Birdshot Retinochoroiditis
+Chronic Lymphatic Leukemia
+Connective Tissue Neoplasm
+Devic Neuromyelitis Optica
+Diabetes Mellitus Type 1.5
+Diffuse Cerebral Sclerosis
+Diffuse Systemic Sclerosis
+Dust Mite Hypersensitivity
+Exercise-Induced Urticaria
+Extracutaneous Mastocytoma
+Groundnut Hypersensitivity
+HIV Lipodystrophy Syndrome
+HIV-Associated Enteropathy
+HIV-Associated Nephropathy
+Homologous Wasting Disease
+Hunter Syndrome Gargoylism
+Hurler Syndrome Gargoylism
+Immediate Hypersensitivity
+Liposclerotic Mesenteritis
+Neonatal Myasthenia Gravis
+Non-Immune Hydrops Fetalis
+Post-Vaccinal Encephalitis
+Seasonal Allergic Rhinitis
+Small Lymphocytic Lymphoma
+Toxic Epidermal Necrolyses
+Type 1.5 Diabetes Mellitus
+Acute Autoimmune Neuropathy
+Acute Biphenotypic Leukemia
+Aggressive NK Cell Leukemia
+AIDS-Associated Enteropathy
+Airway Hyper-Responsiveness
+Allergic Cutaneous Angiitis
+ANCA-Associated Vasculitide
+Antenatal Myasthenia Gravis
+Anti-MuSK Myasthenia Gravis
+Autoimmune Thrombocytopenia
+B-Cell Lymphocytic Leukemia
+Balo's Concentric Sclerosis
+Biphenotypic Acute Leukemia
+Complement 3 Glomerulopathy
+Devics Neuromyelitis Optica
+Diffuse Large-Cell Lymphoma
+Diffuse Mixed-Cell Lymphoma
+Giant Cell Aortic Arteritis
+Horton Giant Cell Arteritis
+Hypersensitivity Vasculitis
+Idiopathic AIDS Enteropathy
+IgG4-Related Kidney Disease
+Infiltrative Ophthalmopathy
+Intermediate-Grade Lymphoma

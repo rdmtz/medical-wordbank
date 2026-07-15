@@ -13,9 +13,6 @@ Churg-Strauss syndrome
 Ehlers-Danlos syndrome
 Peutz-Jeghers syndrome
 Wegener granulomatosis
-Hair
-Skin
-Wool
 Yaws
 Pinta
 Scaby
@@ -59,7 +56,6 @@ Psoriasis
 Urticaria
 Anetoderma
 Angioedema
-Animal Fur
 Cutis Laxa
 Dermatitis
 Erysipelas
@@ -95,7 +91,6 @@ Tinea Cruris
 Tinea Favosa
 Acne Vulgaris
 Alternariosis
-Animal Scales
 Blastomycosis
 Cholesteatoma
 Diabetic Foot
@@ -114,9 +109,9 @@ Rhinoscleroma
 Tinea Capitis
 Acrodermatitis
 Cold Urticaria
-CREST Syndrome
 Darier Disease
 Dermatomycosis
+Drug Eruptions
 Epidermal Cyst
 Herpes Simplex
 Hypertrichosis
@@ -127,14 +122,11 @@ Lichen Nitidus
 Lupus Vulgaris
 Onchocerciasis
 Pressure Ulcer
-Serum Sickness
 Sporotrichosis
-Sweet Syndrome
 Varicose Ulcer
 Acne Conglobata
 Alopecia Areata
 Behcet Syndrome
-Bowen's Disease
 Dermatomyositis
 Follicular Cyst
 Foot Dermatosis
@@ -143,7 +135,6 @@ Herpes Labialis
 Keratoacanthoma
 Neurodermatitis
 Pilonidal Sinus
-Port-Wine Stain
 Pruritus Vulvae
 Radiodermatitis
 Raynaud Disease
@@ -152,7 +143,6 @@ Cryoglobulinemia
 Erythema Ab Igne
 Erythema Nodosum
 Hypopigmentation
-LEOPARD Syndrome
 Nicolau Syndrome
 Pityriasis Rosea
 Scalp Dermatosis
@@ -170,7 +160,6 @@ Hyperpigmentation
 Digital Dermatitis
 Erythema Induratum
 Granuloma Annulare
-Hand-Foot Syndrome
 Livedo Reticularis
 Morgellons Disease
 Netherton Syndrome
@@ -191,7 +180,6 @@ Polyarteritis Nodosa
 Pyoderma Gangrenosum
 Scleredema Adultorum
 Urticaria Pigmentosa
-Yellow Nail Syndrome
 Condylomata Acuminata
 Epidermolysis Bullosa
 Livedoid Vasculopathy
@@ -217,7 +205,6 @@ Papillon-Lefevre Disease
 Pityriasis Rubra Pilaris
 Pseudoxanthoma Elasticum
 Sjogren-Larsson Syndrome
-Stevens-Johnson Syndrome
 Basal Cell Nevus Syndrome
 Cronkhite-Canada Syndrome
 Hermanski-Pudlak Syndrome
@@ -260,14 +247,9 @@ Acute Generalized Exanthematous Pustulosis
 Angiolymphoid Hyperplasia with Eosinophilia
 Blastic Plasmacytoid Dendritic Cell Neoplasm
 Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis
-Acne
 DSAP
-Rash
-Scar
 Corns
 Lyell
-Sweet
-Wells
 Grover
 Pasini
 Civatte
@@ -275,24 +257,20 @@ Pierini
 Chloasma
 Furuncle
 Ophiasis
-Excessive
 Intrinsic
 Xeroderma
 Anhidrosis
 Eumycetoma
-Hair color
 Leukoderma
 Omphalitis
 Pemphigoid
 Pilar Cyst
-Variations
 Dyshidrosis
 Keratoderma
 Pediculosis
 Polytrichia
 Acne tropica
 Atrophoderma
-Beau's lines
 Black Piedra
 Bromhidrosis
 Erythematous
@@ -300,13 +278,11 @@ Hypogalactia
 Phakomatosis
 Poikiloderma
 Pseudopelade
-Skin changes
 White Piedra
 Acne excoriee
 Chromhidrosis
 Chromomycosis
 Furuncle hand
-Nail disorder
 Sclerodactyly
 Tinea Unguium
 Xerosis cutis
@@ -324,7 +300,6 @@ Flexural eczema
 Gianotti-Crosti
 Harlequin Fetus
 Lichen striatus
-Local infection
 Ocular Albinism
 Onychogryphosis
 Pityriasis alba
@@ -493,7 +468,6 @@ Poikiloderma vasculare atrophicans
 Postinflammatory hyperpigmentation
 Acrodermatitis chronica atrophicans
 Irritant contact dermatitis related
-Pressure-induced deep tissue damage
 Transepidermal elimination disorder
 Localized connective tissue disorder
 Folliculitis ulerythematosa reticulata
@@ -505,7 +479,6 @@ Congenital Bullous Ichthyosiform Erythroderma
 Disseminated Superficial Actinic Porokeratosis
 Bleb
 EPPK
-Nail
 Wart
 Boils
 BPDCN
@@ -514,6 +487,7 @@ CINCA
 CIndU
 Favus
 FCAS1
+Hairs
 IOMID
 NBCCS
 NOMID
@@ -533,7 +507,6 @@ Toenail
 Tylosis
 Verruca
 Baldness
-Bed Sore
 Dew Itch
 Exanthem
 Keratoma
@@ -541,15 +514,14 @@ Melanism
 Pruritis
 Ringworm
 Syphilid
-Cold Sore
+Bed Sores
 Frambesia
-Hair Loss
 Jock Itch
 Morgellon
 Pompholyx
 Psoriases
 Seborrhea
-Skin Rash
+Cold Sores
 Dermatosis
 Fetal Hair
 Fingernail
@@ -562,16 +534,13 @@ Vesication
 Adiposalgia
 Donovanosis
 Ground Itch
+Hair Losses
 Madura Foot
 Morgellon's
-Nail Fungus
 Necrobiosis
 Nodose Hair
 Onycholyses
-Skin Cancer
 Sweat Gland
-Trench Feet
-Trench Foot
 Type 1 FFDD
 Type 2 FFDD
 Type 3 FFDD
@@ -579,18 +548,13 @@ Type 4 FFDD
 Acantholyses
 Acne Inversa
 Acne Rosacea
-Animal Scale
-Athlete Foot
-Breast Tumor
 CST Syndrome
 Dermal Scale
 Dermatolyses
 Dermatolysis
 Erythroderma
 Fong Disease
-Foot Disease
 Genital Wart
-Hair Disease
 Hopf Disease
 Hydradenitis
 Hyperidrosis
@@ -598,34 +562,27 @@ Ingrown Nail
 Ito Syndrome
 Kerion Celsi
 Lentiginosis
-Nail Disease
 Phacomatosis
 Photoallergy
 Prickly Heat
 Rodent Ulcer
-Skin Disease
+Skin Cancers
 Skin Fistula
 Stasis Ulcer
 Tay Syndrome
 UDA Syndrome
 Venous Ulcer
-Athletes Foot
 Atopic Eczema
 Bazin Disease
-BIDS Syndrome
-Bowen Disease
-Breast Cancer
 Chlorine Acne
 CRST Syndrome
 Degos Disease
 Dermal Scales
 Dermatomegaly
 Diabetic Feet
-Drug Eruption
 Eccrine Gland
 EGPA Disorder
 Fever Blister
-Fifth Disease
 Frey Syndrome
 HBOC Syndrome
 Hypomelanosis
@@ -636,16 +593,13 @@ Maduromycosis
 Mal de Meleda
 Monilethrices
 Morbus Dercum
-Oriental Sore
 Parapsoriases
 Phototoxicity
 Piebald Trait
 Plantar Ulcer
-Pressure Sore
 Quincke Edema
 Scrofuloderma
 Seip Syndrome
-Sixth Disease
 Skin Neoplasm
 Skin Syphilis
 Venereal Wart
@@ -653,19 +607,16 @@ White Atrophy
 Acral Form EBS
 Ander Syndrome
 Apocrine Gland
-Athlete's Foot
 Bazins Disease
 Behcet Disease
-Breast Disease
+BIDS Syndromes
 Bullous Lesion
-Cancer of Skin
 CINCA Syndrome
 Contact Eczema
 Cutis Elastica
 Decubitus Sore
 Degos Syndrome
 Dercum Disease
-DRESS Syndrome
 Goltz Syndrome
 Henoch Purpura
 Hidrosadenitis
@@ -684,10 +635,10 @@ Nevus Flammeus
 Ocular Rosacea
 Onchocerciases
 Plica polonica
+Pressure Sores
 Quinckes Edema
 Ritter Disease
 Trichophytosis
-UPS Deficiency
 Acellular Dermi
 Acne Keloidalis
 Acral Form EBSs
@@ -698,12 +649,14 @@ Brauer Syndrome
 Breast Adenosis
 Breast Neoplasm
 Collodion Fetus
+CREST Syndromes
 Cryopyrinopathy
 Cuticular Scale
 Cutis Marmorata
 Dariers Disease
 Decubitus Ulcer
 Dercums Disease
+DRESS Syndromes
 Duhring Disease
 Epidermal Scale
 Frey's Syndrome
@@ -723,25 +676,21 @@ Madelung's Neck
 Menkea Syndrome
 Menkes Syndrome
 Menkes' Disease
-Murray Syndrome
 Onychocryptosis
 PBGD Deficiency
 Photodermatitis
 PIBIDS Syndrome
 Ppox Deficiency
-Pressure Injury
 Quincke's Edema
 Rhus Dermatitis
 Ritters Disease
 Sarcoptic Mange
 Sebaceous Gland
-Sweets Syndrome
 UROS Deficiency
 Ander's Syndrome
 Bovine Foot Wart
 Breast Carcinoma
 Breast Dysplasia
-Cancer of Breast
 Cuticular Scales
 Darier's Disease
 Dercum's Disease
@@ -766,13 +715,14 @@ Lyell's Syndrome
 Madelung Disease
 Partial Albinism
 Pattern Baldness
+Port-Wine Stains
 Puretic Syndrome
 Raynauds Disease
 Ritter's Disease
 Roseola Infantum
+Serum Sicknesses
 Setleis Syndrome
 Skin Mastocytoma
-Sweet's Syndrome
 Takayasu Disease
 Urticarial Wheal
 Allergic Angiitis
@@ -783,7 +733,6 @@ Cafe-au-Lait Spot
 Clouston Syndrome
 Cold Panniculitis
 Cranial Arteritis
-Creeping Eruption
 Duhring's Disease
 Dunnigan Syndrome
 Eczema Vaccinatum
@@ -798,9 +747,9 @@ Herlitz's Disease
 Juvenile Myositis
 Juvenile Xanthoma
 Kawasaki Syndrome
+LEOPARD Syndromes
 Livedo Vasculitis
 Madelungs Disease
-Male Breast Tumor
 Mammary Dysplasia
 Netherton Disease
 Nicolaus Syndrome
@@ -812,7 +761,6 @@ Pulseless Disease
 Raynaud's Disease
 Schamberg Disease
 Skin Mastocytosis
-Skin Tuberculosis
 Takayasu Syndrome
 von Frey Syndrome
 Acneiform Eruption
@@ -821,9 +769,9 @@ Adenosis of Breast
 Bacillary Peliosis
 Bullous Dermatosis
 Buschke Scleredema
-Cancer of the Skin
 Cloustons Syndrome
 Contact Dermatitis
+Creeping Eruptions
 Cutaneous Albinism
 Cutaneous Syphilis
 Dyshidrotic Eczema
@@ -842,11 +790,9 @@ Kinky Hair Disease
 Lactation Disorder
 Lamellar Ichthyose
 Ledderhose Disease
-Leopard Syndrome 1
 Lichenoid Eruption
 Lupus Panniculitis
 Madelung's Disease
-Male Breast Cancer
 Nicolau's Syndrome
 Nuchal Keloid Acne
 Oral Lichen Planus
@@ -856,7 +802,6 @@ Primary Anetoderma
 Rheumatoid Purpura
 Schambergs Disease
 Temporal Arteritis
-Viral Skin Disease
 von Freys Syndrome
 Acanthosis Nigrican
 Aquagenic Urticaria
@@ -865,7 +810,6 @@ Aural Cholesteatoma
 Baillarger Syndrome
 Buschkes Scleredema
 Clouston's Syndrome
-Contact Sensitivity
 Dermatitis Venenata
 Diffuse Scleroderma
 Digitate Dermatosis
@@ -874,7 +818,7 @@ Giant Cell Aortitis
 Gilchrist's Disease
 Gomm-Button Disease
 Habermann's Disease
-Hair-Brain Syndrome
+Hand-Foot Syndromes
 Impetigo Contagiosa
 Infant Gynecomastia
 Invasive Fusariosis
@@ -910,7 +854,6 @@ Bullous Mastocytosis
 Bullous Skin Disease
 Buruli Ulcer Disease
 Buschke's Scleredema
-Cancer of the Breast
 Cutaneous Vasculitis
 Darier-White Disease
 Dermal Alternariosis
@@ -919,7 +862,7 @@ Estrogen-Related HAE
 Follicular Mucinosis
 Fox-Fordyce Syndrome
 Fungal Skin Diseases
-Genetic Skin Disease
+Hair-Brain Syndromes
 Harlequin Ichthyosis
 Ichthyosis Congenita
 Ichthyosis Simplices
@@ -985,11 +928,10 @@ Phototoxic Dermatitis
 Pigmentation Disorder
 Poison Ivy Dermatitis
 Psoriatic Arthropathy
-Vascular Skin Disease
+Yellow Nail Syndromes
 Alopecia Circumscripta
 American Leishmaniasis
 Bacillary Angiomatosis
-Bacterial Skin Disease
 Basal Cell Epithelioma
 Bloch-Siemens Syndrome
 Breast Malignant Tumor
@@ -998,3 +940,61 @@ Dermatitis Exfoliative
 Dermatitis Seborrheica
 Dermatophyte Infection
 Digital Papillomatosis
+Ectodermal Dysplasia 1
+Estrogen-Sensitive HAE
+Fibrocystic Mastopathy
+Gestational Pemphigoid
+Hemorrhagic Vasculitis
+Human Mammary Neoplasm
+Ichthyosis Congenita I
+Keloidal Blastomycosis
+Keratinocyte Carcinoma
+Keratosis Follicularis
+Livedo-like Dermatitis
+Maculopapular Exanthem
+Nevoxanthoendothelioma
+Palmoplantar Keratosis
+Papulopustular Rosacea
+Parasitic Skin Disease
+Punctate Porokeratosis
+Swedish Type Porphyria
+Tinea Capitis Profunda
+Turner-Kieser Syndrome
+Vesicular Skin Disease
+Yellow-Mutant Albinism
+Young Female Arteritis
+Acellular Dermal Tissue
+Adolescent Gynecomastia
+Allergic Granulomatosis
+Aplasia Cutis Congenita
+Brauer-Setleis Syndrome
+Bullous Type Ichthyosis
+C1 Inhibitor Deficiency
+Chronic Cystic Mastitis
+Collodion Baby Syndrome
+Congenital Hypocupremia
+Congenital Pachyonychia
+Congenital Poikiloderma
+Cutaneous Alternariosis
+Cutaneous Calcification
+Cutaneous Larva Migrans
+Cutaneous Leishmaniases
+Cutaneous Lichen Planus
+Desquamation of Newborn
+Disseminated Fusariosis
+Eczematous Skin Disease
+Essential Polyarteritis
+Familial Cold Urticaria
+Female Pattern Baldness
+Folliculitis Keloidalis
+Gustatory Hyperhidrosis
+Harlequin Baby Syndrome
+Human Mammary Carcinoma
+Ichthyosis Bullous Type
+Ichthyosis Congenita II
+Jackson-Lawler Syndrome
+Kohlmeier-Degos Disease
+Lacazia loboi Infection
+Lacaziosis-like Disease
+Male Breast Enlargement
+Microglandular Adenosis

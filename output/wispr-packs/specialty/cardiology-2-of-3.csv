@@ -1,98 +1,9 @@
-Giant Urticaria
-Heart Ventricle
-Hortons Disease
-Innominate Vein
-Kearns Syndrome
-Kent-His Bundle
-Lacunar Infarct
-Lindaus Disease
-Livedo Racemosa
-Mesenteric Vein
-Mitral Stenosis
-Osler's Disease
-Pataus Syndrome
-Persistent LSVC
-Quincke's Edema
-Right Ventricle
-Sinuatrial Node
-Splenic Infarct
-Sturge Syndrome
-Susacs Syndrome
-SVC Duplication
-SVC Obstruction
-Tachyarrhythmia
-Triatrial Heart
-Two Vessel Cord
-Vascular Injury
-Vascular Intima
-A-V Dissociation
-Active Hyperemia
-Arteria Poplitea
-Atherothrombosis
-Atrium Appendage
-AVM Intracranial
-Brain Hemorrhage
-Brain Thrombosis
-Brainstem Stroke
-Buergers Disease
-Cardiac Aneurysm
-Cardiac Disorder
-Cardiac Myoblast
-Cardiac Neoplasm
-Cardiac Toxicity
-Carotid Bulb Web
-Cerebral Embolus
-Cerebral Infarct
-Chiaris Syndrome
-Chylopericardium
-Clarkson Disease
-Cockett Syndrome
-Cogan's Syndrome
-Crossed Embolism
-Descending Aorta
-DiGeorge Anomaly
-Ebsteins Anomaly
-Fallot Tetralogy
-Fallot's Trilogy
-Fascicular Block
-Foville Syndrome
-Horton's Disease
-Immunothrombosis
-Ischaemic Stroke
-Ischemic Colitis
-Ivemark Syndrome
-Kartagener Triad
-Kearns' Syndrome
-Lacunar Dementia
-Lacunar Syndrome
-Lemierre Disease
-Lindau's Disease
-LVOT Obstruction
-Marfans Syndrome
-Microvasculature
-Miliary Aneurysm
-Mycotic Aneurysm
-Myeloma-Multiple
-Myocardial Tumor
-Papillary Muscle
-Patau's Syndrome
-Phlebothrombosis
-Pre-Hypertension
-Raynauds Disease
-Recipient Vessel
-RVOT Obstruction
-Scimitar Anomaly
-Siewert Syndrome
-Sino-Atrial Node
-Sinu-Atrial Node
-Sinus Arrhythmia
 Sinus Thrombosis
 Subclavian Steal
 Susac's Syndrome
 Takayasu Disease
 Turners Syndrome
-Vascular Disease
-Air-Blood Barrier
+Two Vessel Cords
 Allergic Angiitis
 Angina Syndrome X
 Angina X Syndrome
@@ -103,7 +14,6 @@ Arch of the Aorta
 Asplenia Syndrome
 Auricular Flutter
 Behcet's Syndrome
-Benedict Syndrome
 Bouillaud Disease
 Cardiac Carcinoma
 Cardiac Ventricle
@@ -123,13 +33,12 @@ Fusiform Aneurysm
 Heart Abnormality
 Heart Enlargement
 Heart Hypertrophy
-Heart Muscle Cell
 Infected Aneurysm
 Innominate Artery
 Kartageners Triad
 Kawasaki Syndrome
-Left Main Disease
 Lemierres Disease
+LEOPARD Syndromes
 Leriches Syndrome
 Livedo Vasculitis
 Macroglobulinemia
@@ -160,6 +69,7 @@ Tunica Adventitia
 Vascular Neoplasm
 Venous Congestion
 Adventitial Tissue
+Air-Blood Barriers
 Alagilles Syndrome
 Apical-Variant HCM
 Arterial Hyperemia
@@ -167,11 +77,10 @@ Arterial Occlusion
 Bacillary Peliosis
 Bacterial Aneurysm
 Binswanger Disease
+Blood-Air Barriers
 Bouillauds Disease
 Brain Stem Infarct
 Brugada Syndrome 1
-Cardiac Concussion
-Cardiac Syndrome X
 Carotid Artery Web
 Carotid Thrombosis
 Cerebral Vasospasm
@@ -188,13 +97,9 @@ Kartagener's Triad
 Lacunar Infarction
 Lemierre's Disease
 Lemierres Syndrome
-Leopard Syndrome 1
 Leriche's Syndrome
 Long QT Syndrome 1
 Long QT Syndrome 7
-Louis-Bar Syndrome
-Low Blood Pressure
-Low Cardiac Output
 Myocardial Disease
 Myocardial Failure
 Myocardial Infarct
@@ -222,8 +127,8 @@ Temporal Arteritis
 Torsade de Pointes
 Trisomy E Syndrome
 Vascular Cephalgia
+Vascular Dementias
 Watermelon Stomach
-Adam-Stokes Attacks
 Adventitious Tissue
 Alagille Syndrome 1
 Alagille Syndrome 2
@@ -235,11 +140,10 @@ Atrial Extrasystole
 Auricular Appendage
 Binswangers Disease
 Bouillaud's Disease
-Brain-Blood Barrier
 Brugada ECG Pattern
+Cardiac Concussions
 Cardiac Dysrhythmia
 Cardiac Hypertrophy
-Cardiac Muscle Cell
 Cardiac Sinus Pause
 Cerebral Angiospasm
 Cerebral Thrombosis
@@ -251,10 +155,7 @@ Fibrous Pericardium
 Floppy Mitral Valve
 Giant Cell Aortitis
 Heart Septal Defect
-Heart Valve Disease
 Hemostatic Disorder
-High Blood Pressure
-High Cardiac Output
 Hypertensive Crises
 Ischemic Myelopathy
 Isolated Levocardia
@@ -279,16 +180,18 @@ Virchow-Robin Space
 Visceral Heterotaxy
 Wallenberg Syndrome
 Weber-Osler Disease
-White Coat Syndrome
 Angiomatosis Retinae
 Aortic Arch Aneurysm
 Aortic Heart Disease
 Aortic Regurgitation
 Binswanger's Disease
+Blood-Brain Barriers
+Blood-Nerve Barriers
 Brachiocephalic Vein
+Brain-Blood Barriers
 Brainstem Infarction
+Bundle-Branch Blocks
 Cardiac Sinus Arrest
-Cardiac Sudden Death
 Cardioembolic Stroke
 Cardiorenal Syndrome
 Cavernous Hemangioma
@@ -301,10 +204,10 @@ Eisenmenger Syndrome
 Eisenmengers Complex
 Estrogen-Related HAE
 Heart Decompensation
-Heart Pick's Disease
+High Blood Pressures
+High Cardiac Outputs
 Intracranial Sinuses
 Kartageners Syndrome
-Male Turner Syndrome
 Mitral Insufficiency
 Mitral Regurgitation
 Naffziger's Syndrome
@@ -324,12 +227,9 @@ Retinal Blood Vessel
 Right Gastric Artery
 Schwartzman Reaction
 Sinotubular Junction
-Stokes-Adams Attacks
-Sudden Cardiac Death
 Takayasu's Arteritis
 Taussig-Bing Anomaly
 Testis-Blood Barrier
-Turner-Like Syndrome
 Vascular Endothelium
 Vascular Hypotension
 Visceral Pericardium
@@ -338,7 +238,6 @@ Wallenbergs Syndrome
 Ward-Romano Syndrome
 Weber-Osler Syndrome
 Acute Ischemic Stroke
-Adverse Cardiac Event
 Anaphylactoid Purpura
 Angiokeratoma Diffuse
 Aortic Valve Disorder
@@ -348,13 +247,9 @@ Basilar Insufficiency
 Brain Anoxia-Ischemia
 Brain Ischemia-Anoxia
 Brain Stem Infarction
-Brain Vascular Injury
-Brain Vascular Trauma
 Branch Vein Occlusion
-Broken Heart Syndrome
 Capillary Endothelium
 Cardio-embolic Stroke
-Cardiovascular Stroke
 Carotid Artery Plaque
 Carotid Artery Trauma
 Cerebral Artery Spasm
@@ -386,27 +281,22 @@ Noonan-Ehmke Syndrome
 Parkes Weber Syndrome
 Pericardial Tamponade
 Peripheral Angiopathy
-Pick Disease of Heart
 Postphlebitic Disease
 Premature Atrial Beat
 Primary Adhalinopathy
 Primary Erythermalgia
 Pseudoglycogenosis II
 Renal Artery Stenosis
-Reno-Cardiac Syndrome
 Retinal Macroaneurysm
 Retinal Microaneurysm
 Retinal-Blood Barrier
 Sinoatrial Arrhythmia
 Sinoatrial Exit Block
 Stable Angina Pectori
-Stokes-Adams Syndrome
 Strawberry Hemangioma
 Stress Cardiomyopathy
-Sudden Cardiac Arrest
 Systolic Hypertension
 Tunica Intima Vasorum
-Vascular Brain Injury
 Vascular Malformation
 Wallenberg's Syndrome
 XO Gonadal Dysgenesis
@@ -428,7 +318,7 @@ Brain Arterial Disease
 Brain Hypoxia-Ischemia
 Brain Ischemia-Hypoxia
 Cardiopulmonary Arrest
-Cardiovascular Disease
+Cardiovascular Strokes
 Carotid Artery Disease
 Carotid False Aneurysm
 Carotid Pseudoaneurysm
@@ -452,19 +342,18 @@ Infective Endocarditis
 Intracranial Vasospasm
 Ischemic Heart Disease
 Lutembacher's Syndrome
-Male Turner's Syndrome
 Malignant Hypertension
 Marfan Syndrome Type 1
 Marfan Syndrome Type 2
 Multi-Infarct Dementia
 Myocardial Hibernation
-Old Silk Route Disease
 Phlegmasia Alba Dolens
 Preexcitation Syndrome
 Primary Cardiomyopathy
 Primary CNS Vasculitis
 Prolapsed Mitral Valve
 Reciprocal Tachycardia
+Reno-Cardiac Syndromes
 Retinal Telangiectases
 Right Atrial Isomerism
 Schwartzman Phenomenon
@@ -474,11 +363,8 @@ Subdivided Left Atrium
 Surdo-Cardiac Syndrome
 Systolic Heart Failure
 Tricuspid Incompetence
-Triple Symptom Complex
 Valvular Heart Disease
-Vascular Smooth Muscle
 Venous Stasis Syndrome
-Watson-Miller syndrome
 Young Female Arteritis
 Acute Subdural Hematoma
 Acute Thrombotic Stroke
@@ -493,14 +379,11 @@ Basilar Artery Aneurysm
 Basilar Artery Ischemia
 Basilar Artery Stenosis
 Blood Vessel Dissection
-Brain Vascular Accident
-Brain Vascular Disorder
 Brain Venous Infarction
 C1 Inhibitor Deficiency
 Carotid Artery Disorder
 Carotid Artery Stenosis
 Carotid Atherosclerosis
-Cerebral Artery Disease
 Cerebral Venous Angioma
 Congenital Heart Defect
 Diastolic Heart Failure
@@ -524,7 +407,6 @@ Nonthrombopenic Purpura
 Papillary Fibroelastoma
 Pauci-Immune Vasculitis
 Penetrating Ulcer Aorta
-Pick's Disease of Heart
 Posterior Tibial Artery
 Primary Erythromelalgia
 Pulmonary Regurgitation
@@ -556,7 +438,6 @@ Atrial Premature Complex
 Bartholin-Patau Syndrome
 Brain Perivascular Space
 Brugada Type ECG Pattern
-Cardiovascular Infection
 Cardiovertebral Syndrome
 Carotid Arterial Disease
 Carotid Artery Narrowing
@@ -588,8 +469,6 @@ Henoch-Schonlein Purpura
 Internal Elastic Lamella
 Internal Thoracic Artery
 Intracerebral Hemorrhage
-Left Bundle-Branch Block
-Left-Sided Heart Failure
 LV Diastolic Dysfunction
 Penetrating Aortic Ulcer
 Persistent Ostium Primum
@@ -651,30 +530,25 @@ Heubner Artery Infarction
 Hyperglobulinemic Purpura
 Intramural Hematoma Aorta
 Klippel-Trenaunay Disease
-Left Bundle Branch of His
+Left Bundle-Branch Blocks
 Lupus Meningoencephalitis
 Mahaim-Type Preexcitation
 Mitral Valve Incompetence
 Optic Ischemic Neuropathy
 Osler-Rendu-Weber Disease
-Peripheral Artery Disease
 Pharyngeal Pouch Syndrome
 Polynesian Bronchiectases
 Polynesian Bronchiectasis
 Postresuscitation Disease
-Premature Cardiac Complex
 Primary Macroglobulinemia
 Pulmonary Artery Stenosis
 Pulmonary Thromboembolism
 Reciprocating Tachycardia
 Rendu-Osler-Weber Disease
-Right Bundle-Branch Block
-Right-Sided Heart Failure
 Scalenus Anticus Syndrome
 Schoenlein-Henoch Purpura
 Sinus Sagittalis Superior
 Sneddon-Champion Syndrome
-Spinal Cord-Blood Barrier
 Sturge-Weber Phakomatosis
 Tako-Tsubo Cardiomyopathy
 Thoracic Aorta Dissection
@@ -721,7 +595,7 @@ Premature Ventricular Beat
 Primary Myocardial Disease
 Restrictive Cardiomyopathy
 Right Aortic Arch Syndrome
-Right Bundle Branch of His
+Right Bundle-Branch Blocks
 Secondary Moyamoya Disease
 Septic Cavernous Sinusitis
 Subclavian Artery Stenosis
@@ -741,7 +615,6 @@ Ascending Aortic Dissection
 Basal Ganglionic Hemorrhage
 Binswanger's Encephalopathy
 Brain Vascular Malformation
-Cardiovascular Tuberculosis
 Carotid Pseudovalvular Fold
 CPEO with Ragged Red Fibers
 Cranial Epidural Hemorrhage
@@ -765,7 +638,6 @@ Intracranial Vascular Spasm
 Intracranial Venous Angioma
 Ischemia-Reperfusion Injury
 Juvenile Temporal Arteritis
-Low Cardiac Output Syndrome
 Lymphoplasmacytoid Lymphoma
 Nonthrombocytopenic Purpura
 Obstructive Subaortic Conus
@@ -798,6 +670,7 @@ Familial Atrial Fibrillation
 Glycogen Storage Disease IIb
 Great Arteries Transposition
 Gronblad-Strandberg Syndrome
+Hand-Arm Vibration Syndromes
 Hereditary Angioedema Type 1
 Hereditary Angioedema Type I
 Interatrial Conduction Delay
@@ -806,11 +679,9 @@ Isolated Clinic Hypertension
 Left Ventricular Dysfunction
 Left Ventricular Hypertrophy
 Lentiginosis Cardiomyopathic
-Major Adverse Cardiac Events
 Mesenteric Venous Thrombosis
 Mitral Click-Murmur Syndrome
 Multiple Lentigines Syndrome
-Out-of-Hospital Heart Arrest
 Paroxysmal Nocturnal Dyspnea
 Periventricular Leucomalacia
 Periventricular Leukomalacia
@@ -827,7 +698,6 @@ Traumatic Pontine Hemorrhage
 Tricuspid Valve Incompetence
 Vascular Hemostatic Disorder
 Vieseaux-Wallenberg Syndrome
-Acute Onset Vascular Dementia
 Allergic Cutaneous Vasculitis
 Aortic Supravalvular Stenosis
 Aortic Valvular Heart Disease
@@ -838,14 +708,12 @@ Brain Embolism and Thrombosis
 Branch Retinal Vein Occlusion
 Cavernous Hemangioma of Brain
 Cerebral Cavernous Hemangioma
-Cerebral Small Vessel Disease
 Cerebrovascular Insufficiency
 Coarctation of Aorta Dominant
 Common Carotid Artery Disease
 Cranial Extradural Hemorrhage
 Cutaneous Allergic Vasculitis
 Endomyocardial Fibroelastosis
-Female Pseudo-Turner Syndrome
 Groenblad-Strandberg Syndrome
 Hereditary Angioedema Type II
 Hereditary Dystopic Lipidosis
@@ -857,9 +725,10 @@ Intracranial Sinus Thrombosis
 Intracranial Vascular Disease
 Left-Sided Superior Vena Cava
 Lenticulostriate Vasculopathy
-Middle Cerebral Artery Stroke
 Ophthalmoplegia Plus Syndrome
+Out-of-Hospital Heart Arrests
 Persistent Truncus Arteriosus
+Post-Cardiac Arrest Syndromes
 Post-Infarction Heart Rupture
 Premature Ventricular Complex
 Progressive Autonomic Failure
@@ -879,11 +748,11 @@ Ventricular Free Wall Rupture
 Ventricular Premature Complex
 Volkmann Ischemic Contracture
 Wolf-Parkinson-White Syndrome
-Abdominal Compartment Syndrome
 Acute Cerebrovascular Accident
 Allergic Myocardial Infarction
 Angioosteohypertrophy Syndrome
 Anoxic-Ischemic Encephalopathy
+Anterior Compartment Syndromes
 Aortic Valvular Heart Disorder
 Aortic-Left Ventricular Tunnel
 Aorticopulmonary Septal Defect
@@ -933,11 +802,11 @@ Vertebrobasilar Dolichoectasia
 Volkmanns Ischemic Contracture
 Waldenstrom Macroglobulinaemia
 Waldenstroms Macroglobulinemia
+Abdominal Compartment Syndromes
 Allergic Granulomatous Angiitis
 Angio-Osteohypertrophy Syndrome
 Angiokeratoma Corporis Diffusum
 Anomalous Cervical Rib Syndrome
-Anterior Cerebral Artery Stroke
 Aortic-Right Ventricular Tunnel
 Aortico-Left Ventricular Tunnel
 Branch Retinal Artery Occlusion
@@ -960,6 +829,7 @@ Internal Carotid Artery Disease
 Intracerebral Hemorrhage Stroke
 Ischemic-Hypoxic Encephalopathy
 Middle Cerebral Artery Aneurysm
+Out-of-Hospital Cardiac Arrests
 Post-Infarction Cardiac Rupture
 Premature Supraventricular Beat
 Pulmonary Venoocclusive Disease
@@ -998,3 +868,133 @@ Common Carotid Artery Thrombosis
 Congenital Dysplastic Angiopathy
 External Carotid Artery Diseases
 External Carotid Artery Stenosis
+Familial Ventricular Hypertrophy
+Familial Ventricular Tachycardia
+Glycogen Storage Disease Type 2B
+Hypertensive Cerebral Hemorrhage
+Internal Carotid Artery Stenosis
+Intracerebral Hemorrhagic Stroke
+Kearns-Sayre-Shy-Daroff Syndrome
+Klippel-Trénaunay-Weber Syndrome
+Middle Cerebral Artery Occlusion
+Nonocclusive Mesenteric Ischemia
+Patency of the Ductus Arteriosus
+Periventricular Encephalomalacia
+Pontine Capillary Telangiectasia
+Posterior Cerebral Artery Stroke
+Posterior Spinal Artery Syndrome
+Pregnancy Transient Hypertension
+Retinal Arteriolar Macroaneurysm
+Sinus Node Reentrant Tachycardia
+Systemic Capillary Leak Syndrome
+Waldenstrom's Macroglobulinaemia
+3-Methylglutaconicaciduria Type 2
+Acute Mesenteric Arterial Embolus
+Anomalous Pulmonary Venous Return
+Anterior Cerebral Artery Aneurysm
+Anterior Spinal Artery Dissection
+Arterial Thoracic Outlet Syndrome
+Atrioventricular Conduction Block
+Auriculo-Ventricular Dissociation
+Celiac Trunk Compression Syndrome
+Central Nervous System Vasculitis
+Ceramide Trihexosidase Deficiency
+Conotruncal Anomaly Face Syndrome
+Experimental Spinal Cord Ischemia
+Fibromuscular Dysplasia of Artery
+Great Vessels Dextrotransposition
+Idiopathic Dilated Cardiomyopathy
+Intracavitary Tumors of the Heart
+Left Main Coronary Artery Disease
+Lenticulostriate Vascular Disease
+Meningo-Oculo-Facial Angiomatosis
+Mesenteric Vascular Insufficiency
+Middle Cerebral Artery Infarction
+Middle Cerebral Artery Thrombosis
+Myocardial Preinfarction Syndrome
+Paroxysmal Reciprocal Tachycardia
+Patent Ductus Arteriosus Familial
+Perinatal Subarachnoid Hemorrhage
+Postoperative Vasoplegic Syndrome
+Premature Ventricular Contraction
+Quadricuspid Aortic Valve Disease
+ST Elevated Myocardial Infarction
+Sudden Unexplained Death Syndrome
+Thoracoabdominal Aorta Dissection
+Traumatic Intracranial Hemorrhage
+Williams Contiguous Gene Syndrome
+3-Methylglutaconicaciduria Type II
+Aneurysmal Subarachnoid Hemorrhage
+Anterior Ischemic Optic Neuropathy
+Anteroseptal Myocardial Infarction
+Atrial Septal Defect Ostium Primum
+Bacillary Epithelioid Angiomatosis
+Cavernous Angiomatous Malformation
+Central Venous Catheter Thrombosis
+Double Raphe Bicuspid Aortic Valve
+External Carotid Artery Thrombosis
+Extracerebral Cavernous Hemangioma
+Familial Idiopathic Cardiomyopathy
+Hepatic Venous Outflow Obstruction
+Hereditary Ventricular Hypertrophy
+Idiopathic Ventricular Tachycardia
+Internal Carotid Artery Dissection
+Internal Carotid Artery Thrombosis
+Intracerebral Cavernous Hemangioma
+Jervell and Lange-Nielsen Syndrome
+Levotransposition of Great Vessels
+Ostium Primum Atrial Septal Defect
+Paucity of Interlobular Bile Ducts
+Post-operative Vasoplegic Syndrome
+Posterior Cerebral Artery Aneurysm
+Quadricuspid Aortic Valve Disorder
+Retinocochleocerebral Vasculopathy
+Single Raphe Bicuspid Aortic Valve
+Thoracoabdominal Aortic Dissection
+Traumatic Intracerebral Hemorrhage
+Vascular Lenticulostriate Diseases
+Allergic Granulomatous and Angiitis
+Anterior Cerebral Artery Infarction
+Anterolateral Myocardial Infarction
+Brainstem Transient Ischemic Attack
+Cerebral Arteriovenous Malformation
+Cervical-Rib-Cervical-Band Syndrome
+Cutaneous Leukocytoclastic Angiitis
+Cystic Periventricular Leukomalacia
+Deficiency of C1 Esterase Inhibitor
+Diaphragmatic Myocardial Infarction
+Familial Restrictive Cardiomyopathy
+Incomplete Pseudoxanthoma Elasticum
+Intracranial Sinus Thrombophlebitis
+Kearn-Sayre Mitochondrial Cytopathy
+Neurogenic Thoracic Outlet Syndrome
+Post-Traumatic Brainstem Hemorrhage
+Posterior Ischemic Optic Neuropathy
+Pregnancy-Associated Cardiomyopathy
+Quadricuspid Aortic Valve Condition
+Spontaneous Subarachnoid Hemorrhage
+Superior Thoracic Aperture Syndrome
+Thoracic Outlet Neurologic Syndrome
+Acute Inferior Myocardial Infarction
+Acute Mesenteric Arterial Thrombosis
+Allergic Angiitis and Granulomatosis
+Anterior Choroidal Artery Infarction
+Asplenia with Cardiovascular Anomaly
+Brain Stem Transient Ischemic Attack
+Chromosome 7q11.23 Deletion Syndrome
+Congenital Quadricuspid Aortic Valve
+Congenitally Corrected Transposition
+Crescendo Transient Ischemic Attacks
+Degos's Malignant Atrophic Papulosis
+Dextrotransposition of Great Vessels
+Dissecting Vertebral Artery Aneurysm
+Dysautonomic Orthostatic Hypotension
+Familial Cerebral Amyloid Angiopathy
+Familial Hypertrophic Cardiomyopathy
+Hypertensive Intracranial Hemorrhage
+Intracranial Hypertensive Hemorrhage
+Intracranial Subarachnoid Hemorrhage
+Jervell And Lange-Nielsen Syndrome 1
+Kearns-Sayre Mitochondrial Cytopathy
+Left Ventricular Outflow Obstruction
+Loeys-Dietz Aortic Aneurysm Syndrome

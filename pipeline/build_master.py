@@ -65,7 +65,7 @@ def build() -> tuple[Path, list[CanonicalRecord]]:
     # Single consolidated clean + dedupe pass over everything.
     kept, stats = normalize_records(all_records)
     print(f"  normalize: {stats['in']} -> {stats['out']} "
-          f"(rejected {stats['rejected']}, plural-dupes {stats['plural_dupes']}, "
+          f"(rejected {stats['rejected']}, ordinary-English {stats['ordinary_english']}, plural-dupes {stats['plural_dupes']}, "
           f"exact-dupes {stats['exact_dupes']})")
 
     # Pull eponymous terms already in the corpus into the eponyms category.

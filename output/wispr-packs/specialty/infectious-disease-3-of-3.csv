@@ -1,52 +1,3 @@
-Corynebacterium pseudotuberculosis
-Enterohemorrhagic Escherichia coli
-Lymphocytic choriomeningitis virus
-Poult Enteritis Mortality Syndrome
-Vesicular exanthema of swine virus
-Vesicular stomatitis Indiana virus
-Subacute Sclerosing Panencephalitis
-Transmissible gastroenteritis virus
-Central Nervous System Helminthiasis
-Gram-Negative Aerobic Rods and Cocci
-Gram-Positive Endospore-Forming Rods
-Infectious pancreatic necrosis virus
-Staphylococcal Scalded Skin Syndrome
-Aggregatibacter actinomycetemcomitans
-Bovine Virus Diarrhea-Mucosal Disease
-Central Nervous System Viral Diseases
-Hemorrhagic Fever with Renal Syndrome
-HIV-Associated Lipodystrophy Syndrome
-Lactate dehydrogenase-elevating virus
-Leptospira interrogans serovar pomona
-Vesicular stomatitis New Jersey virus
-Gerstmann-Straussler-Scheinker Disease
-Yersinia pseudotuberculosis Infections
-Carbapenem-Resistant Enterobacteriaceae
-Extensively Drug-Resistant Tuberculosis
-Infectious hematopoietic necrosis virus
-Leptospira interrogans serovar canicola
-Central Nervous System Fungal Infections
-Gram-Negative Chemolithotrophic Bacteria
-Gram-Positive Endospore-Forming Bacteria
-Leptospira interrogans serovar australis
-Feline Acquired Immunodeficiency Syndrome
-Leptospira interrogans serovar autumnalis
-Leptospira interrogans serovar hebdomadis
-Murine Acquired Immunodeficiency Syndrome
-Simian Acquired Immunodeficiency Syndrome
-Bifidobacterium longum subspecies infantis
-Gram-Negative Facultatively Anaerobic Rods
-Vancomycin-Resistant Staphylococcus aureus
-Central Nervous System Bacterial Infections
-Central Nervous System Parasitic Infections
-Central Nervous System Protozoal Infections
-Extraintestinal Pathogenic Escherichia coli
-Methicillin-Resistant Staphylococcus aureus
-Mycobacterium avium subsp. paratuberculosis
-Severe Fever with Thrombocytopenia Syndrome
-Middle East Respiratory Syndrome Coronavirus
-Mycobacterium avium-intracellulare Infection
-Porcine Reproductive and Respiratory Syndrome
 Gram-Negative Oxygenic Photosynthetic Bacteria
 Xenotropic murine leukemia virus-related virus
 Leptospira interrogans serovar icterohaemorrhagiae
@@ -57,13 +8,11 @@ BCG
 H5N1
 H5N8
 HPS
-Bone
 DMAC
 HCPS
 SARS
 STEC
 Gumma
-Active
 HTLV-1
 HTLV-I
 Zoster
@@ -75,7 +24,6 @@ Sealpox
 Subacute
 Cutaneous
 H. pylori
-Influenza
 Monkeypox
 Pyothorax
 Varicella
@@ -126,7 +74,6 @@ Pontiac Fever
 Rickettsiosis
 Sandfly Fever
 Severe Sepsis
-Spotted Fever
 Sylvatic raby
 Tinea Unguium
 Wound myiasis
@@ -167,8 +114,6 @@ Mumps arthritis
 Mumps hepatitis
 Mumps nephritis
 Tinea imbricata
-Viral Infection
-Viral Pneumonia
 Bordetella specy
 Clutton's joints
 Epidemic Myalgia
@@ -196,7 +141,6 @@ Hemorrhagic fever
 Measles keratitis
 Mixed pediculosis
 Mumps myocarditis
-O157 as the cause
 Orf virus disease
 Plague meningitis
 Pulmonary anthrax
@@ -224,18 +168,15 @@ Intestinal myiasis
 Multiple papilloma
 Mumps encephalitis
 Mumps pancreatitis
-Ross River disease
 Rubella meningitis
 Tetanus neonatorum
 Typhoid meningitis
-Urban yellow fever
 Varicella myelitis
 Vibrio cholerae 01
 Viral endocarditis
 Viral pericarditis
 Zika Virus Disease
 Amebic lung abscess
-Bacterial Infection
 Candidal meningitis
 Candidal stomatitis
 Chlamydial cystitis
@@ -243,7 +184,6 @@ Clostridium welchii
 Congenital Syphilis
 Cutaneous amebiasis
 Disseminated zoster
-Ebola Virus Disease
 Gonococcal cystitis
 Lepromatous Leprosy
 O'nyong-nyong fever
@@ -297,7 +237,6 @@ Salmonella enteritis
 Salmonella Infection
 Salmonella pneumonia
 Streptococcal sepsis
-Toxic Shock Syndrome
 Toxoplasma hepatitis
 Trichomonal cystitis
 Tuberculous neuritis
@@ -444,7 +383,6 @@ Plasmodium ovale malaria
 Plasmodium vivax Malaria
 Pulmonary cryptococcosis
 Pulmonary sporotrichosis
-Respiratory tuberculosis
 Rickettsia tsutsugamushi
 Salmonella osteomyelitis
 Sporotrichosis arthritis
@@ -474,7 +412,6 @@ Taenia saginata taeniasis
 Tuberculous iridocyclitis
 Ulceroglandular tularemia
 Urogenital trichomoniasis
-West Nile Virus Infection
 Actinomycotic encephalitis
 Asymptomatic neurosyphilis
 Chlamydial lymphogranuloma
@@ -493,7 +430,6 @@ Late syphilitic oculopathy
 Meningococcal encephalitis
 Meningococcal endocarditis
 Meningococcal pericarditis
-Mosquito-borne viral fever
 Oculoglandular listeriosis
 Parastrongylus cantonensis
 Pediculus humanus corporis
@@ -641,13 +577,11 @@ Typhus
 Typhoid
 Pertussis
 Adenovirus
-Influenza Virus
 Herpes Simplex Virus
 Human Papilloma Virus
 Tick-Borne Encephalitis
 Respiratory Syncytial Virus
 Venezuelan Equine Encephalitis
-ARC
 BIV
 BLV
 BSE
@@ -780,7 +714,6 @@ Yeast
 Ascari
 BVDV-1
 BVDV-2
-Cereal
 ciHHV6
 E coli
 EAggEC
@@ -831,6 +764,7 @@ Botryti
 C auris
 Catarrh
 Cecitis
+Cereals
 Cestode
 Chytrid
 ciHHV-6
@@ -838,7 +772,6 @@ ciHHV6A
 ciHHV6B
 Ciliata
 Conidia
-COVID19
 Cow Pox
 Cowdria
 Creopus
@@ -872,7 +805,6 @@ Alastrim
 Allomyce
 Azomonas
 Beneckea
-Bird Flu
 Bird Pox
 Cetraria
 ciHHV-6A
@@ -925,6 +857,7 @@ Prophage
 Provirus
 PT-NANBH
 Pyohemia
+Q Fevers
 Ringworm
 SARS-CoV
 SARSrCoV
@@ -962,7 +895,6 @@ BHM Virus
 Bilharzia
 Bymovirus
 Caecomyce
-Cold Sore
 Coliphage
 Colwellia
 Ctenomyce
@@ -979,6 +911,7 @@ Ewingella
 Fijivirus
 Filovirus
 Flystrike
+Foot Rots
 Frambesia
 Gonyaulax
 Great Pox
@@ -992,9 +925,76 @@ Hemonchus
 HGE Agent
 Himasthla
 Holospora
-Human Flu
 human RSV
 iciHHV-6A
 iciHHV-6B
 IKe Phage
-Infection
+Jock Itch
+Kala-Azar
+LCM Virus
+Leclercia
+M13 Phage
+Macavirus
+MCF Virus
+Mermithid
+Merozoite
+Mimivirus
+Mouse Pox
+MS2 Phage
+Mycovirus
+Myxovirus
+Nannizzia
+Nebovirus
+Nidovirus
+Nudivirus
+Oncovirus
+Onygenale
+P22 Phage
+Parascari
+Pasivirus
+Pertusses
+Petasiger
+Petuvirus
+Pf1 Phage
+Phage IKe
+Phage M13
+Phage MS2
+Phage P22
+Phage Pf1
+Phasmidia
+Phycomyce
+Planarian
+Pleuritis
+Rat Virus
+Rhabditis
+RNA Phage
+Rosavirus
+Rudivirus
+Rymovirus
+Sarawakus
+SARSr-CoV
+SEN virus
+Serpulina
+Sporocyst
+Sporozoea
+Tepovirus
+Tetramere
+TGE Virus
+Thuricide
+Togavirus
+Torulosis
+Toxascari
+Turbatrix
+Vibriosis
+Virophage
+Vitivirus
+Wangiella
+Watsonius
+Wautersia
+WEE Virus
+Xylariale
+Acidovorax
+AIDS Virus
+Ajellomyce
+Amoebiases
+Amoebiasis

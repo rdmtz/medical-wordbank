@@ -1,145 +1,11 @@
-Interspinale
-Jaw Neoplasm
-Joint Laxity
-Lateral Cyst
-Lingual Bone
-Luft Disease
-Mastoid Bone
-Micrognathia
-Myodiastases
-Myodiastasis
-Myodystrophy
-Nasal Cancer
-Nasal Concha
-Oblique Cord
-Os Capitatum
-Os Pisiforme
-Os Trapezium
-Petrous Apex
-Polydactylia
-Pott Disease
-Psoas Muscle
-Rod Myopathy
-SJA Syndrome
-Slipped Disc
-Slipped Disk
-Tarsal Joint
-Tendonopathy
-TMJ Disorder
-TMJ Syndrome
-Udd Myopathy
-VCF Syndrome
-Vocal Muscle
-X-Linked SED
-Adhalinopathy
-Adult Rickets
-Base of Skull
-Bone and Bone
-Bone Necrosis
-Bone Neoplasm
-Bones of Feet
-Bones of Foot
-Bones of Hand
-Bones of Toes
-Brachycephaly
-Cancer of Jaw
-Carotid Space
-Charcot Joint
-Chondrosteoma
-Costal Margin
-Disk Prolapse
-Facial Muscle
-Fingers Bones
-Gastroschises
-Glenoid Fossa
-Golfers Elbow
-Hip Dysplasia
-Hyperkyphosis
-Infraspinatus
-Interspinales
-Joint Disease
-Kast Syndrome
-Leprechaunism
-Lufts Disease
-Lumbar Fascia
-Megalocephaly
-Mental Region
-Mohr Syndrome
-Muscle Cancer
-Muscle Tissue
-Neuromyotonia
-Nose Neoplasm
-Os Naviculare
-Os Triquetrum
-Otto Syndrome
-Palatine Bone
-Polydactylism
-Potts Disease
-Renal Rickets
-Retrognathism
-Scaphocephaly
-Sesamoid Bone
-Smooth Muscle
-Soleus Muscle
-Spinal Column
-Spondylolyses
-Subscapularis
-Supraspinatus
-Synovial Fold
-Talipes Varus
-Tarsus Osseus
-Tarui Disease
-Thoracic Cage
-Trigger Digit
-X-Linked SEDT
-Acroosteolysis
-Alveolar Ridge
-Apert Syndrome
-Becker Disease
-Biceps Femoris
-Bone Diastases
-Bone Diastasis
-Bone Dysplasia
-Bones and Bone
-Bony Apophyses
-Bony Apophysis
-Brachydactylia
-Caffey Disease
-Cancer of Bone
-Cancer of Nose
-Cardiac Muscle
-CAVE Complices
-Cervical Spine
-Charcots Joint
-Chorda Obliqua
-Clubbed Finger
-Conchae Nasale
-Cranial Suture
-Craniostenosis
-Cuneiform Bone
-Disuse Atrophy
-Edentulous Jaw
-Epiphysiolyses
-Epiphysiolysis
-Focal Myositis
-Glenoid Labrum
-Glycogenosis 7
-Golfer's Elbow
-Goltz Syndrome
-Gorham Disease
-Graefe Disease
-Herniated Disc
-Herniated Disk
-I-Cell Disease
-Isaac Syndrome
-Kearn Syndrome
 Laron Dwarfism
 Luft's Disease
 Luxatio Erecta
 Maxillary Bone
 Medial Menisci
 Mimetic Muscle
-Morton Disease
+Muscle Cancers
+Muscle Tissues
 Muscular Cramp
 Myodystrophica
 Nasal Neoplasm
@@ -153,9 +19,7 @@ Palatal Muscle
 Patella Tendon
 Pharynx Muscle
 Poland Anomaly
-Policeman Heel
 Polyarthralgia
-POR Deficiency
 Pott's Disease
 Prolapsed Disc
 Prolapsed Disk
@@ -168,17 +32,15 @@ Rhabdomyolyses
 Rhomboid Major
 Rhomboid Minor
 Rigid Flatfoot
-Robin Sequence
 Rossi Syndrome
 Round Ligament
 SAPHO Syndrome
 Semilunar Bone
 Semitendinosus
-Shoulder Blade
+Shoulder Pains
 Sialolipidosis
 Sicca Syndrome
 Skull Neoplasm
-Spinal Disease
 Synovial Bursa
 Synovial Plica
 Tailors Bunion
@@ -187,6 +49,7 @@ Taruis Disease
 Tenons Capsule
 Tibial Menisci
 Toxic Myopathy
+Trigger Thumbs
 Trigonocephaly
 Uterine Muscle
 Vertebral Arch
@@ -215,7 +78,6 @@ Disk Herniation
 Disk Protrusion
 Feltys Syndrome
 Flaval Ligament
-Frozen Shoulder
 Goltzs Syndrome
 Gorhams Disease
 Gorlin Syndrome
@@ -237,7 +99,6 @@ Metatarsal Bone
 Mortons Disease
 Mortons Neuroma
 Mucolipidosis I
-Muscle Disorder
 Muscle Neoplasm
 Muscle Soreness
 Mylohyoid Ridge
@@ -255,7 +116,6 @@ Perthes Disease
 Petrous Pyramid
 Pfkm Deficiency
 Pituitary Dwarf
-Poland Sequence
 Policemans Heel
 Pubic Symphyses
 Pyknodysostosis
@@ -265,6 +125,7 @@ Ricker Syndrome
 Sacral Vertebra
 Semilunar Notch
 Semimembranosus
+Shoulder Blades
 Skeletal Muscle
 Snapping Finger
 Spinal Neoplasm
@@ -287,18 +148,14 @@ Triquetral Bone
 Trochlear Notch
 Vastus Medialis
 Vertebral Canal
-Viral Arthritis
 Xiphoid Process
-Abdominal Muscle
 Acromion Process
 Alveolus Dentali
 Arytenoid Muscle
 Bone Antetorsion
 Bone Hypertrophy
 Bone Malposition
-Bones of Fingers
 Calcaneal Tendon
-Cancer of Muscle
 Caplans Syndrome
 Caudal Vertebrae
 Chotzen Syndrome
@@ -310,8 +167,6 @@ Crouzon Syndrome
 Crouzons Disease
 Dental Root Cyst
 DiGeorge Anomaly
-Disc Degradation
-Disk Degradation
 Dyschondroplasia
 Epiphyseal Plate
 Femoral Neoplasm
@@ -324,7 +179,6 @@ Greater Tubercle
 Hamstring Muscle
 Hamstring Tendon
 High-Arched Foot
-Hip Displacement
 Iliac Crest Bone
 Isaacs' Syndrome
 Kearns' Syndrome
@@ -337,18 +191,15 @@ Lateral Meniscus
 Latissimus Dorsi
 Levator Scapulae
 Lobstein Disease
-Low Bone Density
 Marfans Syndrome
 Mastoid Fontanel
 Mermaid Syndrome
 Metatarsal Varus
 Morton Neuralgia
-Morton's Disease
 Morton's Neuroma
 Mucolipidosis II
 Muscle Diastases
 Muscle Diastasis
-Muscular Disease
 Mylohyoid Groove
 Odontogenic Cyst
 Olfactory Groove
@@ -364,18 +215,15 @@ Petrous Apicitis
 Pituitary Nanism
 Plantar Ligament
 Plantaris Muscle
-Policeman's Heel
 Progeroid Nanism
 Pterygoid Muscle
 Quantal Squander
 Rectus Abdominus
 Reichel Syndrome
 Reiters Syndrome
-Rod Body Disease
 Sacral Vertebrae
 SADDAN Dysplasia
 Septic Arthritis
-Spinal Arthritis
 Spinal Curvature
 Spondylodiscitis
 Spondylodiskitis
@@ -390,19 +238,15 @@ Vastus Lateralis
 Vertebral Centra
 Vertebral Column
 Vertebral Lamina
-Voluntary Muscle
 Wissler Syndrome
 Albright Syndrome
 Ankle Syndesmosis
 Anterior Fontanel
 Articular Capsule
 Bechterew Disease
-Bone Inflammation
 Bone Misalignment
 Bone Retrotorsion
-Bone Tuberculosis
 Cancellous Centra
-Cancer of the Jaw
 Caplan's Syndrome
 Cartilage Disease
 Cogwheel Rigidity
@@ -410,10 +254,11 @@ Convex Pes Valgus
 Costal Chondritis
 Costen's Syndrome
 Crouzon's Disease
-Crystal Arthritis
 DiGeorge Sequence
 Disc Degeneration
+Disc Degradations
 Disk Degeneration
+Disk Degradations
 Distal 1 Myopathy
 Distal Myopathy 1
 Dupuytren Disease
@@ -427,6 +272,7 @@ Fragilitas Ossium
 Fukuhara Syndrome
 Giant Cell Epulis
 Goldenhar Disease
+Hip Displacements
 Hypophysial Dwarf
 Intercarpal Joint
 Intertarsal Joint
@@ -439,6 +285,7 @@ Kienboeck Disease
 Koehler's Disease
 Latissimus Dorsus
 Leontiasis Ossium
+LEOPARD Syndromes
 Lesser Trochanter
 Lobsteins Disease
 Maffucci Syndrome
@@ -451,8 +298,8 @@ Mortons Neuralgia
 Mucolipidosis III
 Multiple Myositis
 Muscle Tenderness
+Muscle Weaknesses
 Muscular Rigidity
-Muscular Weakness
 Myotonic Disorder
 Myotonic Myopathy
 Noonan Syndrome 1
@@ -464,6 +311,7 @@ Phalanges of Toes
 Pharyngeal Muscle
 Plantar Fasciitis
 Poland Syndactyly
+Policeman's Heels
 Pott's Paraplegia
 Potts Puffy Tumor
 Radial Tuberosity
@@ -497,8 +345,6 @@ Basilar Impression
 Bechterew Syndrome
 Bechterews Disease
 Cancellous Centrum
-Cancer of the Bone
-Cancer of the Nose
 Catatonic Rigidity
 Clubbing of Digits
 Collagen Arthritis
@@ -517,17 +363,14 @@ Glenohumeral Joint
 Gradenigo Syndrome
 Greater Trochanter
 Hammertoe Syndrome
-Heel Spur Syndrome
 Hip Osteoarthritis
 Hook of the Hamate
 Intercostal Muscle
 Intertransversales
 Intertransversarii
 Involuntary Muscle
-Joint Tuberculosis
 Kienboecks Disease
 Ledderhose Disease
-Leopard Syndrome 1
 Lobstein's Disease
 Mandibular Disease
 Massive Osteolyses
@@ -537,7 +380,6 @@ Mastoid Fontanelle
 Maxillary Neoplasm
 Metopic Synostosis
 Microlissencephaly
-Milwaukee Shoulder
 Monteggia Fracture
 Morton's Neuralgia
 Mucolipidosis IIIa
@@ -553,11 +395,8 @@ Pott's Puffy Tumor
 Pyramidalis Muscle
 Quadratus Abdomini
 Quadriceps Femoris
-Reactive Arthritis
 Reichel's Syndrome
-Respiratory Muscle
 Rocker-Bottom Foot
-Royal Free Disease
 Salpingopharyngeus
 Shy-Magee Syndrome
 Steinert's Disease
@@ -577,12 +416,10 @@ Anterior Fontanelle
 Arthritic Psoriasis
 Articular Cartilage
 Auricular Cartilage
-Bacterial Arthritis
 Bechterew's Disease
 Campomelic Dwarfism
 Campomelic Syndrome
 Capsula Articularis
-Childhood Arthritis
 Collateral Ligament
 Congenital Clubfeet
 Congenital Clubfoot
@@ -599,7 +436,6 @@ Forestier's Disease
 Fused Legs and Feet
 Giant Cell Epulides
 Gradenigos Syndrome
-Growth Plate Injury
 Hallermann Syndrome
 Hand Navicular Bone
 Infantile Coxa Vara
@@ -614,7 +450,6 @@ Laryngeal Cartilage
 Ligamenta Plantaria
 Ligamentum Patellae
 Mandibular Neoplasm
-Marble Bone Disease
 Marchesani Syndrome
 Maxillary Retrusion
 Megaconial Myopathy
@@ -622,6 +457,7 @@ Mendenhall Syndrome
 Metatarsus Adductus
 Monteggias Fracture
 Muscular Rheumatism
+Muscular Weaknesses
 Myopathic Condition
 Myotubular Myopathy
 Nonodontogenic Cyst
@@ -645,7 +481,6 @@ Septic Sacroiliitis
 Shprintzen Syndrome
 Skull Base Neoplasm
 Sphenoidal Fontanel
-Spinal Tuberculosis
 Spondyloarthropathy
 Subsepsis Allergica
 Synovial Thickening
@@ -663,15 +498,12 @@ Aryepiglottic Muscle
 Barre-Lieou Syndrome
 Bessel-Hagen Disease
 Brittle Bone Disease
-Cancer of the Muscle
-Central Core Disease
 Cervical Spondylosis
 De Quervains Disease
 Dentofacial Dyplasia
 Dislocation Fracture
 Dystrophia Myotonica
 Elbow Round Ligament
-Elephant Man Disease
 Epiglottic Cartilage
 Epiphyseal Cartilage
 Essential Osteolyses
@@ -684,7 +516,6 @@ Gradenigo's Syndrome
 Hallermanns Syndrome
 Hallux Abductovalgus
 Hereditary Acropachy
-Infectious Arthritis
 Interosseal Ligament
 Intraosseous Ganglia
 Knee Medial Ligament
@@ -692,7 +523,6 @@ Ledderhose's Disease
 Legg-Perthes Disease
 Limb-Girdle Syndrome
 Liver Round Ligament
-Male Turner Syndrome
 Mandibular Retrusion
 Mermaid Malformation
 Metatarsal Deformity
@@ -728,19 +558,16 @@ Thoracic Spondylosis
 Tibiofemoral Contact
 Transverse Abdominal
 Transverse Processes
-Turner-Like Syndrome
 Type I Mucolipidosis
 Upper Extremity Bone
 Volkmann Contracture
 Abdomen Rectus Muscle
 Acrocephalosyndactyly
 Acute Rheumatic Fever
-Age-Related Bone Loss
 Alveolar Bone Atrophy
 Apert-Crouzon Disease
 Biceps Femoris Tendon
 Bone Aseptic Necrosis
-Bones and Bone Tissue
 Camptomelic Dysplasia
 Carpometacarpal Joint
 Central Core Myopathy
@@ -754,7 +581,6 @@ Familial Porencephaly
 Goltz Gorlin Syndrome
 Gorlin-Goltz Syndrome
 Greater Sphenoid Wing
-Growth Plate Fracture
 Guerin-Stern Syndrome
 Guérin-Stern Syndrome
 Hemifacial Microsomia
@@ -786,7 +612,6 @@ Paget Disease of Bone
 Para-Articular Tendon
 Periodontal Bone Loss
 Pes Anserine Bursitis
-Pierre Robin Sequence
 Pituitary Dwarfism II
 Primary Adhalinopathy
 Primary GH Resistance
@@ -831,6 +656,7 @@ Cranioosteoarthropathy
 Cricopharyngeus Muscle
 Dactylolysis Spontanea
 Degenerative Arthritis
+Dropped Head Syndromes
 Dupuytrens Contracture
 Dystrophia Myotonica 1
 Dystrophia Myotonica 2
@@ -840,16 +666,13 @@ Femoral Head Deformity
 FSH Muscular Dystrophy
 Gorlin-Psaume Syndrome
 Hepatic Round Ligament
-Inclusion Cell Disease
 Intra-Osseous Ganglion
 Isolated GH Deficiency
 Ligamentum Teres Uteri
-Male Turner's Syndrome
 Marfan Syndrome Type 1
 Marfan Syndrome Type 2
 Marie-Sainton Syndrome
 Melorheostosis of Leri
-Metabolic Bone Disease
 Morton's Metatarsalgia
 Mucolipidosis Type III
 Navicular Bone of Foot
@@ -878,11 +701,11 @@ Turner-Kieser Syndrome
 Type III Mucolipidosis
 Ulnar Coronoid Process
 Ulnar Trochlear Groove
-Vascular Smooth Muscle
 Vertebral Arch Pedicle
 Acquired Foot Deformity
 Acquired Hand Deformity
 Acroosteolysis Syndrome
+Age-Related Bone Losses
 Alpha-Sarcoglycanopathy
 Apical Periodontal Cyst
 Atloido-Occipital Joint
@@ -908,7 +731,6 @@ Giedion-Langer Syndrome
 Hall-Pallister Syndrome
 Hypophosphatemic Ricket
 Idiopathic Polymyositis
-Infectious Bone Disease
 Inferior Alveolar Canal
 Inferior Oblique Muscle
 Inflammatory Rheumatism
@@ -944,7 +766,6 @@ Patellofemoral Syndrome
 Pectoralis Major Muscle
 Pectoralis Minor Muscle
 Pharyngomaxillary Space
-Pierre Robin's Sequence
 Polymyositis Ossificans
 Posterior Cranial Fossa
 Poststyloid Compartment
@@ -952,7 +773,6 @@ Pre-styloid Compartment
 Psoriasis Arthropathica
 Rocher-Sheldon Syndrome
 Round Ligament of Elbow
-Russell Silver Syndrome
 Saldino-Noonan Syndrome
 Severe GH Insensitivity
 Shprintzen VCF Syndrome
@@ -960,7 +780,6 @@ Silver-Russell Dwarfism
 Skull Fibrous Dysplasia
 Stenosing Tenosynovitis
 Stenosing Tenovaginitis
-Superficial Back Muscle
 Superior Oblique Muscle
 Syndrome of Barre-Lieou
 Synovial Chondromatosis
@@ -986,8 +805,6 @@ Calcaneofibular Ligament
 Cavovarus Foot Deformity
 Cervical Fusion Syndrome
 Chondromalacia of Larynx
-Chronic Fatigue Disorder
-Chronic Fatigue Syndrome
 Cleidocranial Dysostosis
 Cockayne Syndrome Type 3
 Cockayne Syndrome Type C
@@ -995,6 +812,189 @@ Congenital Hip Dysplasia
 Congenital Micrognathism
 Congenital Osteopetrosis
 Craniomandibular Disease
-Deep Muscles of the Back
 Developmental Coxa Valga
 Developmental Coxa Varus
+Drug Associated Myopathy
+Dysplasia Linguofacialis
+Familial Caffeys Disease
+Familial Feltys Syndrome
+Familial Turner Syndrome
+Flexor Tendon Entrapment
+Glenohumeral Dislocation
+Glenohumeral Subluxation
+Lateral Facial Dysplasia
+Lateral Pharyngeal Space
+Ligamentum Longitudinale
+Lumbarsacral Spondylosis
+Mandibular Micrognathism
+Mandibular Retroposition
+Marie-Struempell Disease
+McCune-Albright Syndrome
+Melnick-Needles Syndrome
+Mesoectodermal Dysplasia
+Mulibrey Nanism Syndrome
+Myofascial Pain Syndrome
+Orodigitofacial Syndrome
+Orofaciodigital Syndrome
+Osteoarthrosis Deformans
+Osteochondritis Deforman
+Osteochondrosis of Spine
+Otomandibular Dysostosis
+Perimenopausal Bone Loss
+Polyarthritis Rheumatica
+Positional Plagiocephaly
+Post-styloid Compartment
+Postinfectious Arthritis
+Postmenopausal Bone Loss
+Rectus Muscle of Abdomen
+Rotator Cuff Impingement
+Russell-Silver Syndromes
+Saethre-Chotzen Syndrome
+Schwartz-Jampel Syndrome
+Spontaneous Dactylolyses
+Spontaneous Dactylolysis
+Stenosing Tendovaginitis
+Synostotic Plagiocephaly
+Tibiofibular Syndesmosis
+Type A Cockayne Syndrome
+Type B Cockayne Syndrome
+Type C Cockayne Syndrome
+Type I Cockayne Syndrome
+Welander Distal Myopathy
+Wissler-Fanconi Syndrome
+22q11.2 Deletion Syndrome
+Acrocephalosyndactyly III
+Acute Rheumatic Arthritis
+Albers-Schoenberg Disease
+Arthrodentoosteodysplasia
+Bone-Prosthesis Interface
+Cardio-Cutaneous Syndrome
+Chondromalacia of Bronchi
+Chondromalacia of Trachea
+Chronic Fatigue Syndromes
+Chronic Plantar Fasciitis
+Congenital Foot Deformity
+Congenital Hand Deformity
+Congenital Limb Deformity
+Congenital Vertical Talus
+Coracohumeral Impingement
+Cranial Cruciate Ligament
+Craniofacial Dysarthrosis
+Craniomandibular Disorder
+Degenerative Disc Disease
+Deletion 22q11.2 Syndrome
+Developmental Coxa Valgus
+Diastasis Symphysis Pubis
+Distal Muscular Dystrophy
+Distal Tibiofibular Joint
+External Lateral Ligament
+Extraocular Rectus Muscle
+Familial Caffey's Disease
+Familial Felty's Syndrome
+Gamstorp Episodic Adynamy
+Goldenhar-Gorlin Syndrome
+Group A Cockayne Syndrome
+Group B Cockayne Syndrome
+Group C Cockayne Syndrome
+Humeral Lesser Tuberosity
+Hyperphosphatasemia Tarda
+Inferior Alveolar Foramen
+Ligamentum Capitis Femori
+Lipomucopolysaccharidosis
+Marchesani-Weill Syndrome
+Musculotendinous Junction
+Navicular Osteochondrosis
+Ocular Muscular Dystrophy
+Oculopharyngeal Dystrophy
+Osteoarthritis of the Hip
+Pharyngeal Pouch Syndrome
+Pubic Symphysis Diastases
+Sacrospinalis Iliocostali
+Sacrospinalis Longissimus
+Symphysis Pubis Diastases
+Symphysis Pubis Diastasis
+Tibial Muscular Dystrophy
+Tibiofemoral Articulation
+Toe Interphalangeal Joint
+Treacher Collins Syndrome
+Type II Cockayne Syndrome
+Ulnar Collateral Ligament
+Unilateral Megalencephaly
+Velocardiofacial Syndrome
+X-Linked Hypophosphatemia
+Acute Articular Rheumatism
+Adamantinoma of Long Bones
+Adult Type Dermatomyositis
+Adult-Onset Stills Disease
+Albright's Disease of Bone
+Atrophic Muscular Disorder
+Auricular Surface of Ilium
+Avascular Necrosis of Bone
+Bone Fibrocystic Dysplasia
+Camurati-Engelmann Disease
+Chondrodystrophic Myotonia
+Chondroplasia Angiomatosis
+Collagen-Induced Arthritis
+Congenital Hip Dislocation
+Conradi-Hunermann Syndrome
+Conradi-Hünermann Syndrome
+Developmental Porencephaly
+Extraocular Oblique Muscle
+Fibrous Dysplasia of Skull
+Foot Interphalangeal Joint
+Gamstorp-Wohlfart Syndrome
+Gastroesophageal Sphincter
+Gradenigo-Lannois Syndrome
+Hand Interphalangeal Joint
+Humeral Greater Tuberosity
+Hunermann-Conradi Syndrome
+Hyposomatotrophic Dwarfism
+Jaffe-Lichtenstein Disease
+Lower Esophageal Sphincter
+Moeschler Clarren Syndrome
+Oblique Extraocular Muscle
+Oro-Facio-Digital Syndrome
+Orodigitofacial Dysostosis
+Orofaciodigital Syndrome I
+Osteoarthritis of the Knee
+Palatopharyngeal Sphincter
+Pathologic Decalcification
+Posttraumatic Porencephaly
+Proximal Myotonic Myopathy
+Rabson-Mendenhall Syndrome
+Spondylitis Ankylopoietica
+Synovial Chondrometaplasia
+Temporomandibular Disorder
+Tibial Collateral Ligament
+Tubular Aggregate Myopathy
+Type III Cockayne Syndrome
+Upper Esophageal Sphincter
+Albright-Sternberg Syndrome
+Ankylosing Spondylarthritis
+Articulationes intertarseae
+Atrophic Edentulous Maxilla
+Becker Generalized Myotonia
+Becker's Muscular Dystrophy
+Broad Thumb-Hallux Syndrome
+Calcifying Odontogenic Cyst
+Congenital Hip Displacement
+CPEO with Ragged Red Fibers
+Deformational Plagiocephaly
+Developmental Hip Dysplasia
+Ellis-Van Creveld Dysplasia
+Facioscapulohumeral Atrophy
+Familial Periodic Paralyses
+Familial Periodic Paralysis
+Femoropatellar Articulation
+Hallermann-Streiff Syndrome
+Inferior Tibiofibular Joint
+Intraabdominal Hypertension
+Lambdoidal Craniosynostosis
+Landouzy-Dejerine Dystrophy
+Lateral Collateral Ligament
+Legg-Calve-Perthes Syndrome
+Legg-Calvé-Perthes Syndrome
+Marie-Strumpell Spondylitis
+Maxillary Fibrous Dysplasia
+Myalgia-Arthralgia Syndrome
+Myotonic Periodic Paralysis

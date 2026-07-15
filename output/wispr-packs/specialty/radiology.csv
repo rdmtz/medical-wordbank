@@ -23,7 +23,6 @@ Gastroscopy
 Laparoscopy
 Mammography
 Myelography
-Photography
 Portography
 Proctoscopy
 Radiography
@@ -42,9 +41,7 @@ Phlebography
 Thermography
 Thoracoscopy
 Ureteroscopy
-Brain Mapping
 Bronchography
-Cell Tracking
 Esophagoscopy
 Sigmoidoscopy
 Endosonography
@@ -54,14 +51,11 @@ Cholangiography
 Cineangiography
 Cineradiography
 Mediastinoscopy
-Optical Imaging
 Ultrasonography
 Xeromammography
 Xeroradiography
 Cholecystography
 Echocardiography
-Forensic Imaging
-Mass Chest X-Ray
 Microradiography
 Moire Topography
 Neuroradiography
@@ -70,26 +64,20 @@ Angiocardiography
 Capsule Endoscopy
 Dacryocystography
 Electrokymography
-Image Enhancement
-Microwave Imaging
-Molecular Imaging
 Perfusion Imaging
 Photofluorography
 Pneumoradiography
 Terahertz Imaging
 Transillumination
-Diagnostic Imaging
 Lymphoscintigraphy
 Multimodal Imaging
 Nuclear Microscopy
 Postmortem Imaging
 Time-Lapse Imaging
-Whole Body Imaging
 Balloon Enteroscopy
 Echo-Planar Imaging
 Echoencephalography
 Image-Guided Biopsy
-Narrow Band Imaging
 Cerebral Angiography
 Coronary Angiography
 Dopaminergic Imaging
@@ -102,7 +90,6 @@ Subtraction Technique
 X-Ray Microtomography
 Lactose Tolerance Test
 Microscopic Angioscopy
-Video-Assisted Surgery
 Cryoelectron Microscopy
 Functional Neuroimaging
 Radioisotope Renography
@@ -116,11 +103,7 @@ Laser Scanning Cytometry
 Radionuclide Angiography
 Cerebral Ventriculography
 Hand-Assisted Laparoscopy
-Magnetic Particle Imaging
-Age Determination by Teeth
 Double-Balloon Enteroscopy
-Magnetic Resonance Imaging
-Quantitative Phase Imaging
 Radiographic Magnification
 Sentinel Lymph Node Biopsy
 Single-Balloon Enteroscopy
@@ -133,12 +116,9 @@ Myocardial Perfusion Imaging
 Nonlinear Optical Microscopy
 Positron-Emission Tomography
 Transanal Endoscopic Surgery
-Age Determination by Skeleton
 Cone-Beam Computed Tomography
 Gastric Acidity Determination
 Radionuclide Ventriculography
-Sex Determination by Skeleton
-Voltage-Sensitive Dye Imaging
 Carotid Intima-Media Thickness
 Electron Microscope Tomography
 Laser Speckle Contrast Imaging
@@ -160,9 +140,7 @@ Multiparametric Magnetic Resonance Imaging
 Positron Emission Tomography Computed Tomography
 Endoscopic Ultrasound-Guided Fine Needle Aspiration
 fMRI
-STEM
 VATS
-4D CT
 EFTEM
 mpMRI
 SPECT
@@ -171,9 +149,6 @@ TAMIS
 VATSs
 Digora
 EF-TEM
-mp-MRI
-PET-CT
-19F MRI
 Cine-CT
 DCE-MRI
 EUS-FNA
@@ -186,64 +161,53 @@ Urogram
 Anoscopy
 Cine MRI
 CT SPECT
-CT X Ray
 DXA Scan
 HT2W-MRM
-MRI Scan
-PET Scan
 Radiomic
 SensARay
 SPECT CT
 Visualix
-3-D Image
 Angiogram
+CT X Rays
 Cystogram
 DEXA Scan
-FAST Exam
 Pyelogram
-Spiral CT
-Volume CT
-Volume EM
-4D CT Scan
+3-D Images
 Amnioscopy
 Celioscopy
 Conisation
 Echography
 eFAST Exam
 Elastogram
-GI Transit
 Helical CT
 Rectoscopy
 Renography
 Sens-A-Ray
+Spiral CTs
 Uteroscopy
 Venography
 Visualices
 Zonography
-3-D Imaging
-4D CAT Scan
 Connectomic
-CT PET Scan
-DAT Imaging
 Embryoscopy
+GI Transits
 NMR Imaging
 Nuchal Fold
-PET Imaging
-PET-CT Scan
 Pleuroscopy
 Pyelography
 X-Space MPI
+3-D Imagings
 ARFI Imaging
-Cone-Beam CT
+DAT Imagings
 Dermatoscopy
 Elastography
 Lung VQ Scan
+PET Imagings
 Scintigraphy
 Strip Biopsy
 VQ Lung Scan
 Xray MicroCT
 Arteriography
-Brain Imaging
 CT SPECT Scan
 Diaphanoscopy
 Diffusion MRI
@@ -258,17 +222,15 @@ Postmortem CT
 SPECT CT Scan
 VMAT2 Imaging
 Volumetric CT
-X-Ray CT Scan
 X-ray MicroCT
 Xray Micro-CT
 3D-Mammography
 Capillaroscopy
+Cell Trackings
 CT Angiography
 Diaphanography
 Echo Endoscopy
 Echotomography
-Functional MRI
-Hybrid Imaging
 MR Myelography
 NMR Tomography
 OCT Tomography
@@ -276,28 +238,23 @@ Peritoneoscopy
 Post-Mortem CT
 Postmortem MRI
 Salpingography
-Spiral CT Scan
 TEM Tomography
-X-Ray CAT Scan
-X-Ray Micro-CT
 Zeugmatography
 Air Radiography
 CT Colonography
+Functional MRIs
 Mass Chest Xray
-Medical Imaging
 MRI Angiography
 MRI Myelography
 Photokymography
 Post-Mortem MRI
 Puncture Biopsy
 Roentgenography
-Spiral CAT Scan
 STEM Tomography
 Videomicroscopy
-Whole Body Scan
+X-Ray Micro-CTs
 Xray Tomography
 Cinefluorography
-Diagnostic X-Ray
 Force Microscopy
 Human Connectome
 Laser Microscopy
@@ -307,7 +264,6 @@ Moire Photograph
 NIR Spectroscopy
 Radiostereometry
 Sonoelastography
-Spiral Volume CT
 Tomodensitometry
 V-Q Scintigraphy
 Video Microscopy
@@ -315,19 +271,18 @@ Videomicrography
 X Ray Tomography
 Aspiration Biopsy
 Brain Connectomic
-Cone-Beam CT Scan
+Diagnostic X-Rays
+Forensic Imagings
+Mass Chest X-Rays
 Pleural Endoscopy
 Scintiphotography
 Simple Microscopy
-Spin Echo Imaging
 Splenoportography
 Uterine Endoscopy
 Xray Densitometry
 Carotid Ultrasound
-Cone-Beam CAT Scan
 Connectome Mapping
 Core Needle Biopsy
-Dental Photography
 Dental Radiography
 Digital Holography
 Doppler Ultrasound
@@ -336,9 +291,11 @@ Echoplanar Imaging
 Fetoscopic Surgery
 Fine-Needle Biopsy
 Forensic Radiology
+Image Enhancements
 In Vivo Microscopy
 Intravital Imaging
 Medical Sonography
+Microwave Imagings
 Narrowband Imaging
 Optical Microscopy
 Optical Tomography
@@ -346,10 +303,10 @@ Optical Vm Mapping
 Orthopantomography
 Radioimmunoimaging
 Roentgenkymography
+Spin Echo Imagings
 Surgical Endoscopy
 Time Of Flight MRA
 Ultrasonic Imaging
-Ultrasound Imaging
 X-Ray Densitometry
 2D Echocardiography
 3D Echocardiography
@@ -368,60 +325,52 @@ Digital Radiography
 Electron Microscopy
 Electron Tomography
 Energy-Filtered TEM
-Four-Dimensional CT
-Liver Function Test
 Microinterferometry
 Multiparametric MRI
 Nuchal Translucency
 Post-Mortem Imaging
 Proctosigmoidoscopy
 Radiocinematography
-Spiral Cone-Beam CT
 Subtraction Technic
 Surgery Angioscopic
-Temperature Mapping
 Time-Lapsed Imaging
 Vibro-Acoustography
 Videocapillaroscopy
 Virtual Colonoscopy
-Whole Body Scanning
-X-Ray Micro-CT Scan
+Whole Body Imagings
 X-Ray Microanalysis
 2-D Echocardiography
 3-D Echocardiography
 4-D Echocardiography
 Arthroscopic Surgery
 Bitewing Radiography
-Bone Age Measurement
 Colonoscopic Surgery
 Diffusion Tensor MRI
 Embryoscopic Surgery
 Fluorescence Imaging
 Focused Ion Beam SEM
-Gamma Camera Imaging
 Gastroscopic Surgery
 Hand-Held Microscopy
 Helical Cone-Beam CT
 Laparoscopic Surgery
 Microwave Tomography
+Narrow Band Imagings
 Proctoscopic Surgery
 Radionuclide CT Scan
 Spiral Volumetric CT
 Stereophotogrammetry
+Temperature Mappings
 Thoracic Radiography
 Ultrasonic Diagnosis
 Ultrasonic Endoscopy
-Whole Body Screening
 X-Ray Absorptiometry
-X-Ray Micro-CAT Scan
 Abdominal Radiography
 Anoscopic Examination
+Bone Age Measurements
 Bronchoscopic Surgery
 Contrast Enhanced MRA
-Diagnostic Ultrasound
 Duodenoscopic Surgery
 Fetal Ultrasonography
-Grey Matter Thickness
 Hysteroscopic Surgery
 Imaging Guided Biopsy
 Intraoral Photography
@@ -437,11 +386,12 @@ Serial Sectioning TEM
 Thoracoscopic Surgery
 Ultrasonic Tomography
 Ureteroscopic Surgery
+Whole Body Screenings
 4D Computed Tomography
 Breast Ultrasonography
 Breast Xeroradiography
-Chemical Shift Imaging
 Chorionic Villi Biopsy
+Diagnostic Ultrasounds
 Diffusion Tractography
 Diffusion Weighted MRI
 Esophagoscopic Surgery
@@ -458,6 +408,7 @@ Ultraviolet Microscopy
 Atomic Force Microscopy
 Blood-Pool Scintigraphy
 Carotid Ultrasonography
+Chemical Shift Imagings
 Computer Echotomography
 Dental Radiovisiography
 Doppler Ultrasonography
@@ -478,7 +429,6 @@ Radiographic Tomography
 Radioimmunoscintigraphy
 Skin Surface Microscopy
 Stress Echocardiography
-Three-Dimensional Image
 Transmission Tomography
 Video Capsule Endoscopy
 X-Ray Photodensitometry
@@ -489,12 +439,9 @@ Echoplanar MR Tomography
 Electron Beam Tomography
 Electron Microtomography
 Equilibrium Scintigraphy
-Four-Dimensional CT Scan
-Functional Brain Imaging
 Human Connectome Project
 Insufflation Radiography
 Large-Core Needle Biopsy
-Magnetic Resonance Image
 Mediastinoscopic Surgery
 Microcomputed Tomography
 Pancreatic Function Test
@@ -502,31 +449,27 @@ Prenatal Ultrasonography
 Radioisotope Angiography
 Single-Balloon Endoscopy
 Skeletal Age Measurement
-Spiral Cone-Beam CT Scan
+Three-Dimensional Images
 Ultrasonic Biomicroscopy
 Ultrasonographic Imaging
 Ultrasound Biomicroscopy
 Xray Computed Tomography
-Cardiac Imaging Technique
-Cerebral Cortex Thickness
 Chorionic Villus Sampling
 Computed X-Ray Tomography
 Contrast Echocardiography
 Dopamine Receptor Imaging
 Dual X-Ray Absorptiometry
 Echo-Planar MR Tomography
-Four-Dimensional CAT Scan
-Image Quality Enhancement
+Functional Brain Imagings
 Immunoelectron Microscopy
 Interventional Ultrasound
 Laser Scanning Microscopy
+Magnetic Resonance Images
 Phase-Contrast Microscopy
 Push-and-Pull Enteroscopy
 Scanning Force Microscopy
 Scanning Probe Microscopy
 Skeletal Maturation Index
-Spiral Cone-Beam CAT Scan
-Three-Dimensional Imaging
 Tissue Elasticity Imaging
 Topographic Brain Mapping
 X-Ray Computed Tomography
@@ -539,14 +482,15 @@ Endoscopic Ultrasonography
 Epiluminescence Microscopy
 Esophagogastroduodenoscopy
 Gastrointestinal Endoscopy
+Image Quality Enhancements
 Immuno-Electron Microscopy
 Interventional Radiography
-Magnetic Particle Tracking
 Microscopic Interferometry
 Near-Infrared Spectrometry
 Near-Infrared Spectroscopy
 Polarized Light Microscopy
 Spiral Computed Tomography
+Three-Dimensional Imagings
 Volume Computed Tomography
 Wireless Capsule Endoscopy
 X-ray Breast Tomosyntheses
@@ -576,9 +520,7 @@ Scanning Electron Microscopy
 Single-Photon Absorptiometry
 Spontaneous Raman Microscopy
 Color Doppler Ultrasonography
-Computer-Generated 3D Imaging
 Doppler Color Ultrasonography
-Dynamic Contrast Enhanced MRI
 Endoscopic Surgical Procedure
 Fetoscopic Surgical Procedure
 Fine-Needle Aspiration Biopsy
@@ -593,7 +535,6 @@ Prenatal Ultrasonic Diagnosis
 Quantitative Phase Microscopy
 Roentgen Stereophotogrammetry
 Scanning Tunneling Microscopy
-Surgical Diagnostic Technique
 Ultrasonic Prenatal Diagnosis
 X-Ray Computerized Tomography
 Amnioscopic Surgical Procedure
@@ -601,6 +542,7 @@ Angioscopic Surgical Procedure
 Carotid Artery Ultrasonography
 Color Doppler Echocardiography
 Colposcopic Surgical Procedure
+Computer-Generated 3D Imagings
 Culdoscopic Surgical Procedure
 Cystoscopic Surgical Procedure
 Digital Holographic Microscopy
@@ -646,7 +588,6 @@ Transcranial Doppler Sonography
 Ventilation Perfusion Lung Scan
 Video-Assisted Thoracic Surgery
 X-Ray Micro-Computed Tomography
-Action Potential Optical Mapping
 Bronchoscopic Surgical Procedure
 Carotid Arteries Ultrasonography
 Computed Radionuclide Tomography
@@ -660,7 +601,6 @@ Hysteroscopic Surgical Procedure
 Laryngoscopic Surgical Procedure
 Lung Ventilation Perfusion Scans
 Multisection Computed Tomography
-Optical Action Potential Mapping
 Post-Mortem Radiological Imaging
 Radiolabelled Immunoscintigraphy
 Radionuclide-Computed Tomography
@@ -671,7 +611,6 @@ Transmission Computed Tomography
 Transmission Electron Microscopy
 Two-Dimensional Echocardiography
 Ureteroscopic Surgical Procedure
-Brain Electrical Activity Mapping
 Computed Tomographic Colonography
 Computed Tomographic Scintigraphy
 Cone-Beam Computerized Tomography
@@ -718,13 +657,11 @@ Coherent Anti-Stokes Raman Microscopy
 Digestive System Diagnostic Technique
 Dual-Energy X-Ray Absorptiometry Scan
 Echoplanar Magnetic Resonance Imaging
-Functional Magnetic Resonance Imaging
 Multidetector-Row Computed Tomography
 Pneumoencephalographic Cisternography
 Postmortem Magnetic Resonance Imaging
 Pulmonary Ventilation Perfusion Scans
 Transmission Electron Microtomography
-Computer-Assisted Image Interpretation
 Cone-Beam Computer-Assisted Tomography
 Echo-Planar Magnetic Resonance Imaging
 Natural Orifice Transluminal Endoscopy
@@ -732,6 +669,7 @@ Post-Mortem Magnetic Resonance Imaging
 Postmortem Computed Tomography Imaging
 Quantitative Phase Contrast Microscopy
 Stimulated Raman Scattering Microscopy
+Computer-Assisted Image Interpretations
 Dual-Energy Radiographic Absorptiometry
 Focused Abdominal Sonography for Trauma
 Magnetization Transfer Contrast Imaging
@@ -739,7 +677,6 @@ Optical Transmembrane Potential Mapping
 Post-Mortem Computed Tomography Imaging
 Spontaneous Raman Scattering Microscopy
 Transmembrane Potential Optical Mapping
-Acoustic Radiation Force Impulse Imaging
 First-Pass Radionuclide Ventriculography
 Spiral Cone-Beam Computerized Tomography
 Transanal Endoscopic Surgical Procedures
@@ -754,11 +691,11 @@ Dual Energy Scanned Projection Radiography
 Equilibrium Radionuclide Angiocardiography
 Single-Photon Emission-Computed Tomography
 Ambulatory 24-hour Esophageal pH Monitoring
-Computer-Assisted Three-Dimensional Imaging
 Diffusion Tensor Magnetic Resonance Imaging
 Magnetic Resonance Cholangiopancreatography
 Transmission Electron Microscopy Tomography
 Anatomic Electrical Activity Optical Mapping
+Computer-Assisted Three-Dimensional Imagings
 Perfusion Weighted Magnetic Resonance Imaging
 Spiral Cone-Beam Computer-Assisted Tomography
 Endoscopic Retrograde Cholangiopancreatography

@@ -47,7 +47,6 @@ NT-proBNP
 Biopsy
 Oximetry
 Microtomy
-Cell Count
 Conization
 Dissection
 FIGLU Test
@@ -58,43 +57,31 @@ Phlebotomy
 Ribotyping
 Serotyping
 Urinalysis
-Viral Load
 Coombs Test
-HIV Testing
 Karyotyping
-Sperm Count
 Limulus Test
 Occult Blood
 Paracentesis
 Amniocentesis
-Bleeding Time
-Blood Culture
-CD4-CD8 Ratio
-Cell Tracking
 Cordocentesis
 Cytodiagnosis
-Freeze Drying
 Liquid Biopsy
 Mitotic Index
-Parasite Load
 Thoracentesis
 Thrombin Time
 Xenodiagnosis
 Arthrocentesis
 Axenic Culture
-Bacterial Load
 Cytophotometry
 Flow Cytometry
 Freeze Etching
 Platelet Count
 Pooled Testing
 Schilling Test
-Serial Passage
 Sperm Motility
 Autoradiography
-Cell Separation
 Clot Retraction
-Genetic Testing
+Frozen Sections
 Image Cytometry
 Immunodiffusion
 Leukocyte Count
@@ -104,17 +91,13 @@ Spinal Puncture
 Tissue Fixation
 Tuberculin Test
 Tympanocentesis
-Blood Cell Count
-COVID-19 Testing
 Cryopreservation
 Hemoglobinometry
 Lymph Node Ratio
 Lymphocyte Count
-Molecular Typing
 Prothrombin Time
 Tissue Embedding
 Corrosion Casting
-DNA Contamination
 Erythrocyte Count
 Fluoroimmunoassay
 Freeze Fracturing
@@ -125,15 +108,12 @@ Papanicolaou Test
 Plastic Embedding
 Radioligand Assay
 Rosette Formation
-Specimen Handling
-Virus Cultivation
 AIDS Serodiagnosis
 Chromosome Banding
 Cryoultramicrotomy
 Histocytochemistry
 Neonatal Screening
 Paraffin Embedding
-Parasite Egg Count
 Pericardiocentesis
 Reticulocyte Count
 Thrombelastography
@@ -146,27 +126,21 @@ Chromosome Painting
 Erythrocyte Indices
 Freeze Substitution
 Image-Guided Biopsy
-Tissue Preservation
 Bacteriophage Typing
 CD4 Lymphocyte Count
 Immunohistochemistry
 Mean Platelet Volume
-Pre-Analytical Phase
-Primary Cell Culture
 Spectral Karyotyping
 Immunoelectrophoresis
 In Situ Hybridization
 Lymphocyte Activation
-Skin Window Technique
 Staining and Labeling
 Tumor Stem Cell Assay
 Fibrin Clot Lysis Time
-Glucose Tolerance Test
 Lactose Tolerance Test
 Local Lymph Node Assay
 Prussian Blue Reaction
 Syphilis Serodiagnosis
-Bone Marrow Examination
 Erythrocyte Aggregation
 Glucose Clamp Technique
 Petrosal Sinus Sampling
@@ -174,15 +148,10 @@ Pharmacogenomic Testing
 Primed In Situ Labeling
 Serum Bactericidal Test
 Chorionic Villi Sampling
-Dried Blood Spot Testing
 Laser Scanning Cytometry
-Metabolic Clearance Rate
 Radioallergosorbent Test
-Blood Specimen Collection
 Decalcification Technique
-Genetic Carrier Screening
 Immune Adherence Reaction
-Urine Specimen Collection
 Colony-Forming Units Assay
 Hemolytic Plaque Technique
 Histocompatibility Testing
@@ -194,16 +163,12 @@ Counterimmunoelectrophoresis
 COVID-19 Serological Testing
 Noninvasive Prenatal Testing
 Whole Blood Coagulation Time
-Blood Glucose Self-Monitoring
 Blood Protein Electrophoresis
-Comprehensive Metabolic Panel
-Continuous Glucose Monitoring
 COVID-19 Nucleic Acid Testing
 Gastric Acidity Determination
 Laser Capture Microdissection
 Passive Cutaneous Anaphylaxis
 Periodic Acid-Schiff Reaction
-Sex Determination by Skeleton
 Skin Test End-Point Titration
 Treponema Immobilization Test
 Enzyme-Linked Immunospot Assay
@@ -233,39 +198,30 @@ LAI Test
 Pap Test
 Ribotype
 Staining
-CD4 Count
 Kahn Test
 Pap Smear
 Riboprint
 Shadowing
-Skin Test
 Viropexis
-Blood Test
-CD4+ Count
+CD4 Counts
 CGM Device
 CH50 Assay
 Conisation
 Coomb Test
 Farr Assay
 HLA Typing
-Organ Chip
-Patch Test
-Quick Test
-Spinal Tap
 Urinalyses
 Antibiogram
-Cell Number
+CD4+ Counts
+Cell Counts
 CMP Testing
+Organ Chips
+Spinal Taps
 Spore Count
-T4-T8 Ratio
 Thrombotest
 Venesection
 Virus Titer
 AHG-CDC Test
-AIDS Testing
-Blood Typing
-Cell Culture
-Cell Density
 Coomb's Test
 Coombs' Test
 Coon Technic
@@ -276,16 +232,15 @@ FTA-ABS Test
 Fungal Count
 HPV DNA Test
 Paracenteses
-PAS Reaction
 Phage Typing
-Pool Testing
 Riboprinting
-Sperm Number
+Sperm Counts
+T4-T8 Ratios
 Venipuncture
-Viral Burden
 AIDS Serology
 Amniocenteses
 Blastogenesis
+Cell Cultures
 Coons Technic
 Culdocenteses
 Culdocentesis
@@ -293,82 +248,82 @@ Cytochemistry
 Fungal Typing
 Glucose Clamp
 Needle Biopsy
-Patch Testing
+Pool Testings
 Pooled Sample
 Semen Quality
 Serodiagnosis
 Thoracenteses
-Tissue Typing
 Vaginal Smear
 Arthrocenteses
+Bleeding Times
+Blood Cultures
 Blood Grouping
-CD4 Cell Count
-Cell Isolation
+CD4-CD8 Ratios
+Cell Trackings
 Cervical Smear
-Complement H50
 Coon Technique
 Coon's Technic
 Cryosectioning
-FISH Technique
-Frozen Section
+Freeze Dryings
 Lyophilization
-Organs on Chip
+Parasite Loads
 Parasitic Load
+Patch Testings
 Pleurocenteses
 Pleurocentesis
-Pregnancy Test
 Pulse Oximetry
-Red Cell Index
 Reptilase Time
 Serologic Test
+Tissue Typings
 Ultramicrotomy
-3D Cell Culture
-Bacterial Count
-CD4+ Cell Count
+Bacterial Loads
+CD4 Cell Counts
+Cell Isolations
 Clot Lysis Time
 Coons Technique
-COVID19 Testing
 Immunodiagnosis
 Lumbar Puncture
 Mitotic Indices
-Organ-on-a-Chip
+Organs on Chips
 Platelet Number
 Precipitin Test
 Puncture Biopsy
 Radioautography
 Replica Technic
 Schlichter Test
+Serial Passages
 Stem Cell Assay
 Thin Sectioning
 Thoracocenteses
 Thoracocentesis
 Tympanocenteses
-3-D Cell Culture
-Bacterial Typing
-Cancer Drug Test
-Cell Segregation
+3D Cell Cultures
+Bacterial Counts
+CD4+ Cell Counts
+Cell Separations
 Chest Aspiration
 Coon's Technique
+COVID19 Testings
 Electrosyneresis
 Epsilometer Test
 Euglycemic Clamp
 Glucose Clamping
 Hematologic Test
-HIV-AIDS Testing
 Immunologic Test
 Intradermal Test
 Leukocyte Number
-Mean Cell Volume
 Microfluorometry
-Pour Plate Count
-Rapid Diagnostic
+Organ-on-a-Chips
+Red Cell Indexes
 Red Cell Indices
 Saline Fragility
 Serological Test
-Urine Collection
+3-D Cell Cultures
 Antiglobulin Test
 Aspiration Biopsy
-Blood Cell Number
+Blood Cell Counts
+Cell Segregations
+COVID-19 Testings
 Cytologic Technic
 Erythrocyte Index
 Euglycaemic Clamp
@@ -376,20 +331,19 @@ Flocculation Test
 Freeze Sectioning
 HIV Serodiagnosis
 HTLV-III Serology
-Immune Monitoring
 Lymphocyte Number
-Molecular Testing
-Newborn Screening
+Mean Cell Volumes
+Pour Plate Counts
 Pseudotyped Virus
-Replica Technique
-Viral Cultivation
+Rapid Diagnostics
+Urine Collections
 Agglutination Test
 Bacteriocin Typing
-Blood Culture Test
 Core Needle Biopsy
 Cryonic Suspension
 Cutaneous Oximetry
 Direct Coombs Test
+DNA Contaminations
 Erythrocyte Number
 Fine-Needle Biopsy
 Gel Diffusion Test
@@ -400,22 +354,23 @@ Immunofluorescence
 Immunogold Technic
 Immunological Test
 Immunosurveillance
+Newborn Screenings
 Papanicolaou Smear
 Pericardiocenteses
 Pleural Aspiration
 SARS-CoV-2 Testing
-Spread Plate Count
-Streak Plate Count
+Specimen Handlings
 Thromboelastometry
 TMJ Arthrocenteses
 TMJ Arthrocentesis
+Viral Cultivations
 Viral Inactivation
+Virus Cultivations
 Virus Pseudotyping
 Agar Dilution Count
 Bacterial Biotyping
 Blood Crossmatching
 Cell Motility Assay
-Cord Blood Sampling
 Cytogenetic Technic
 Cytological Technic
 Euglycemic Clamping
@@ -426,20 +381,20 @@ Latex Fixation Test
 Neutralization Test
 Organoids-on-a-Chip
 Organotypic Culture
+Parasite Egg Counts
 Preanalytical Phase
 Radioreceptor Assay
 Reticulocyte Number
 Shadowing Technique
 Skin Window Technic
-Specimen Collection
+Spread Plate Counts
+Streak Plate Counts
 T4 Lymphocyte Count
 Thromboelastography
 Wassermann Reaction
-Blast Transformation
 Blood Platelet Count
 Cell Migration Assay
-Clinical Enzyme Test
-Complete Blood Count
+Cord Blood Samplings
 Erythrocyte Diameter
 Euglycaemic Clamping
 Flow Cytofluorometry
@@ -448,16 +403,16 @@ Histological Technic
 Immunogold Technique
 Indirect Coombs Test
 Jerne Plaque Technic
-Laboratory Diagnosis
 Lymphocyte Subtyping
-Red Blood Cell Count
+Specimen Collections
 Tissue Crossmatching
+Tissue Preservations
 Antitumor Drug Screen
 Bacteriologic Technic
 Blood Platelet Number
 Clonogenic Cell Assay
+Complete Blood Counts
 COVID19 Serodiagnosis
-COVID19 Virus Testing
 Cytogenetic Technique
 Cytological Technique
 Drainage and Puncture
@@ -478,17 +433,16 @@ Jernes Plaque Technic
 Labeling and Staining
 Microbiologic Technic
 Mycological Biotyping
-Passive Transfer Test
 Pooled Sample Testing
+Pre-Analytical Phases
+Primary Cell Cultures
 Puncture and Drainage
-Rapid Diagnostic Test
 Scaffold Cell Culture
 Aspirin Tolerance Test
 Blood Coagulation Test
-Cell Culture Technique
 Chorionic Villi Biopsy
 COVID-19 Serodiagnosis
-COVID-19 Virus Testing
+COVID19 Virus Testings
 Fine-Needle Aspiration
 Heterozygote Detection
 Heterozygote Screening
@@ -498,51 +452,44 @@ Immunolabeling Technic
 Immunologic Monitoring
 Jerne Plaque Technique
 Jerne's Plaque Technic
-Laboratory Alert Value
 Lymphocyte Phenotyping
 Lymphocyte Stimulation
 Microbial Colony Count
 Microcytotoxicity Test
 Neuron Pathway Tracing
-Oral Glucose Tolerance
-Organ-on-a-Chip Device
-Packed Red-Cell Volume
 Plasma Clot Lysis Time
 Platelet Function Test
 Prausnitz-Kustner Test
 Serum Complement Titer
-Template Bleeding Time
 Total Lymphocyte Count
-White Blood Cell Count
 Whole Complement Titer
-Anti-Cancer Drug Screen
 Aspiration and Puncture
 Bacteriologic Technique
 Bacteriological Technic
-Clinical Chemistry Test
 Conglutination Reaction
 COVID-19 RT-PCR Testing
+COVID-19 Virus Testings
 Decalcification Technic
-Diagnostic Pool Testing
 Direct In Situ Copy PCR
 Fecal Occult Blood Test
 Fungal Typing Technique
-HIV Infection Diagnosis
 Immunological Diagnosis
 Jernes Plaque Technique
 Mean Corpuscular Volume
 Microbiologic Technique
 Microbiological Technic
+Packed Red-Cell Volumes
 Pharmacogenetic Testing
 Pooled Sample Screening
 Puncture and Aspiration
 Silver Nitrate Staining
+Template Bleeding Times
 Transcutaneous Oximetry
 Viral Cytopathic Effect
 2D Immunoelectrophoresis
+Anti-Cancer Drug Screens
 Bacterial Typing Technic
 Basophil Activation Test
-Clinical Laboratory Test
 Complement Fixation Test
 COVID19 Antibody Testing
 Direct Antiglobulin Test
@@ -558,7 +505,6 @@ Leukocyte Migration Test
 Mixed Leukocyte Reaction
 Neoplasm Stem Cell Assay
 Neuronal Pathway Tracing
-Newborn Infant Screening
 Organotypic Cell Culture
 Prenatal cfDNA Screening
 Russell Viper Venom Time
@@ -571,11 +517,9 @@ Chorionic Villus Sampling
 COVID-19 Antibody Testing
 Direct Immunofluorescence
 Erythrocyte Sedimentation
-Genetic Carrier Detection
 Hemolytic Titration Assay
 Immunoelectroosmophoresis
 Immunogold-Silver Technic
-Laboratory Critical Value
 Leukocyte Migration Assay
 LMAT Cell Migration Assay
 LMCT Cell Migration Assay
@@ -584,19 +528,15 @@ Macrophage Migration Test
 Microbiological Technique
 Microphysiological System
 Mixed Lymphocyte Reaction
+Newborn Infant Screenings
 Packed Erythrocyte Volume
-Parasite Sensitivity Test
 Pharmacogenetic Screening
 Pharmacogenomic Screening
 Russells Viper Venom Time
 Sex Determination Technic
-Total Body Clearance Rate
 Transcutaneous Capnometry
-3-Dimensional Cell Culture
-Bacterial Sensitivity Test
-Bacterial Typing Technique
 Bacteriophage Plaque Assay
-Continuous Glucose Monitor
+Blood Specimen Collections
 Euglobulin Clot Lysis Time
 Genetic Predictive Testing
 Hemoglobin Electrophoresis
@@ -613,10 +553,9 @@ Russell's Viper Venom Time
 SARS Coronavirus 2 Testing
 SARS-COV-2 Antigen Testing
 Total Hemolytic Complement
+Urine Specimen Collections
+3-Dimensional Cell Cultures
 Bactericidal Antibody Assay
-Blood Sugar Self-Monitoring
-Clinical Laboratory Testing
-COVID-19 Diagnostic Testing
 COVID19 Serological Testing
 Fluorescent Protein Tracing
 Formiminoglutamic Acid Test
@@ -624,12 +563,12 @@ Immunogold-Silver Technique
 Indirect Immunofluorescence
 Intravascular Agglutination
 Mean Corpuscular Hemoglobin
-Oral Glucose Tolerance Test
 Radioimmunologic Monitoring
-Red Cell Distribution Width
-Sex Determination Technique
 Viral Cytopathogenic Effect
 Whole Blood Clot Lysis Time
+Blood Sugar Self-Monitorings
+Clinical Laboratory Testings
+COVID-19 Diagnostic Testings
 COVID19 Nucleic Acid Testing
 Differential Leukocyte Count
 Fluorescent Antibody Technic
@@ -638,22 +577,15 @@ Immunological Pregnancy Test
 Lymphocyte Immunophenotyping
 Mixed Leukocyte Culture Test
 Molecular Diagnostic Technic
-Molecular Diagnostic Testing
 Mycological Typing Technique
 Rebuck Skin Window Technique
 Skin Test Endpoint Titration
-Viral Drug Sensitivity Tests
-Virus Drug Sensitivity Tests
 Antiglobulin Consumption Test
-Clinical Laboratory Diagnosis
-Clinical Laboratory Technique
 Crossed Immunoelectrophoresis
 Fine-Needle Aspiration Biopsy
 Fungal Drug Sensitivity Tests
-Fungus Drug Sensitivity Tests
 Hemadsorption Inhibition Test
 Histology Shadowing Technique
-Home Blood Glucose Monitoring
 Human Papillomavirus DNA Test
 Immunologic Cytotoxicity Test
 Interferon-gamma Release Test
@@ -663,17 +595,17 @@ Molecular Cytogenetic Technic
 Neuroanatomical Tract-Tracing
 Radioimmunological Monitoring
 Serology Testing for COVID-19
+Blood Glucose Self-Monitorings
+Comprehensive Metabolic Panels
 Coronavirus Disease-19 Testing
 Erythrocyte Rouleaux Formation
 Erythrocyte Sedimentation Rate
 Erythrocyte Size Determination
 Genetic Predisposition Testing
 Interferon-gamma Release Assay
-Molecular Diagnostic Technique
 Noninvasive Prenatal Diagnosis
 Noninvasive Prenatal Screening
 Polarization Fluoroimmunoassay
-Three-Dimensional Cell Culture
 Antitumor Drug Screening Assays
 Crossover Immunoelectrophoresis
 Direct Immunofluorescence Assay
@@ -681,6 +613,7 @@ Helminth Drug Sensitivity Tests
 Immunological Cytotoxicity Test
 Molecular Cytogenetic Technique
 Protozoa Drug Sensitivity Tests
+Three-Dimensional Cell Cultures
 Cephalin-Kaolin Coagulation Time
 Hemagglutination Inhibition Test
 Inferior Petrosal Sinus Sampling
@@ -711,9 +644,7 @@ Fluorescence-Activated Cell Sorting
 Indirect Immunofluorescence Technic
 Serial Dilution End-Point Titration
 Transcutaneous Blood Gas Monitoring
-Tumor-Specific Drug Screening Tests
 Anti-Human Globulin Consumption Test
-Continuous Glucose Monitoring Device
 Countercurrent Immunoelectrophoresis
 Cytohistologic Preparation Technique
 Cytohistological Preparation Technic
@@ -722,14 +653,12 @@ Histocytological Preparation Technic
 Leukocyte Migration Inhibition Tests
 Macrophage Migration Inhibition Test
 Activated Partial Thromboplastin Time
-Comprehensive Metabolic Panel Testing
 Diagnoses and Laboratory Examinations
 Direct Fluorescent Antibody Technique
 Fluorescent Antinuclear Antibody Test
 Indirect Fluorescent Antibody Technic
 Indirect Immunofluorescence Technique
 Intravascular Erythrocyte Aggregation
-Laboratory Examinations and Diagnosis
 Percutaneous Umbilical Blood Sampling
 Radioimmunosorbent Assay of Allergens
 SARS-CoV-2 Infection Antibody Testing

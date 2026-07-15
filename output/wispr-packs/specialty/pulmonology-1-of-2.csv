@@ -51,13 +51,9 @@ montelukast
 levalbuterol
 Goodpasture syndrome
 Wegener granulomatosis
-Lung
-Nose
 Apnea
-Cough
 Croup
 Vomer
-Asthma
 Larynx
 Pleura
 Aphonia
@@ -66,14 +62,12 @@ Dyspnea
 Glottis
 Pharynx
 Trachea
-COVID-19
 Pleurisy
 Rhinitis
 Dysphonia
 Emphysema
 Epistaxis
 Paralysis
-Pneumonia
 Siderosis
 Silicosis
 Sinusitis
@@ -92,16 +86,15 @@ Tracheitis
 Anthracosis
 Berylliosis
 Chylothorax
-Common Cold
 Hydrothorax
 Hypertrophy
 Hypopharynx
 Laryngismus
 Laryngocele
-Lung Injury
 Nasopharynx
 Pharyngitis
 Tonsillitis
+Vocal Cords
 Epiglottitis
 Lung Abscess
 Nasal Cavity
@@ -110,9 +103,7 @@ Nasal Septum
 Pneumothorax
 Blastomycosis
 Bronchiolitis
-Chronic Cough
 Ethmoid Sinus
-Farmer's Lung
 Frontal Sinus
 Legionellosis
 Mediastinitis
@@ -135,7 +126,6 @@ Hypoventilation
 Laryngeal Edema
 Laryngostenosis
 Maxillary Sinus
-Mouth Breathing
 Nasopharyngitis
 Palatine Tonsil
 Pleuropneumonia
@@ -148,10 +138,7 @@ Mediastinal Cyst
 Olfactory Mucosa
 Pleural Effusion
 Trichosporonosis
-Acute Lung Injury
-Altitude Sickness
 Anthracosilicosis
-Blood-Air Barrier
 Bronchial Fistula
 Bronchogenic Cyst
 Cricoid Cartilage
@@ -171,7 +158,6 @@ Airway Obstruction
 Pulmonary Embolism
 Pulmonary Fibrosis
 Respiratory Mucosa
-Respiratory System
 Silicotuberculosis
 Sphenoid Sinusitis
 Status Asthmaticus
@@ -180,12 +166,9 @@ Bird Fancier's Lung
 Kartagener Syndrome
 Maxillary Sinusitis
 Pulmonary Emphysema
-Acute Chest Syndrome
 Chlamydial Pneumonia
-Cough-Variant Asthma
 Hamman-Rich Syndrome
 Middle Lobe Syndrome
-Organizing Pneumonia
 Pulmonary Infarction
 Tracheobronchomegaly
 Vocal Cord Paralysis
@@ -198,11 +181,9 @@ Respiratory Paralysis
 Silo Filler's Disease
 Tracheobronchomalacia
 Eosinophilic Granuloma
-Gram-Negative Bacteria
 Laryngeal Nerve Injury
 Pulmonary Eosinophilia
 Respiratory Aspiration
-Vocal Cord Dysfunction
 Pulmonary Aspergillosis
 Retropharyngeal Abscess
 Bronchiolitis Obliterans
@@ -221,21 +202,17 @@ Small Cell Lung Carcinoma
 Solitary Pulmonary Nodule
 Tracheoesophageal Fistula
 Bronchopulmonary Dysplasia
-Community-Acquired Pneumonia
 Meconium Aspiration Syndrome
-Post-Acute COVID-19 Syndrome
 Respiratory Hypersensitivity
 Hantavirus Pulmonary Syndrome
 Idiopathic Pulmonary Fibrosis
 Patient-Ventilator Asynchrony
-Respiratory Distress Syndrome
 alpha 1-Antitrypsin Deficiency
 Bronchopulmonary Sequestration
 Platypnea Orthodeoxia Syndrome
 Pulmonary Alveolar Proteinosis
 Respiratory System Abnormality
 Ventilator-Induced Lung Injury
-Healthcare-Associated Pneumonia
 Pulmonary Arterial Hypertension
 Pulmonary Sclerosing Hemangioma
 Cryptogenic Organizing Pneumonia
@@ -245,7 +222,6 @@ Obesity Hypoventilation Syndrome
 Pulmonary Veno-Occlusive Disease
 Recurrent Laryngeal Nerve Injury
 Bronchiolitis Obliterans Syndrome
-Severe Acute Respiratory Syndrome
 Bovine Respiratory Disease Complex
 Transient Tachypnea of the Newborn
 Persistent Fetal Circulation Syndrome
@@ -253,12 +229,10 @@ Transfusion-Related Acute Lung Injury
 Familial Primary Pulmonary Hypertension
 Anti-Glomerular Basement Membrane Disease
 Respiratory Aspiration of Gastric Contents
-TAD
 SARS
 TRALI
 Nodules
 Pleural
-Influenza
 Orthopnea
 Pyothorax
 Stannosis
@@ -271,10 +245,8 @@ Fibrothorax
 Malfunction
 Nasal Polyp
 Pneumonitis
-Respiratory
 Sleep Apnea
 Cannabinosis
-Mixed simple
 Pontiac Fever
 Airway disease
 Pleural plaque
@@ -284,7 +256,6 @@ Laryngeal Spasm
 Lobar Pneumonia
 Nasal mucositis
 Retropharyngeal
-Viral Pneumonia
 Bauxite fibrosis
 Chylous effusion
 Allergic Rhinitis
@@ -295,22 +266,18 @@ Vasomotor Rhinitis
 Central Sleep Apnea
 Eosinophilic asthma
 Meconium Aspiration
-Respiratory Failure
 Adenoviral pneumonia
 Alveolar proteinosis
 Chemical pneumonitis
 Hypostatic pneumonia
 Nasal valve collapse
 Panlobular Emphysema
-Respiratory disorder
 Surfactant mutations
 Tuberculous Pleurisy
 Deviated nasal septum
 Compensatory emphysema
 Flax-dressers' disease
 Interstitial Emphysema
-Mild persistent asthma
-Mushroom Worker's Lung
 Pulmonary Hypertension
 Resorption Atelectasis
 Centrilobular Emphysema
@@ -319,14 +286,12 @@ Obstructive Sleep Apnea
 Postprocedural air leak
 Lethal Midline Granuloma
 Mild intermittent asthma
-Severe persistent asthma
 Wegener's Granulomatosis
 Interstitial Lung Disease
 Simple chronic bronchitis
 Streptococcal pharyngitis
 Malignant Pleural Effusion
 Maple-bark-stripper's lung
-Moderate persistent asthma
 Tracheo-esophageal fistula
 Coalworker's Pneumoconiosis
 Polypoid sinus degeneration
@@ -341,7 +306,6 @@ Parainfluenza virus pneumonia
 Congenital Subglottic Stenosis
 Interstitial pulmonary disease
 Restrictive allograft syndrome
-Apparent Life-Threatening Event
 Human metapneumovirus pneumonia
 Lymphoid interstitial pneumonia
 Mucopurulent chronic bronchitis
@@ -361,76 +325,69 @@ Pertussis
 COAD
 EVALI
 HARDS
+Lungs
+Noses
 OSAHS
 Ozena
 TAPVR
 ACDMPV
+Coughs
 Grippe
 LGMD2D
 TAPVR1
-Throat
 Tonsil
 ACD-MPV
 Adenoid
+Asthmas
 Catarrh
 Choanae
-Choking
-COVID19
+Throats
 AutoPEEP
 Bronchus
 Hayfever
-Wet Lung
 Auto-PEEP
-Hay Fever
-Human Flu
 Nosebleed
 Pertusses
 Platypnea
 Pleuritis
 Trepopnea
 Turbinate
-Black Lung
+Wet Lungs
 Bronchiole
-Brown Lung
 Hemoptyses
 Human ARDS
-Long COVID
-Nose Bleed
+Influenzas
 Pneumocyte
+Pneumonias
 Pollinosis
-Shock Lung
-Vocal Cord
-Vocal Fold
 Atelectases
-Farmer Lung
+Black Lungs
+Brown Lungs
 Goblet Cell
 Haller Cell
-Lung Cancer
-Nose Cancer
+Nose Bleeds
 Occult PEEP
 Orthodeoxia
-Sore Throat
 Thymic Cyst
 Viral Croup
+Vocal Folds
 Acute Coryza
 Bronchospasm
-Farmers Lung
+Common Colds
 Laryngospasm
-Lung Disease
+Lung Cancers
 Nasal Cancer
 Nasal Concha
-Nose Disease
+Nose Cancers
 Rest Dyspnea
 Rhinopharynx
-Vocal Muscle
+Sore Throats
 Adhalinopathy
 Alveolar Cell
 Central Apnea
 Ethmoid Bulla
-External Nose
 Hypopharynges
 Larynx Cancer
-Lung Collapse
 Lung Neoplasm
 Nagging Cough
 Nasal Catarrh
@@ -444,17 +401,14 @@ Pph1 With Hht
 Rima Glottidi
 Thoracic Cyst
 Tracheal Cyst
-Voice Absence
-Voice Fatigue
 Breathlessness
-Brock Syndrome
 Bronchial Cyst
 Bronchiectases
-Cancer of Lung
-Cancer of Nose
-Cardiac Asthma
+Chronic Coughs
 Conchae Nasale
 Ethmoid Sinuse
+External Noses
+Farmer's Lungs
 Frontal Recess
 Intrinsic PEEP
 Laryngopharynx
@@ -471,25 +425,23 @@ Piriform Fossa
 Piriform Sinus
 Pollen Allergy
 Rhinopharynges
-Shipping Fever
 Sleep Hypopnea
 Vocal Ligament
 Vocalis Muscle
-Voice Disorder
+Voice Absences
+Voice Fatigues
 Agger Nasi Cell
 Asthmatic Shock
 Brocks Syndrome
-Coal Miner Lung
+Cardiac Asthmas
 Conchae Nasales
 Cricopharyngeus
 Focal Emphysema
 Highmore Antrum
 Histiocytosis X
-Human Influenza
 Larynx Neoplasm
 Lipid Pneumonia
 Lipoproteinosis
-Long-Haul COVID
 Nasal Cartilage
 Ondine Syndrome
 Parietal Pleura
@@ -505,19 +457,17 @@ Spastic Aphonia
 Stylopharyngeus
 Thyropharyngeus
 Visceral Pleura
-Absence of Voice
 Altitude Hypoxia
 Anti-GBM Disease
 Arytenoid Muscle
 Asthmatic Crises
 Asthmatic Crisis
 Breath Shortness
-Brock's Syndrome
 Bronchial Asthma
 Bulla Ethmoidali
 Cancer of Larynx
 Caplans Syndrome
-Coal Miners Lung
+Human Influenzas
 Hyperlucent Lung
 Kartagener Triad
 Laryngeal Cancer
@@ -528,49 +478,43 @@ Lipoid Pneumonia
 MacLeod Syndrome
 Maxillary Antrum
 Maxillary Ostium
+Mouth Breathings
 Nasal Epithelium
 Obstructive CLAD
 Ostiomeatal Unit
 Palatopharyngeus
 Pericardial Cyst
-Persistent Cough
 Pleural Neoplasm
 Primary Bronchus
-Pulmonary Cancer
-Pulmonary Injury
 Scimitar Anomaly
 Siewert Syndrome
 Tertiary Bronchi
 Thoracic Disease
 Thoracic Empyema
 Tracheal Disease
+Viral Pneumonias
 Vocal Cord Palsy
 Vocal Fold Palsy
 Voice Hoarseness
-Air-Blood Barrier
 Atrophic Rhinitis
 Beryllium Disease
 Bird Fancier Lung
 Bronchial Disease
 Caplan's Syndrome
-Coal Miner's Lung
-COVID-19 Pandemic
 Gilchrist Disease
 Kartageners Triad
 Laryngeal Disease
 Lipoidproteinosis
 Loeffler Syndrome
-Lung Inflammation
 Mixed Sleep Apnea
-Mountain Sickness
+Persistent Coughs
 Pharyngeal Muscle
 Pharyngeal Tonsil
 Pneumomediastinum
 Pulmonary Abscess
-Pulmonary Disease
+Pulmonary Cancers
 Pulmonary Infarct
 Recumbent Dyspnea
-Respiratory Tract
 Secondary Bronchi
 Spastic Dysphonia
 Tertiary Bronchus
@@ -578,28 +522,26 @@ Tracheal Neoplasm
 Type 1 Pneumocyte
 Type 2 Pneumocyte
 Type-I Pneumocyte
-Voice Disturbance
+Air-Blood Barriers
 Antrum of Highmore
 Aphonia Paralytica
 Bird Fanciers Lung
-Black Lung Disease
+Blood-Air Barriers
 Bronchial Neoplasm
-Brown Lung Disease
-Cancer of the Lung
-Cancer of the Nose
 Chronic Bronchitis
 Ciliary Dyskinesia
+Coal Miner's Lungs
+COVID-19 Pandemics
 Ethmoidal Air Cell
 Feather Duvet Lung
 Functional Aphonia
 Gilchrists Disease
 Hyperlucent Thorax
-Influenza in Human
 Kartagener's Triad
 Laryngeal Neoplasm
 Laryngeal Stenosis
-Long Haul COVID-19
 Lung Aspergillosis
+Lung Inflammations
 Mediastinal Cancer
 Mediastinum Cancer
 Mendelson Syndrome
@@ -613,15 +555,15 @@ Pulmonary Alveolus
 Pulmonary Neoplasm
 Pulmonary Phthises
 Pulmonary Phthisis
+Respiratory Tracts
 Salpingopharyngeus
 Secondary Bronchus
 Type-II Pneumocyte
 Vocal Cord Pareses
 Vocal Cord Paresis
-Bacterial Pneumonia
+Voice Disturbances
 Bronchial Carcinoma
 Bronchial Pneumonia
-Chronic Lung Injury
 Cricothyroid Muscle
 Ethmoidal Sinusitis
 Fungal Lung Disease
@@ -629,6 +571,7 @@ Gilchrist's Disease
 Granuloma of Larynx
 Hamman-Rich Disease
 Hoarseness of Voice
+Influenza in Humans
 Laryngeal Cartilage
 Laryngeal Granuloma
 Laryngeal Paralyses
@@ -638,14 +581,12 @@ Legionnaire Disease
 Meconium Inhalation
 Mediastinal Disease
 Mendelsons Syndrome
-Occupational Asthma
 Osteomeatal Complex
 Ostiomeatal Complex
 P carinii Pneumonia
 Panacinar Emphysema
 Pancoast's Syndrome
 Pigeon Breeder Lung
-Radiation Pneumonia
 Shortness of Breath
 Silo Filler Disease
 Terminal Bronchiole
@@ -654,6 +595,7 @@ Viral Bronchiolitis
 Alar Nasal Cartilage
 Aryepiglottic Muscle
 Aspiration Pneumonia
+Bacterial Pneumonias
 Cancer of the Larynx
 Epiglottic Cartilage
 Fibrosing Alveolitis
@@ -664,11 +606,11 @@ Legionnaires Disease
 Mediastinal Neoplasm
 Mediastinum Neoplasm
 Mendelson's Syndrome
-Mushroom Worker Lung
 Mycoplasma Pneumonia
 Nosocomial Pneumonia
 NSAID-induced Asthma
 Oat Cell Lung Cancer
+Occupational Asthmas
 Olfactory Epithelium
 P. carinii Pneumonia
 Pickwickian Syndrome
@@ -677,7 +619,7 @@ Pleural Tuberculosis
 Postintubation Croup
 Respiration Disorder
 Respiratory Acidosis
-Respiratory Diseases
+Respiratory Failures
 Respiratory Neoplasm
 SARS-CoV-2 Infection
 Silo Fillers Disease
@@ -689,8 +631,10 @@ Tension Pneumothorax
 Type 2 Histiocytosis
 Vocal Cord Paralyses
 Accidental Aspiration
+Acute Chest Syndromes
 Blastomyces Infection
 Cancer of Mediastinum
+Cough-Variant Asthmas
 Cricoarytenoid Muscle
 Cystic Bronchiectases
 Cystic Bronchiectasis
@@ -701,18 +645,16 @@ Larynx Chondromalacia
 Legionnaire's Disease
 Letterer-Siwe Disease
 Mounier-Kuhn Syndrome
-Mushroom Workers Lung
 Necrotizing Pneumonia
 Neurogenic Hoarseness
+Organizing Pneumonias
 Osteomeatal Complices
 Ostiomeatal Complices
 Pigeon Breeder's Lung
-Post-COVID Conditions
 Pressure Pneumothorax
 Primary Adhalinopathy
 Pulmonary Atelectases
 Pulmonary Coin Lesion
-Pulmonary Consumption
 Pulmonary Hydatidosis
 Pulmonary Sarcoidosis
 Respiratory Alkalosis
@@ -729,7 +671,6 @@ Centriacinar Emphysema
 Congestive Atelectases
 Congestive Atelectasis
 Coronavirus Disease-19
-COVID-19 Virus Disease
 Cricopharyngeus Muscle
 Eosinophilic Pneumonia
 Goodpasture's Syndrome
@@ -745,17 +686,12 @@ Paranasal Sinus Cancer
 Parasitic Lung Disease
 Pneumococcal Pneumonia
 Pneumocystis Pneumonia
-Post COVID-19 Syndrome
+Pulmonary Consumptions
 Pulmonary Hydatid Cyst
-Pulmonary Inflammation
-Pulmonary Tuberculosis
 Resorption Atelectases
 Respiratory Bronchiole
-Respiratory Depression
 Respiratory Epithelium
-Respiratory Infections
 Septal Nasal Cartilage
-Small Cell Lung Cancer
 Thyroepiglottic Muscle
 Trachea Chondromalacia
 Trichosporon Infection
@@ -770,30 +706,32 @@ Compression Atelectases
 Compression Atelectasis
 Diaphragmatic Paralysis
 Enzootic Calf Pneumonia
-Exercise-Induced Asthma
 Exudative Bronchiolitis
 Foreign Body Aspiration
 House Dust Mite Allergy
 Immotile Cilia Syndrome
 Lateral Nasal Cartilage
+Mushroom Worker's Lungs
 Olfactory Receptor Cell
 Olfactory Sensory Cilia
 Palatopharyngeal Muscle
 Paranasal Sinus Disease
 Polymorphic Reticulosis
 Pulmonary Hemosiderosis
+Pulmonary Inflammations
 Pulmonary Sequestration
 Saccular Bronchiectases
 Saccular Bronchiectasis
 Varicose Bronchiectases
 Varicose Bronchiectasis
+Vocal Cord Dysfunctions
 Acid Aspiration Syndrome
 Acquired Nasal Deformity
 Alveolar Epithelial Cell
 Budgerigar Fanciers Lung
 Chondromalacia of Larynx
-COVID-19 Virus Infection
 Esophagotracheal Fistula
+Exercise-Induced Asthmas
 Granuloma Gangraenescens
 Interstitial Pneumonitis
 Laryngeal Nerve Avulsion
@@ -839,7 +777,6 @@ Polynesian Bronchiectasis
 Pulmonary Cystic Fibrosis
 Pulmonary Histiocytosis X
 Pulmonary Thromboembolism
-Respiratory Tract Disease
 Supraorbital Ethmoid Cell
 Airway Hyperresponsiveness
 Coal Worker Pneumoconiosis
@@ -855,14 +792,12 @@ Hashimoto-Pritzger Disease
 Hashimoto-Pritzker Disease
 Larynx Anterior Commissure
 Lung Sclerosing Hemangioma
-Non-Small Cell Lung Cancer
 Oat Cell Carcinoma of Lung
 Palatopharyngeal Sphincter
 Pancreatic Cystic Fibrosis
 Primary Atypical Pneumonia
 Primary Ciliary Dyskinesia
 Pulmonary Fungal Infection
-Respiratory System Disease
 Respiratory System Fistula
 Respiratory Tract Neoplasm
 Seasonal Allergic Rhinitis
@@ -870,7 +805,6 @@ Sleep-Disordered Breathing
 Swine Mycoplasma Pneumonia
 Total Vocal Cord Paralysis
 Upper Esophageal Sphincter
-Williams-Campbell Syndrome
 Acquired Laryngeal Stenosis
 Airway Hyper-Responsiveness
 Bilateral Nasal Obstruction
@@ -881,7 +815,6 @@ Cystic Fibrosis of Pancreas
 Endogenous Lipoid Pneumonia
 Enzootic Pneumonia of Swine
 Hashimoto-Pritzker Syndrome
-Hospital Acquired Pneumonia
 Hyalinosis Cutis et Mucosae
 Laryngeal Nerve Transection
 Larynx Posterior Commissure
@@ -893,7 +826,6 @@ Primary Central Sleep Apnea
 Proliferative Bronchiolitis
 Respiratory System Neoplasm
 Respiratory Tract Granuloma
-Respiratory Tract Infection
 Schueller-Christian Disease
 Swine Mycoplasmal Pneumonia
 Unilateral Hyperlucent Lung
@@ -904,6 +836,7 @@ Bilateral Vocal Cord Paresis
 Central Sleep Apnea Syndrome
 Coal Worker's Pneumoconiosis
 Enzootic Pneumonia of Calves
+Hospital Acquired Pneumonias
 Mycoplasma Pneumonia of Pigs
 Newborn Primary Sleep Apneas
 North American Blastomycosis
@@ -913,15 +846,13 @@ Paroxysmal Nocturnal Dyspnea
 Persistent Fetal Circulation
 Pharynx Inferior Constrictor
 Post-Acute COVID-19 Sequelae
-Primary Organizing Pneumonia
 Respiratory Muscle Paralysis
 Respiratory System Granuloma
-Respiratory System Infection
 SARS Coronavirus 2 Infection
 Unilateral Nasal Obstruction
-Upper Respiratory Infections
 Usual Interstitial Pneumonia
 Bronchopulmonary Aspergillose
+Community-Acquired Pneumonias
 Disseminated Trichosporonosis
 Extrinsic Allergic Alveolitis
 Hypoxemic Respiratory Failure
@@ -932,6 +863,7 @@ Obstructive Pulmonary Disease
 Paradoxical Vocal Fold Motion
 Partial Paralysis Vocal Cords
 Plasma Cell Granuloma of Lung
+Primary Organizing Pneumonias
 Pulmonary Parasitic Infection
 Secondary Central Sleep Apnea
 Simple Pulmonary Eosinophilia
@@ -941,7 +873,6 @@ Acute Interstitial Pneumonitis
 Allergic Aspergillus Sinusitis
 Allergic Fungal Rhinosinusitis
 Bronchopulmonary Aspergillosis
-Experimental Lung Inflammation
 Interstitial Emphysema of Lung
 Langerhans Cell Granulomatosis
 Laryngeal Posterior Commissure
@@ -949,13 +880,14 @@ Malignant Pleural Mesothelioma
 Mycoplasmal Pneumonia of Swine
 Pneumocystis carinii Pneumonia
 Primary Pulmonary Hypertension
-Secondary Organizing Pneumonia
+Respiratory Distress Syndromes
 Supraesophageal Gastric Reflux
 Transient Tachypnea of Newborn
 Traumatic Laryngeal Neuropathy
 Usual Interstitial Pneumonitis
 Aspirin-Induced Asthma Syndrome
 Congenital Tracheobronchomegaly
+Experimental Lung Inflammations
 Fibrocystic Disease of Pancreas
 Fibrocystic Pulmonary Dysplasia
 Hand-Schüller-Christian Disease
@@ -972,6 +904,7 @@ Pulmonary Plasma Cell Granuloma
 Pulmonary Venoocclusive Disease
 Pulmonary Venous Return Anomaly
 Recurrent Laryngeal Nerve Palsy
+Secondary Organizing Pneumonias
 Staphylococcus Aureus Pneumonia
 Tropical Eosinophilic Pneumonia
 Unilateral Vocal Cord Paralysis
@@ -987,6 +920,7 @@ Gastric Acid Aspiration Syndrome
 Hand-Schueller-Christian Disease
 Hand-Schüller-Christian Syndrome
 Hashimoto-Pritzker Histiocytosis
+Healthcare-Associated Pneumonias
 House Dust Mite Hypersensitivity
 Inflammatory Pseudotumor of Lung
 Legionella pneumophila Infection
@@ -998,3 +932,69 @@ Recurrent Laryngeal Nerve Trauma
 Resorption Pulmonary Atelectases
 Resorption Pulmonary Atelectasis
 Urbach-Wiethe Lipoid Proteinosis
+Allergic Bronchopulmonary Mycosis
+Anomalous Pulmonary Venous Return
+Chronic Graft-Versus-Host Disease
+Compression Pulmonary Atelectases
+Compression Pulmonary Atelectasis
+Contraction Pulmonary Atelectases
+Contraction Pulmonary Atelectasis
+Hand-Schueller-Christian Syndrome
+Idiopathic Pulmonary Hypertension
+Sclerosing Hemangioma of the Lung
+Secondary Pulmonary Hemosiderosis
+Avian Hypersensitivity Pneumonitis
+Blastomyces dermatitidis Infection
+Central Sleep-Disordered Breathing
+Chronic Obstructive Airway Disease
+Inflammatory Pulmonary Pseudotumor
+Mycoplasma ovipneumoniae Infection
+POS Platypnea Orthodeoxia Syndrome
+Pulmonary Aspergillosis - Invasive
+Pulmonary Inflammatory Pseudotumor
+Sphenoid Allergic Fungal Sinusitis
+Acute Hypoxemic Respiratory Failure
+Hypoxemic Acute Respiratory Failure
+Postoperative Pulmonary Atelectases
+Postoperative Pulmonary Atelectasis
+Recurrent Laryngeal Nerve Contusion
+ALTE Apparent Life-Threatening Event
+Occult Positive-Pressure Respiration
+Acute Hypercapnic Respiratory Failure
+BOS Bronchiolitis Obliterans Syndrome
+Chondromalacia of Trachea and Bronchi
+Chronic Obstructive Pulmonary Disease
+Hypercapnic Acute Respiratory Failure
+Hypersomnia with Periodic Respiration
+Misalignment of the Pulmonary Vessels
+Neurologic Adducter Spastic Dysphonia
+NSAID-Exacerbated Respiratory Disease
+Recurrent Laryngeal Nerve Transection
+Dermatophagoides pteronyssinus Allergy
+Familial Idiopathic Pulmonary Fibrosis
+Neonatal Respiratory Distress Syndrome
+Paradoxical Vocal Fold Motion Disorder
+Bronchopulmonary Allergic Aspergillosis
+Cystic Adenomatoid Malformation of Lung
+Infantile Respiratory Distress Syndrome
+Intrinsic Positive-Pressure Respiration
+Total Anomalous Pulmonary Venous Return
+Pulmonary Langerhans Cell Granulomatosis
+Summer-Type Hypersensitivity Pneumonitis
+Systemic Aleukemic Reticuloendotheliosis
+Central Alveolar Hypoventilation Syndrome
+Heritable Pulmonary Arterial Hypertension
+Infantile Apparent Life-Threatening Event
+Vaping Product Use-Associated Lung Injury
+Congenital Cystic Adenomatoid Malformation
+Idiopathic Apparent Life-Threatening Event
+Idiopathic Pulmonary Arterial Hypertension
+NERD NSAID-Exacerbated Respiratory Disease
+Chronic Necrotizing Pulmonary Aspergillosis
+Post-Acute Sequelae of SARS-CoV-2 Infection
+Nontherapeutic Positive-Pressure Respiration
+Persistent Pulmonary Hypertension of Newborn
+Bronchiolitis Obliterans Organizing Pneumonia
+Non-Therapeutic Positive-Pressure Respiration
+Obstructive Chronic Lung Allograft Dysfunction
+Japanese Summer-Type Hypersensitivity Pneumonitis

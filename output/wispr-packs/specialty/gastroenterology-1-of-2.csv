@@ -94,7 +94,6 @@ Wharton duct
 Wirsung duct
 Crohn disease
 Santorini duct
-Wilson disease
 Whipple disease
 Ampulla of Vater
 Sphincter of Oddi
@@ -104,29 +103,21 @@ Islets of Langerhans
 Peutz-Jeghers syndrome
 Zollinger-Ellison syndrome
 Cecum
-Cheek
-Colon
 Ileum
 Ileus
-Liver
-Mouth
 Ulcer
 Cardia
 Melena
 Rectum
-Tongue
 Vipoma
 Colitis
 Ileitis
 Jejunum
 Pharynx
 Pylorus
-Stomach
-Appendix
 Duodenum
 Mucocele
 Pancreas
-Vomiting
 Anodontia
 Dentition
 Dysentery
@@ -134,18 +125,17 @@ Enteritis
 Esophagus
 Gastritis
 Glossitis
-Hepatitis
 Megacolon
 Mucositis
 Pouchitis
 Proctitis
 Rectocele
 Typhlitis
-Anal Canal
 Duodenitis
 Gastrinoma
 Giardiasis
 Insulinoma
+Taste Buds
 Anisakiasis
 Bile Reflux
 Cholangitis
@@ -153,15 +143,9 @@ Cholestasis
 Cystic Duct
 Dental Cary
 Esophagitis
-Fatty Liver
 Gallbladder
 Glucagonoma
 Hematemesis
-Hepatitis A
-Hepatitis B
-Hepatitis C
-Hepatitis D
-Hepatitis E
 Hyperplasia
 Leukoplakia
 Peritonitis
@@ -182,7 +166,6 @@ Enterocolitis
 Gastric Stump
 Gastroparesis
 Liver Abscess
-Liver Failure
 Parotid Gland
 Proctocolitis
 Reye Syndrome
@@ -192,7 +175,6 @@ Caroli Disease
 Celiac Disease
 Cholelithiasis
 Cholera Morbus
-CREST Syndrome
 Diverticulitis
 Duodenal Ulcer
 Fissure in Ano
@@ -227,8 +209,6 @@ Stomach Rupture
 Choledochal Cyst
 Common Bile Duct
 Digestive System
-Dumping Syndrome
-Gardner Syndrome
 Mirizzi Syndrome
 Nesidioblastosis
 Neurogenic Bowel
@@ -246,7 +226,6 @@ Cryptosporidiosis
 Esophageal Mucosa
 Incisional Hernia
 Intestinal Mucosa
-Rift Valley Fever
 Visceral Prolapse
 Biliary Dyskinesia
 Esophageal Atresia
@@ -261,7 +240,6 @@ Pancreatic Fistula
 Periapical Abscess
 Subphrenic Abscess
 Zellweger Syndrome
-Blind Loop Syndrome
 Chilaiditi Syndrome
 Cholecystolithiasis
 Choledocholithiasis
@@ -279,7 +257,6 @@ Hepatorenal Syndrome
 Hirschsprung Disease
 Intestinal Polyposis
 Rectovaginal Fistula
-Short Bowel Syndrome
 Duodenogastric Reflux
 Hepatic Insufficiency
 Pancreatic Pseudocyst
@@ -291,7 +268,6 @@ Intestinal Obstruction
 Intestinal Perforation
 Mallory-Weiss Syndrome
 Autoimmune Pancreatitis
-End Stage Liver Disease
 Gastroesophageal Reflux
 Oral Submucous Fibrosis
 Peptic Ulcer Hemorrhage
@@ -334,7 +310,6 @@ Intestinal Pseudo-Obstruction
 Mesenteric Vascular Occlusion
 Sinistral Portal Hypertension
 Sphincter of Oddi Dysfunction
-Acute-On-Chronic Liver Failure
 alpha 1-Antitrypsin Deficiency
 Esophageal and Gastric Varices
 Hepatic Veno-Occlusive Disease
@@ -343,7 +318,6 @@ Gastric Antral Vascular Ectasia
 Low Anterior Resection Syndrome
 Median Arcuate Ligament Syndrome
 Exocrine Pancreatic Insufficiency
-Non-alcoholic Fatty Liver Disease
 Esophageal Squamous Cell Carcinoma
 Pneumatosis Cystoides Intestinalis
 Superior Mesenteric Artery Syndrome
@@ -351,15 +325,9 @@ Respiratory Aspiration of Gastric Contents
 Idiopathic Noncirrhotic Portal Hypertension
 Immunoproliferative Small Intestinal Disease
 Oddi
-Fatty
-Focal
-Allergy
 Contour
-Erosion
 Hydrops
 Abrasion
-Calculus
-Deposits
 Gingival
 Volvulus
 Achalasia
@@ -374,7 +342,6 @@ Abnormality
 Exfoliation
 Generalized
 Glossodynia
-Obstruction
 Perforation
 Pylorospasm
 Shigellosis
@@ -382,23 +349,18 @@ Anal abscess
 Anal Fissure
 Anal Fistula
 Biliary cyst
+Disturbances
 Enteroptosis
 Rectal polyp
 Anal prolapse
-Complete loss
-Cracked tooth
 Gastric Ulcer
-Liver Disease
 Malabsorption
 Megaesophagus
 Mottled Teeth
 Periodontosis
 Sialoadenitis
 Diverticulosis
-Embedded teeth
-Impacted Teeth
 Oral Mucositis
-Poor aesthetic
 Rectal abscess
 Severe atrophy
 Sialolithiasis
@@ -409,7 +371,6 @@ Crohn's Disease
 Gallstone ileus
 Gastric Varices
 Hepatic Failure
-Liver disorders
 Minimal atrophy
 Paralytic Ileus
 Plicated tongue
@@ -424,18 +385,15 @@ Hepatic fibrosis
 Moderate atrophy
 Ogilvie Syndrome
 Umbilical Hernia
-Wilson's Disease
 Anorectal abscess
 Anorectal fistula
 Biliary Cirrhosis
-Geographic Tongue
 Hairy Leukoplakia
 Hepatic sclerosis
 Horseshoe abscess
 Parastomal hernia
 Pulp degeneration
 Teething syndrome
-Vascular disorder
 Whipple's Disease
 Alcoholic fibrosis
 Esophageal Varices
@@ -443,13 +401,11 @@ Peritoneal abscess
 Ulcerative Colitis
 Alcoholic Cirrhosis
 Alcoholic gastritis
-Alcoholic Hepatitis
 Anal sphincter tear
 Barrett's Esophagus
 Collagenous Colitis
 Colostomy infection
 Excessive attrition
-Functional diarrhea
 Gastrojejunal ulcer
 Hourglass stricture
 Inflammatory polyps
@@ -461,7 +417,6 @@ Radiation proctitis
 Reversible pulpitis
 Rumination Disorder
 Supernumerary Teeth
-Toxic liver disease
 Amebic Liver Abscess
 Arrested dental cary
 Autoimmune Hepatitis
@@ -475,9 +430,7 @@ Intestinal adhesions
 Liver Cell Carcinoma
 Peritoneal adhesions
 Psoas muscle abscess
-Retained dental root
 Supralevator abscess
-Alcoholic Fatty Liver
 Colostomy malfunction
 Enterostomy infection
 Gastrostomy infection
@@ -493,7 +446,6 @@ Gastrostomy hemorrhage
 Hirschsprung's Disease
 Irritative hyperplasia
 Pancreatic steatorrhea
-Alcoholic Liver Disease
 Enterostomy malfunction
 Esophagostomy infection
 Gastrostomy malfunction
@@ -512,7 +464,6 @@ Gastrostomy complication
 Intestinal malabsorption
 Intrahepatic Cholestasis
 Intrasphincteric abscess
-Open restoration margins
 Retroperitoneal hematoma
 Third degree hemorrhoids
 Unrepairable overhanging
@@ -526,7 +477,6 @@ Second degree hemorrhoids
 Slow transit constipation
 Biliary acute pancreatitis
 Gastrointestinal mucositis
-Inflammatory liver disease
 Perianal venous thrombosis
 Posteruptive color changes
 Postsurgical malabsorption
@@ -544,7 +494,6 @@ Horizontal alveolar bone loss
 Idiopathic acute pancreatitis
 Non-celiac gluten sensitivity
 Postgastric surgery syndromes
-Abnormal hard tissue formation
 Esophagogastric junction polyp
 Familial Adenomatous Polyposis
 Functional intestinal disorder
@@ -585,26 +534,25 @@ WDHH
 INCPH
 IPSID
 Sprue
-D Cell
-G Cell
-Throat
+Livers
 Cecitis
 Sigmoid
+Throats
+Tongues
 ET-NANBH
 Fecalith
-GI Tract
 Hepatoma
 Insuloma
 Merycism
 PT-NANBH
+Stomachs
 Alactasia
 Bile Duct
 Gallstone
+GI Tracts
 Intestine
-Taste Bud
 Anal Gland
 Anal Ulcer
-delta Cell
 Enterocyte
 Gall Stone
 Giardiases
@@ -615,7 +563,6 @@ Lambliasis
 Proctocele
 Type 1 AIP
 Type 2 AIP
-Anal Cancer
 Anisakiases
 Anus Cancer
 Cardiospasm
@@ -625,16 +572,15 @@ Diverticula
 Goblet Cell
 Hematemeses
 Ileocolitis
-Oral Cavity
 Paneth Cell
 Taenia Coli
 Anal Atresia
+Anal Cancers
 Anus Disease
 Biliary Tree
 Cavitas Oris
 Cecal Cancer
 Celiac Sprue
-Colon Cancer
 Fascioliases
 Gastrin Cell
 Hematochezia
@@ -643,7 +589,6 @@ Hepatic Duct
 Hypolactasia
 Ileal Cancer
 ILEUM Cancer
-Liver Cancer
 Nesidioblast
 Oxyntic Cell
 Rectal Tumor
@@ -655,8 +600,8 @@ Balantidiases
 Banti Disease
 Brunner Gland
 Cardiac Gland
-Cast Syndrome
 Cecal Disease
+Colon Cancers
 CRST Syndrome
 Curling Ulcer
 Fecal Soiling
@@ -664,6 +609,7 @@ Gastric Gland
 Gastric Varix
 Gastropareses
 Ileal Disease
+Liver Cancers
 Liver Infarct
 Pouch Ileitis
 Pyloric Gland
@@ -695,7 +641,6 @@ Colon Neoplasm
 Colonic Cancer
 Crohns Disease
 Curlings Ulcer
-Enlarged Liver
 Gastric Antrum
 Gastric Cancer
 Gastric D Cell
@@ -707,12 +652,9 @@ Ileal Neoplasm
 Intususception
 Jejunal Cancer
 Jejunum Cancer
-Kelly Syndrome
 Labrea Disease
 Liver Fibrosis
 Liver Neoplasm
-Lower GI Tract
-Lynch Syndrome
 Marginal Ulcer
 Mucous Colitis
 Mucoviscidosis
@@ -722,36 +664,28 @@ Rectal Disease
 Salivary Gland
 Sigmoid Cancer
 Stensen's Duct
-Stomach Cancer
 Summer Cholera
-Upper GI Tract
-UPS Deficiency
 Vaters Ampulla
 Vestibule Oris
 Wharton's Duct
 Wirsung's Duct
 Acute Porphyria
 Amoebic Colitis
-Appendix Cancer
 Ascending Colon
 Banti's Disease
 Benign Hepatoma
-beta-Cell Tumor
 Biliary Calculi
 Brunner's Gland
 Cancer of Cecum
-Cancer of Colon
 Cancer of ILEUM
-Cancer of Liver
 Caroli Syndrome
 Carolis Disease
 Chiari Syndrome
 Chyloperitoneum
 Colonic Disease
+CREST Syndromes
 Cricopharyngeus
 Curling's Ulcer
-Delta Hepatitis
-Delta Infection
 Dientamoebiases
 Digestive Tract
 Duct of Wirsung
@@ -793,10 +727,9 @@ Small Intestine
 Splanchnoptosis
 Splenic Flexure
 Steatohepatitis
-Stomach Disease
+Stomach Cancers
 Stomach Fistula
 Thyropharyngeus
-Toxic Hepatitis
 Vater's Ampulla
 Vipoma Syndrome
 von Ebner Gland
@@ -804,12 +737,9 @@ Wilkie Syndrome
 Wilsons Disease
 Achylia Gastrica
 AIDS Enteropathy
-alpha-Cell Tumor
 Amebic Dysentery
-Animal Hepatitis
 Argentaffin Cell
 Banti's Syndrome
-Barrett Syndrome
 Bile Canaliculus
 Bile Duct Cancer
 Cancer of Rectum
@@ -818,7 +748,6 @@ Chiaris Syndrome
 Cholera Infantum
 Colonic Neoplasm
 Colorectal Tumor
-Descending Colon
 Duodenal Disease
 Esophageal Spasm
 Esophageal Varix
@@ -834,17 +763,14 @@ Intestinal Gland
 Ischemic Colitis
 Islet Cell Tumor
 Jejunal Neoplasm
-Kelly's Syndrome
 Lingual Frenulum
 Liver Infarction
-Lynch Syndrome I
 Non-Erosive GERD
 Oddi's Sphincter
 Omental Appendix
 Pancreatic Islet
 Rectosigmoiditis
 Regional Ileitis
-Residual Stomach
 Santorini's Duct
 Sigmoid Neoplasm
 Sigmoidal Cancer
@@ -866,19 +792,19 @@ beta-Cell Adenoma
 Bile Duct Disease
 Cancer of Jejunum
 Cancer of Sigmoid
-Cancer of Stomach
 Caroli's Syndrome
 Chiari's Syndrome
-Chronic Hepatitis
 Colon Diverticula
 Colorectal Cancer
 Crohn's Enteritis
 Duct of Santorini
+Dumping Syndromes
 Duodenal Neoplasm
 Esophageal Cancer
 Esophageal Reflux
 Exocrine Pancreas
 Gallstone Disease
+Gardner Syndromes
 Gardners Syndrome
 Giardia Infection
 Hepatic Amebiasis
@@ -887,9 +813,7 @@ Hepatic Porphyria
 Hepatic Steatosis
 Intestinal Cancer
 Intestines Cancer
-Island Cell Tumor
 Langerhans Islets
-Liver Dysfunction
 Menetrier Disease
 Mirizzis Syndrome
 Nontropical Sprue
@@ -903,15 +827,14 @@ Pancreatic VIPoma
 PHHI Hypoglycemia
 Proctosigmoiditis
 Pyloric Sphincter
+Residual Stomachs
 Somatostatin Cell
 Visceral Myopathy
 von Ebner's Gland
 Zellweger Disease
 Acute Pancreatitis
-Adult Liver Cancer
 Alagilles Syndrome
 alpha-Cell Adenoma
-Amazon Black Fever
 Anisakis Infection
 Anorectal Disorder
 Anorectal Stenosis
@@ -920,11 +843,9 @@ Appendix Epiploica
 Atrophic Gastritis
 Barrett Epithelium
 Barrett Metaplasia
-Barrett's Syndrome
 Barretts Esophagus
 Bile Duct Neoplasm
 Bowel Incontinence
-Cancer of Appendix
 Cancer of Duodenum
 Cancer of Pancreas
 Cancer of the Anus
@@ -937,7 +858,6 @@ Esophageal Disease
 Esophagus Neoplasm
 Fasciola Infection
 Gallbladder Cancer
-Gardner's Syndrome
 Gastric Chief Cell
 Gastric delta Cell
 Gluten Enteropathy
@@ -949,18 +869,17 @@ Islet Cell Adenoma
 Langerhans Islands
 Left Colic Flexure
 Liver Cell Adenoma
+Liver Dysfunctions
 Mallory-Weiss Tear
 Menetriers Disease
 Mirizzi's Syndrome
 Oesophageal Mucosa
 Ogilvie's Syndrome
 Omental Appendices
-Oral Cavity Proper
 Pancreatic Cholera
 Pancreatic Disease
 Pancreatic Divisum
 Pancreatic PP Cell
-Patterson Syndrome
 Peptic Esophagitis
 Peritoneal Disease
 Reflux Esophagitis
@@ -978,23 +897,104 @@ Watermelon Stomach
 Zellweger Spectrum
 Zenker Diverticula
 Acute Cholecystitis
-Acute Liver Failure
+Adult Liver Cancers
 Adult Reye Syndrome
 Alagille Syndrome 1
 Alagille Syndrome 2
 Alagille's Syndrome
-alpha-Chain Disease
 Anal Gland Neoplasm
-Apple Peel Syndrome
 Bacillary Dysentery
 Cancer of Bile Duct
 Cancer of Esophagus
 Cancer of the Cecum
-Cancer of the Colon
 Cancer of the ILEUM
-Cancer of the Liver
 Chilaiditis Anomaly
-Chronic Hepatitis B
-Chronic Hepatitis C
-Chronic Hepatitis D
 Chylous Peritonitis
+Colonic Diverticula
+Colorectal Neoplasm
+Colovesical Fistula
+Common Hepatic Duct
+Diarrheogenic Tumor
+Esophageal Neoplasm
+Fulminant Hepatitis
+Gall Bladder Cancer
+Gallbladder Disease
+Gallbladder Empyema
+Gardner's Syndromes
+Gastric Acid Reflux
+Gastric Diverticula
+Hepatic Hydatidosis
+Intestinal Neoplasm
+Intestines Neoplasm
+Liver Insufficiency
+Menetrier's Disease
+Pancreatic Necrosis
+Pancreatic Neoplasm
+Pattersons Syndrome
+Peritoneal Neoplasm
+Porphyria Variegata
+Porphyria Variegate
+Primary Peritonitis
+Pyloric Obstruction
+Pylorus Obstruction
+Right Colic Flexure
+Stomach Diverticula
+Swallowing Disorder
+Variegate Porphyria
+VIP-Secreting Tumor
+Zenkers Diverticula
+Acute Yellow Atrophy
+Appendiceal Neoplasm
+Apple Peel Syndromes
+Biliary Tract Cancer
+Cancer of Intestines
+Cancer of the Rectum
+Cavitas oris propria
+Chilaiditi's Anomaly
+Chilaiditis Syndrome
+Chronic Pancreatitis
+Colon Adenocarcinoma
+Colonic Diverticulum
+Colorectal Carcinoma
+Congenital Megacolon
+Deglutition Disorder
+Delta Superinfection
+Diverticular Disease
+Esophageal Dysphagia
+Esophageal Stricture
+Gall Bladder Disease
+Gall Bladder Empyema
+Gallbladder Neoplasm
+Gastroduodenal Ulcer
+Glucagonoma Syndrome
+Hepatic Hydatid Cyst
+Hepatic Tuberculosis
+Intestinal Amebiases
+Intestinal Amebiasis
+Islet Cell Carcinoma
+Liver Round Ligament
+Main Pancreatic Duct
+Minor Salivary Gland
+Nutcracker Esophagus
+Omental Panniculitis
+Pancreatic beta Cell
+Pancreatic Carcinoma
+Peritoneal Sclerosis
+Reye's-Like Syndrome
+Sigmoid Colon Cancer
+Stomach Diverticulum
+Zellweger's Syndrome
+Zenker's Diverticula
+Zenkers Diverticulum
+Acute Hepatic Failure
+Adult Reye's Syndrome
+Aganglionic Megacolon
+Amoebic Liver Abscess
+Balantidium Infection
+Bile Duct Obstruction
+Biliary Tract Disease
+Cancer of Gallbladder
+Cancer of the Jejunum
+Cancer of the Sigmoid
+Chilaiditi's Syndrome
+Colonic Aganglionosis

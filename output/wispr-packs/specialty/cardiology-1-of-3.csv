@@ -131,14 +131,10 @@ metoprolol tartrate
 metoprolol succinate
 isosorbide mononitrate
 omega-3-acid ethyl esters
-Bundle of His
 Behçet disease
 Patau syndrome
 Buerger disease
 Marfan syndrome
-Turner syndrome
-Circle of Willis
-Edwards syndrome
 Kawasaki disease
 DiGeorge syndrome
 Raynaud phenomenon
@@ -149,13 +145,10 @@ Ehlers-Danlos syndrome
 Wegener granulomatosis
 Paget-Schroetter syndrome
 Aorta
-Heart
 Nevus
-Artery
 Ataxia
 MINOCA
 Scurvy
-Stroke
 Aphasia
 CADASIL
 Aneurysm
@@ -185,12 +178,10 @@ Bradycardia
 Endocardium
 Fetal Heart
 Heart Atria
-Heart Block
 Hypotension
 Myocarditis
 Parasystole
 Pericardium
-Portal Vein
 Tachycardia
 Venae Cavae
 Angiomatosis
@@ -201,7 +192,6 @@ Endarteritis
 Endocarditis
 Femoral Vein
 Frontal Lobe
-Heart Arrest
 Heart Septum
 Hypertension
 Iliac Artery
@@ -221,16 +211,13 @@ Celiac Artery
 Diabetic Foot
 Fabry Disease
 Foramen Ovale
-Heart Failure
 Heart Rupture
 Karoshi Death
 Microaneurysm
-Portal System
 Radial Artery
 Tibial Artery
 Tunica Intima
 Vasa Nervorum
-Vascular Ring
 Angiodysplasia
 Aortic Rupture
 Atrial Flutter
@@ -244,7 +231,6 @@ Carotid Artery
 Ciliary Artery
 Cogan Syndrome
 Coronary Sinus
-CREST Syndrome
 Ectopia Cordis
 Embolic Stroke
 Femoral Artery
@@ -270,7 +256,6 @@ Axillary Artery
 Behcet Syndrome
 Brachial Artery
 Cavernous Sinus
-Cerebral Artery
 Commotio Cordis
 Cor Triatriatum
 Cranial Sinuses
@@ -280,12 +265,10 @@ Ischemic Stroke
 Kounis Syndrome
 Noonan Syndrome
 Prehypertension
-Pulmonary Valve
 Raynaud Disease
 Rheumatic Fever
 Sinoatrial Node
 Subclavian Vein
-Temporal Artery
 Thoracic Artery
 Thromboembolism
 Tricuspid Valve
@@ -298,7 +281,6 @@ Carotid Stenosis
 Coronary Disease
 Crisscross Heart
 Cryoglobulinemia
-LEOPARD Syndrome
 Leriche Syndrome
 Long QT Syndrome
 Maxillary Artery
@@ -307,7 +289,6 @@ Moyamoya Disease
 Multiple Myeloma
 Peliosis Hepatis
 Popliteal Artery
-Pulmonary Artery
 Sinoatrial Block
 Sinus Pericranii
 Sneddon Syndrome
@@ -318,8 +299,6 @@ Vertebral Artery
 Alagille Syndrome
 Andersen Syndrome
 Aortic Dissection
-Blood-Air Barrier
-Blue Toe Syndrome
 Cardiac Tamponade
 Chordae Tendineae
 Coronary Aneurysm
@@ -342,7 +321,6 @@ Thrombotic Stroke
 Tricuspid Atresia
 Trilogy of Fallot
 Venous Thrombosis
-Williams Syndrome
 Aortic Coarctation
 Arteriolosclerosis
 Coronary Occlusion
@@ -355,11 +333,9 @@ Reperfusion Injury
 Retinal Vasculitis
 Splenic Infarction
 Truncus Arteriosus
+Vascular Headaches
 Ventricular Septum
 Atrial Fibrillation
-Blood-Brain Barrier
-Blood-Nerve Barrier
-Bundle-Branch Block
 Cerebral Hemorrhage
 Cerebral Infarction
 Coronary Restenosis
@@ -382,7 +358,6 @@ Thromboinflammation
 Torsades de Pointes
 Trisomy 13 Syndrome
 Trisomy 18 Syndrome
-Vascular Depression
 Ventricular Flutter
 Aortic Root Aneurysm
 Aortic Valve Disease
@@ -404,7 +379,6 @@ Spinal Cord Ischemia
 Univentricular Heart
 Venous Insufficiency
 Acute Aortic Syndrome
-Adams-Stokes Syndrome
 Aortic Valve Prolapse
 Aortic Valve Stenosis
 Arteriovenous Fistula
@@ -414,10 +388,10 @@ Blood-Aqueous Barrier
 Blood-Retinal Barrier
 Brachiocephalic Trunk
 Cardio-Renal Syndrome
-Cardiovascular System
 Carotid Artery Injury
 Cervical Rib Syndrome
 Chagas Cardiomyopathy
+Compartment Syndromes
 Gastroepiploic Artery
 Intracranial Aneurysm
 Intracranial Embolism
@@ -432,11 +406,9 @@ Sturge-Weber Syndrome
 Atrioventricular Block
 Cerebrovascular Trauma
 Essential Hypertension
-Middle Cerebral Artery
 Postphlebitic Syndrome
 Retinal Telangiectasis
 Retinal Vein Occlusion
-Vascular System Injury
 Venous Thromboembolism
 22q11 Deletion Syndrome
 Acute Coronary Syndrome
@@ -451,14 +423,12 @@ Fibromuscular Dysplasia
 Heart Conduction System
 Intracranial Thrombosis
 Postthrombotic Syndrome
-Pulmonary Heart Disease
 Rheumatic Heart Disease
 Single Umbilical Artery
 Subarachnoid Hemorrhage
 Superior Sagittal Sinus
 Ventricular Dysfunction
 White Coat Hypertension
-Anterior Cerebral Artery
 Arterio-Arterial Fistula
 Basal Ganglia Hemorrhage
 Hypertensive Retinopathy
@@ -474,7 +444,6 @@ Tricuspid Valve Prolapse
 Tricuspid Valve Stenosis
 Ventricular Fibrillation
 Arteriovenous Anastomosis
-Blood-Spinal Cord Barrier
 Carotid Artery Thrombosis
 Intermittent Claudication
 Peripartum Cardiomyopathy
@@ -499,7 +468,6 @@ Ventricular Septal Rupture
 Arteriosclerosis Obliterans
 Cerebral Amyloid Angiopathy
 Discrete Subaortic Stenosis
-Hand-Arm Vibration Syndrome
 Hypertensive Encephalopathy
 Lown-Ganong-Levine Syndrome
 Peripheral Arterial Disease
@@ -510,8 +478,6 @@ Aortopulmonary Septal Defect
 Bland White Garland Syndrome
 Intra-Abdominal Hypertension
 Malignant Atrophic Papulosis
-Post-Cardiac Arrest Syndrome
-Anterior Compartment Syndrome
 Bicuspid Aortic Valve Disease
 Double Outlet Right Ventricle
 Glomerular Filtration Barrier
@@ -519,7 +485,6 @@ Intracranial Arteriosclerosis
 Mesenteric Vascular Occlusion
 Myocardial Reperfusion Injury
 Pulmonary Valve Insufficiency
-Spinal Cord Vascular Diseases
 Tricuspid Valve Insufficiency
 Vertebrobasilar Insufficiency
 Waldenstrom Macroglobulinemia
@@ -529,12 +494,10 @@ Hepatic Veno-Occlusive Disease
 Hereditary Angioedema Type III
 Isolated Systolic Hypertension
 Jervell-Lange Nielsen Syndrome
-Out-of-Hospital Cardiac Arrest
 Pulmonary Subvalvular Stenosis
 Retinal Arterial Macroaneurysm
 Transposition of Great Vessels
 Wolff-Parkinson-White Syndrome
-Anterior Spinal Artery Syndrome
 Cardiac Papillary Fibroelastoma
 Carotid-Cavernous Sinus Fistula
 Gastric Antral Vascular Ectasia
@@ -573,7 +536,6 @@ ANCA
 FALD
 Fontan
 Apraxia
-Attention
 Dysphagia
 Dysphasia
 Occlusion
@@ -582,38 +544,27 @@ Trisomy 13
 Trisomy 18
 Air Embolism
 Fat Embolism
-ST elevation
 Cor Pulmonale
-Heart Disease
 Aortic ectasia
 Atheroembolism
-Cardiac Arrest
 Endomyocardial
-Memory Deficit
 Pelvic varices
 Saddle embolus
 Vulval varices
-Cardiac Failure
 Cement embolism
-Facial weakness
 Gastric Varices
 Hemopericardium
 Scrotal varices
 Unstable Angina
 Allergic Purpura
 Behcet's Disease
-Cognitive social
 Fluency disorder
-Non-ST elevation
 Rheumatic Chorea
 Buerger's Disease
 Cardiogenic Shock
 Cerebral Aneurysm
 Cerebral Ischemia
 Ebstein's Anomaly
-Turner's Syndrome
-Vascular Dementia
-Vascular Headache
 Bifascicular block
 Cardiac Arrhythmia
 Cerebral arteritis
@@ -637,7 +588,6 @@ Syphilitic Aortitis
 Trifascicular block
 Aortic Arch Syndrome
 Atrial Septal Defect
-Compartment Syndrome
 Hypertensive Urgency
 Isolated myocarditis
 Patent Foramen Ovale
@@ -666,7 +616,6 @@ Amniotic Fluid Embolism
 Atypical atrial flutter
 Cardiovascular Syphilis
 Cerebrovascular Disease
-End stage heart failure
 Intracardiac thrombosis
 Ischemic cardiomyopathy
 Myocardial degeneration
@@ -677,7 +626,6 @@ Pulmonary Valve Atresia
 Rheumatic heart failure
 Thoracic aortic ectasia
 Ventricular Tachycardia
-5 chronic kidney disease
 Abdominal aortic ectasia
 Alcoholic Cardiomyopathy
 Anterior Tibial Syndrome
@@ -690,7 +638,6 @@ Thoracic Aortic Aneurysm
 Thrombophlebitis migrans
 Wegener's Granulomatosis
 Abdominal Aortic Aneurysm
-High output heart failure
 Hypersensitivity Angiitis
 Ischemic Optic Neuropathy
 Nonspecific lymphadenitis
@@ -710,7 +657,6 @@ von Hippel-Lindau Syndrome
 Asymptomatic varicose veins
 Biventricular heart failure
 Generalized atherosclerosis
-Peripheral Vascular Disease
 Postprocedural hypertension
 Velo-Cardio-Facial Syndrome
 Combined rheumatic disorders
@@ -735,7 +681,6 @@ Rheumatic mitral valve disease
 Atrial premature depolarization
 Hypoxic-Ischemic Encephalopathy
 Inappropriate sinus tachycardia
-Middle Cerebral Artery Syndrome
 Pulmonary Infundibular Stenosis
 Re-entry ventricular arrhythmia
 Thoracoabdominal aortic ectasia
@@ -745,7 +690,6 @@ Central Retinal Artery Occlusion
 Nontraumatic subdural hemorrhage
 Rheumatic multiple valve disease
 Thoracoabdominal Aortic Aneurysm
-Anterior Cerebral Artery Syndrome
 Rheumatic tricuspid insufficiency
 Rheumatic tricuspid valve disease
 Traumatic Subarachnoid Hemorrhage
@@ -785,7 +729,6 @@ Longstanding persistent atrial fibrillation
 Posterior Reversible Encephalopathy Syndrome
 Reversible cerebrovascular vasoconstriction syndrome
 AIVR
-Vein
 Cpvt2
 HCHWA
 MELAS
@@ -795,27 +738,25 @@ TAPVR
 Varix
 ALCAPA
 ARVD-C
+Hearts
 LGMD2D
 TAPVR1
 Venule
-AV Node
-Catch22
 Embolus
+Strokes
 Varices
-A-V Node
 Angiitis
 Apoplexy
 Asystole
-AV Block
 CADASILM
 Carditis
 Levo-TGA
 Pericyte
 Sinusoid
 Thrombus
-22q11.2DS
 Arrythmia
 Arteriole
+AV Blocks
 Brain TIA
 Myocardia
 Pial Vein
@@ -827,7 +768,6 @@ Dextro-TGA
 Epicardium
 Galen Vein
 Hemorrhoid
-His Bundle
 MGA Type 2
 Monosomy X
 Renal Vein
@@ -838,27 +778,18 @@ Aortic Root
 C-C Fistula
 Carotid Web
 Heart Septa
-Heart Tumor
-Heart Valve
-Host Vessel
 Left Atrium
 MCA Infarct
 MGA Type II
 Microvessel
 PCA Infarct
-Spider Vein
 Stenocardia
-Acute Stroke
 Aortic Sinus
-Blood Vessel
 Brain Emboli
-Coat Disease
 Extrasystole
 Gas Embolism
 Heart Atrium
-Heart Attack
-Heart Cancer
-Heart Muscle
+Heart Blocks
 Hematomyelia
 Hepatic Vein
 Jugular Vein
@@ -877,6 +808,7 @@ Venous Ulcer
 Venous Valve
 VHL Syndrome
 WPW Syndrome
+Acute Strokes
 Adhalinopathy
 Atherogeneses
 Atherogenesis
@@ -885,13 +817,8 @@ Brain Embolus
 Brain Infarct
 Capillary Bed
 Cardiac Edema
-Cardiac Event
-Cardiac Tumor
-Cardiac Valve
 Cardiomyocyte
 Carotid Ulcer
-Cerebral Vein
-Coats Disease
 Coronary Vein
 CRST Syndrome
 Danon Disease
@@ -899,20 +826,16 @@ Degos Disease
 Diabetic Feet
 EGPA Disorder
 Erythermalgia
-LAMB Syndrome
+Heart Cancers
 Lateral Sinus
-NAME Syndrome
 Osler Disease
 Periphlebitis
 Quincke Edema
 Stable Angina
-Target Vessel
-Terminal Vein
 Varicose Vein
 Vein of Galen
 Venous Intima
 White Atrophy
-Willis Circle
 ACA Infarction
 Amyloidosis VI
 Angina at Rest
@@ -926,19 +849,13 @@ Bicuspid Valve
 Brain Aneurysm
 Brain Embolism
 Brain Thrombus
-Cardiac Asthma
-Cardiac Cancer
-Cardiac Muscle
 Cardiac Septum
 CNS Vasculitis
-Coats' Disease
 Cutis Elastica
 Degos Syndrome
-Enlarged Heart
 Fallot Trilogy
 False Aneurysm
 GLA Deficiency
-Heart Disorder
 Heart Neoplasm
 Henoch Purpura
 Horton Disease
@@ -946,17 +863,17 @@ Hypoascorbemia
 Kahler Disease
 Kearn Syndrome
 Lacunar Stroke
+LAMB Syndromes
 Lateral Sinuse
 Left Ventricle
 Lindau Disease
 LV Dysfunction
 MCA Infarction
 Myocardiopathy
+NAME Syndromes
 PCA Infarction
 Perigraft Leak
-Premature Beat
 Pseudoaneurysm
-Pulmonary Vein
 Purkinje Fiber
 Quinckes Edema
 Retinal Vessel
@@ -970,10 +887,7 @@ Thoracic Aorta
 Tunica Externa
 Umbilical Vein
 Valsalva Sinus
-Vascular Media
-Wake-up Stroke
-Weber Syndrome
-Willis' Circle
+Vascular Rings
 Abdominal Aorta
 ALCAPA Syndrome
 Antopol Disease
@@ -983,18 +897,104 @@ Ascending Aorta
 Bayes' Syndrome
 Beuren Syndrome
 Bradyarrhythmia
-Cardiac Disease
+Cardiac Asthmas
+Cardiac Cancers
 Cardiac Myocyte
 Cardiac Rupture
 Carney Syndrome
 Cerebral Emboli
-Cerebral Stroke
 Chiari Syndrome
-Claude Syndrome
 Coronary Artery
 Coronary Vessel
+CREST Syndromes
 Cutis Marmorata
 Dunbar Syndrome
 Fabry's Disease
 Fallots Trilogy
 Fungal Aneurysm
+Giant Urticaria
+Heart Ventricle
+Hortons Disease
+Innominate Vein
+Kearns Syndrome
+Lacunar Infarct
+Lindaus Disease
+Livedo Racemosa
+Mesenteric Vein
+Mitral Stenosis
+Osler's Disease
+Pataus Syndrome
+Persistent LSVC
+Premature Beats
+Quincke's Edema
+Right Ventricle
+Sinuatrial Node
+Splenic Infarct
+Sturge Syndrome
+Susacs Syndrome
+SVC Duplication
+SVC Obstruction
+Tachyarrhythmia
+Triatrial Heart
+Vascular Intima
+Vascular Medias
+Wake-up Strokes
+A-V Dissociation
+Active Hyperemia
+Arteria Poplitea
+Atherothrombosis
+Atrium Appendage
+AVM Intracranial
+Brain Hemorrhage
+Brain Thrombosis
+Brainstem Stroke
+Buergers Disease
+Cardiac Aneurysm
+Cardiac Myoblast
+Cardiac Neoplasm
+Carotid Bulb Web
+Cerebral Embolus
+Cerebral Infarct
+Cerebral Strokes
+Chiaris Syndrome
+Chylopericardium
+Clarkson Disease
+Cockett Syndrome
+Cogan's Syndrome
+Crossed Embolism
+Descending Aorta
+DiGeorge Anomaly
+Ebsteins Anomaly
+Fallot Tetralogy
+Fallot's Trilogy
+Fascicular Block
+Foville Syndrome
+Horton's Disease
+Immunothrombosis
+Ischaemic Stroke
+Ischemic Colitis
+Ivemark Syndrome
+Kartagener Triad
+Kearns' Syndrome
+Lacunar Dementia
+Lacunar Syndrome
+Lemierre Disease
+Lindau's Disease
+LVOT Obstruction
+Marfans Syndrome
+Microvasculature
+Miliary Aneurysm
+Mycotic Aneurysm
+Myeloma-Multiple
+Myocardial Tumor
+Papillary Muscle
+Patau's Syndrome
+Phlebothrombosis
+Pre-Hypertension
+Raynauds Disease
+RVOT Obstruction
+Scimitar Anomaly
+Siewert Syndrome
+Sino-Atrial Node
+Sinu-Atrial Node
+Sinus Arrhythmia

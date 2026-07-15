@@ -95,7 +95,6 @@ Nostoc
 Pannus
 Pichia
 Piedra
-Plague
 Pyuria
 Sepsis
 Taenia
@@ -125,7 +124,6 @@ Lacazia
 Leprosy
 Loiasis
 Lyngbya
-Malaria
 Measles
 Mycosis
 Myiasis
@@ -133,7 +131,6 @@ Necator
 Nectria
 Pantoea
 Proteus
-Q Fever
 Rubella
 Sarcina
 Scrapie
@@ -153,7 +150,6 @@ Brucella
 Buchnera
 Chlorobi
 Coccidia
-COVID-19
 Coxiella
 Discitis
 Enoplida
@@ -161,7 +157,6 @@ Epichloe
 Erysiphe
 Eurotium
 Fasciola
-Foot Rot
 Fungemia
 Fusarium
 Glanders
@@ -207,7 +202,6 @@ Alveolata
 Amdovirus
 Amebiasis
 Anaplasma
-Arthritis
 Ascaridia
 Babuvirus
 Bacillota
@@ -239,7 +233,6 @@ Geobacter
 Gonorrhea
 Gyrovirus
 Halomonas
-Hepatitis
 Hepevirus
 Hordeolum
 Ilarvirus
@@ -267,7 +260,6 @@ Pasteuria
 Pegivirus
 Phomopsis
 Piromyces
-Pneumonia
 Podospora
 Potyvirus
 Pythiosis
@@ -489,7 +481,6 @@ Clavibacter
 Clostridium
 Coccidiosis
 Coinfection
-Common Cold
 Coronavirus
 Cronobacter
 Cucumovirus
@@ -518,16 +509,10 @@ Gnathostoma
 Haemophilus
 Henipavirus
 Hepacivirus
-Hepatitis A
-Hepatitis B
-Hepatitis C
-Hepatitis D
-Hepatitis E
 Hepatovirus
 Histoplasma
 Hypocreales
 Junin virus
-King's Evil
 Lactococcus
 Lassa Fever
 Lassa virus
@@ -679,7 +664,6 @@ Dictyocaulus
 Dipetalonema
 Duddingtonia
 Echinococcus
-Edible Grain
 Edwardsiella
 Ehrlichiosis
 Enterobacter
@@ -776,12 +760,10 @@ Thogotovirus
 Tinea Cruris
 Tinea Favosa
 Toxocariasis
-Trench Fever
 Trichophyton
 Trichosporon
 Trichuriasis
 Trichuroidea
-Tuberculosis
 Tylenchoidea
 Verticillium
 Vibrionaceae
@@ -789,7 +771,6 @@ Vitreoscilla
 Weil Disease
 Xanthobacter
 Yatapoxvirus
-Yellow Fever
 Achromobacter
 Acidobacteria
 Acinetobacter
@@ -904,7 +885,6 @@ Rubella virus
 Saccharomyces
 Sarcocystidae
 Sarcocystosis
-Scarlet Fever
 Severe Dengue
 Sindbis Virus
 Sinorhizobium
@@ -938,7 +918,6 @@ Avian Leukosis
 Bacteroidaceae
 Bartonellaceae
 Betaretrovirus
-Border Disease
 Bradyrhizobium
 Brevibacterium
 Brucella canis
@@ -998,3 +977,24 @@ Paragonimiasis
 Pectobacterium
 Peptococcaceae
 Pestalotiopsis
+Photobacterium
+Phyllachorales
+Pichinde virus
+Picobirnavirus
+Picornavirales
+Picornaviridae
+Planctomycetes
+Planococcaceae
+Plum Pox Virus
+Polydnaviridae
+Polymenophorea
+Polyomaviridae
+Prochlorothrix
+Propionigenium
+Proteobacteria
+Pseudonocardia
+Rauscher Virus
+Rhinosinusitis
+Rhizobium etli
+Rhodocyclaceae
+Rhodomicrobium

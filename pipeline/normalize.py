@@ -15,15 +15,56 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
+import re  # noqa: E402
+
 from medical_wordbank.schema import CanonicalRecord  # noqa: E402
 from parsers.extraction import (  # noqa: E402
     dedupe_key, reject_term, singular_candidates, singularize, strip_parens,
 )
 
+_COMMON_FILE = ROOT / "data" / "curated" / "common_english.txt"
+
+
+def _load_common_english() -> set[str]:
+    if not _COMMON_FILE.exists():
+        return set()
+    return {
+        ln.strip().lower()
+        for ln in _COMMON_FILE.read_text(encoding="utf-8").splitlines()
+        if ln.strip() and not ln.startswith("#")
+    }
+
+
+COMMON_ENGLISH = _load_common_english()
+
+# Categories whose terms are exempt from the ordinary-English filter:
+#   abbreviations — intentionally short, case-carrying (MI, PE, GI)
+#   eponyms       — proper nouns whose capitalization is the point (Bell palsy)
+#   microbiology  — Latin binomials / genus names
+_ENGLISH_EXEMPT_CATEGORIES = {"abbreviations", "eponyms", "microbiology"}
+
+
+def is_ordinary_english(record: CanonicalRecord) -> bool:
+    """True if every token is ordinary English the recognizer already knows.
+
+    The product is SPECIALTY vocabulary — "heart", "pain", "milk", "shock" add
+    nothing to a custom dictionary. Exempts brand names and the ClinCalc Top 250
+    (explicitly required to be present, e.g. aspirin), plus the categories above.
+    """
+    if not COMMON_ENGLISH:
+        return False
+    if record.category in _ENGLISH_EXEMPT_CATEGORIES or record.is_brand_name:
+        return False
+    if "ClinCalc Top 250" in (record.source or ""):
+        return False
+    tokens = [t for t in re.split(r"[^A-Za-z]+", record.term) if t]
+    return bool(tokens) and all(t.lower() in COMMON_ENGLISH for t in tokens)
+
 
 def normalize_records(records: list[CanonicalRecord]) -> tuple[list[CanonicalRecord], dict]:
     """Clean, reject, and de-duplicate. Returns (kept_records, stats)."""
-    stats = {"in": len(records), "rejected": 0, "plural_dupes": 0, "exact_dupes": 0}
+    stats = {"in": len(records), "rejected": 0, "plural_dupes": 0, "exact_dupes": 0,
+             "ordinary_english": 0}
 
     # Pass 1: clean the surface form, fix safe plurals, reject non-terms.
     # Abbreviations are curated + intentionally short (MI, PE, GI) — they bypass
@@ -44,6 +85,9 @@ def normalize_records(records: list[CanonicalRecord]) -> tuple[list[CanonicalRec
             stats["rejected"] += 1
             continue
         r.term = t
+        if is_ordinary_english(r):
+            stats["ordinary_english"] += 1
+            continue
         r.normalized_term = dedupe_key(t)
         r.is_phrase = len(t.split()) > 1
         cleaned.append(r)

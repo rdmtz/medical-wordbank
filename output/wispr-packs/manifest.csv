@@ -1,108 +1,102 @@
 tier,pack,file,part,of,terms,bytes
-start,Starter Core,starter-core.csv,1,1,1000,16570
-start,Starter Drugs,starter-drugs.csv,1,1,1000,10956
-specialty,Cardiology,specialty/cardiology-1-of-3.csv,1,3,1000,19339
-specialty,Cardiology,specialty/cardiology-2-of-3.csv,2,3,1000,24984
-specialty,Cardiology,specialty/cardiology-3-of-3.csv,3,3,275,11007
-specialty,Pulmonology,specialty/pulmonology-1-of-2.csv,1,2,1000,21185
-specialty,Pulmonology,specialty/pulmonology-2-of-2.csv,2,2,75,2998
-specialty,Gastroenterology,specialty/gastroenterology-1-of-2.csv,1,2,1000,17953
-specialty,Gastroenterology,specialty/gastroenterology-2-of-2.csv,2,2,556,15927
-specialty,Nephrology & Urology,specialty/nephrology-urology-1-of-2.csv,1,2,1000,17687
-specialty,Nephrology & Urology,specialty/nephrology-urology-2-of-2.csv,2,2,395,12444
-specialty,Neurology,specialty/neurology-1-of-3.csv,1,3,1000,19363
-specialty,Neurology,specialty/neurology-2-of-3.csv,2,3,1000,16057
-specialty,Neurology,specialty/neurology-3-of-3.csv,3,3,1000,16948
-specialty,Psychiatry,specialty/psychiatry-1-of-2.csv,1,2,1000,20413
-specialty,Psychiatry,specialty/psychiatry-2-of-2.csv,2,2,154,5633
-specialty,Endocrinology,specialty/endocrinology-1-of-3.csv,1,3,1000,18618
-specialty,Endocrinology,specialty/endocrinology-2-of-3.csv,2,3,1000,20929
-specialty,Endocrinology,specialty/endocrinology-3-of-3.csv,3,3,1000,33812
-specialty,Infectious Disease,specialty/infectious-disease-1-of-3.csv,1,3,1000,12637
-specialty,Infectious Disease,specialty/infectious-disease-2-of-3.csv,2,3,1000,22253
-specialty,Infectious Disease,specialty/infectious-disease-3-of-3.csv,3,3,1000,19411
-specialty,Hematology & Oncology,specialty/hematology-oncology-1-of-3.csv,1,3,1000,18348
-specialty,Hematology & Oncology,specialty/hematology-oncology-2-of-3.csv,2,3,1000,17356
-specialty,Hematology & Oncology,specialty/hematology-oncology-3-of-3.csv,3,3,1000,23914
-specialty,Rheumatology,specialty/rheumatology-1-of-2.csv,1,2,1000,20552
-specialty,Rheumatology,specialty/rheumatology-2-of-2.csv,2,2,637,22525
-specialty,Dermatology,specialty/dermatology-1-of-2.csv,1,2,1000,18880
-specialty,Dermatology,specialty/dermatology-2-of-2.csv,2,2,525,16964
-specialty,OB/GYN,specialty/ob-gyn.csv,1,1,885,19078
-specialty,Pediatrics,specialty/pediatrics-1-of-3.csv,1,3,1000,20813
-specialty,Pediatrics,specialty/pediatrics-2-of-3.csv,2,3,1000,18064
-specialty,Pediatrics,specialty/pediatrics-3-of-3.csv,3,3,1000,22933
-specialty,Emergency Medicine,specialty/emergency-medicine-1-of-2.csv,1,2,1000,21902
-specialty,Emergency Medicine,specialty/emergency-medicine-2-of-2.csv,2,2,421,12196
-specialty,Surgery,specialty/surgery-1-of-2.csv,1,2,1000,18091
-specialty,Surgery,specialty/surgery-2-of-2.csv,2,2,701,21668
-specialty,Orthopedics,specialty/orthopedics-1-of-3.csv,1,3,1000,18210
-specialty,Orthopedics,specialty/orthopedics-2-of-3.csv,2,3,1000,19875
-specialty,Orthopedics,specialty/orthopedics-3-of-3.csv,3,3,617,20599
-specialty,Ophthalmology,specialty/ophthalmology-1-of-2.csv,1,2,1000,18816
-specialty,Ophthalmology,specialty/ophthalmology-2-of-2.csv,2,2,633,17590
-specialty,ENT,specialty/ent-1-of-2.csv,1,2,1000,16492
-specialty,ENT,specialty/ent-2-of-2.csv,2,2,621,17161
-specialty,Radiology,specialty/radiology.csv,1,1,779,19309
-specialty,Lab & Pathology,specialty/lab-pathology.csv,1,1,754,16798
+start,Starter Core,starter-core.csv,1,1,1000,16997
+start,Starter Drugs,starter-drugs.csv,1,1,1000,11003
+specialty,Cardiology,specialty/cardiology-1-of-3.csv,1,3,1000,19304
+specialty,Cardiology,specialty/cardiology-2-of-3.csv,2,3,1000,27102
+specialty,Cardiology,specialty/cardiology-3-of-3.csv,3,3,144,6297
+specialty,Pulmonology,specialty/pulmonology-1-of-2.csv,1,2,1000,22540
+specialty,Pulmonology,specialty/pulmonology-2-of-2.csv,2,2,3,157
+specialty,Gastroenterology,specialty/gastroenterology-1-of-2.csv,1,2,1000,18380
+specialty,Gastroenterology,specialty/gastroenterology-2-of-2.csv,2,2,445,13378
+specialty,Nephrology & Urology,specialty/nephrology-urology-1-of-2.csv,1,2,1000,18176
+specialty,Nephrology & Urology,specialty/nephrology-urology-2-of-2.csv,2,2,302,9967
+specialty,Neurology,specialty/neurology-1-of-3.csv,1,3,1000,19123
+specialty,Neurology,specialty/neurology-2-of-3.csv,2,3,1000,15937
+specialty,Neurology,specialty/neurology-3-of-3.csv,3,3,1000,17733
+specialty,Psychiatry,specialty/psychiatry.csv,1,1,891,19714
+specialty,Endocrinology,specialty/endocrinology-1-of-3.csv,1,3,1000,18662
+specialty,Endocrinology,specialty/endocrinology-2-of-3.csv,2,3,1000,22717
+specialty,Endocrinology,specialty/endocrinology-3-of-3.csv,3,3,874,32508
+specialty,Infectious Disease,specialty/infectious-disease-1-of-3.csv,1,3,1000,12716
+specialty,Infectious Disease,specialty/infectious-disease-2-of-3.csv,2,3,1000,23215
+specialty,Infectious Disease,specialty/infectious-disease-3-of-3.csv,3,3,1000,17840
+specialty,Hematology & Oncology,specialty/hematology-oncology-1-of-3.csv,1,3,1000,18357
+specialty,Hematology & Oncology,specialty/hematology-oncology-2-of-3.csv,2,3,1000,18399
+specialty,Hematology & Oncology,specialty/hematology-oncology-3-of-3.csv,3,3,1000,25405
+specialty,Rheumatology,specialty/rheumatology-1-of-2.csv,1,2,1000,21620
+specialty,Rheumatology,specialty/rheumatology-2-of-2.csv,2,2,496,18425
+specialty,Dermatology,specialty/dermatology-1-of-2.csv,1,2,1000,19439
+specialty,Dermatology,specialty/dermatology-2-of-2.csv,2,2,458,15286
+specialty,OB/GYN,specialty/ob-gyn.csv,1,1,805,17565
+specialty,Pediatrics,specialty/pediatrics-1-of-3.csv,1,3,1000,21956
+specialty,Pediatrics,specialty/pediatrics-2-of-3.csv,2,3,1000,17619
+specialty,Pediatrics,specialty/pediatrics-3-of-3.csv,3,3,1000,24419
+specialty,Emergency Medicine,specialty/emergency-medicine-1-of-2.csv,1,2,1000,24671
+specialty,Emergency Medicine,specialty/emergency-medicine-2-of-2.csv,2,2,76,2894
+specialty,Surgery,specialty/surgery-1-of-2.csv,1,2,1000,18528
+specialty,Surgery,specialty/surgery-2-of-2.csv,2,2,572,18461
+specialty,Orthopedics,specialty/orthopedics-1-of-3.csv,1,3,1000,18256
+specialty,Orthopedics,specialty/orthopedics-2-of-3.csv,2,3,1000,21858
+specialty,Orthopedics,specialty/orthopedics-3-of-3.csv,3,3,409,14813
+specialty,Ophthalmology,specialty/ophthalmology-1-of-2.csv,1,2,1000,19219
+specialty,Ophthalmology,specialty/ophthalmology-2-of-2.csv,2,2,528,15383
+specialty,ENT,specialty/ent-1-of-2.csv,1,2,1000,17130
+specialty,ENT,specialty/ent-2-of-2.csv,2,2,473,13872
+specialty,Radiology,specialty/radiology.csv,1,1,716,18040
+specialty,Lab & Pathology,specialty/lab-pathology.csv,1,1,683,15218
 universal,Abbreviations,universal/abbreviations.csv,1,1,762,4086
-universal,Eponyms,universal/eponyms.csv,1,1,766,17360
+universal,Eponyms,universal/eponyms.csv,1,1,739,16772
 universal,Top 250 Drugs,universal/top-250-drugs.csv,1,1,526,5919
-complete,Medications,complete/medications-1-of-11.csv,1,11,1000,10959
-complete,Medications,complete/medications-2-of-11.csv,2,11,1000,13078
-complete,Medications,complete/medications-3-of-11.csv,3,11,1000,18966
-complete,Medications,complete/medications-4-of-11.csv,4,11,1000,23191
-complete,Medications,complete/medications-5-of-11.csv,5,11,1000,8171
-complete,Medications,complete/medications-6-of-11.csv,6,11,1000,9135
-complete,Medications,complete/medications-7-of-11.csv,7,11,1000,10033
-complete,Medications,complete/medications-8-of-11.csv,8,11,1000,11469
-complete,Medications,complete/medications-9-of-11.csv,9,11,1000,14939
-complete,Medications,complete/medications-10-of-11.csv,10,11,1000,28261
-complete,Medications,complete/medications-11-of-11.csv,11,11,384,11861
-complete,Diseases & Conditions,complete/diseases-conditions-1-of-24.csv,1,24,1000,11899
-complete,Diseases & Conditions,complete/diseases-conditions-2-of-24.csv,2,24,1000,17970
-complete,Diseases & Conditions,complete/diseases-conditions-3-of-24.csv,3,24,1000,26294
-complete,Diseases & Conditions,complete/diseases-conditions-4-of-24.csv,4,24,1000,16390
-complete,Diseases & Conditions,complete/diseases-conditions-5-of-24.csv,5,24,1000,18604
-complete,Diseases & Conditions,complete/diseases-conditions-6-of-24.csv,6,24,1000,23362
-complete,Diseases & Conditions,complete/diseases-conditions-7-of-24.csv,7,24,1000,29285
-complete,Diseases & Conditions,complete/diseases-conditions-8-of-24.csv,8,24,1000,26447
-complete,Diseases & Conditions,complete/diseases-conditions-9-of-24.csv,9,24,1000,12676
-complete,Diseases & Conditions,complete/diseases-conditions-10-of-24.csv,10,24,1000,15513
-complete,Diseases & Conditions,complete/diseases-conditions-11-of-24.csv,11,24,1000,17096
-complete,Diseases & Conditions,complete/diseases-conditions-12-of-24.csv,12,24,1000,18529
-complete,Diseases & Conditions,complete/diseases-conditions-13-of-24.csv,13,24,1000,19922
-complete,Diseases & Conditions,complete/diseases-conditions-14-of-24.csv,14,24,1000,21335
-complete,Diseases & Conditions,complete/diseases-conditions-15-of-24.csv,15,24,1000,22547
-complete,Diseases & Conditions,complete/diseases-conditions-16-of-24.csv,16,24,1000,23930
-complete,Diseases & Conditions,complete/diseases-conditions-17-of-24.csv,17,24,1000,25396
-complete,Diseases & Conditions,complete/diseases-conditions-18-of-24.csv,18,24,1000,26853
-complete,Diseases & Conditions,complete/diseases-conditions-19-of-24.csv,19,24,1000,28696
-complete,Diseases & Conditions,complete/diseases-conditions-20-of-24.csv,20,24,1000,30769
-complete,Diseases & Conditions,complete/diseases-conditions-21-of-24.csv,21,24,1000,33032
-complete,Diseases & Conditions,complete/diseases-conditions-22-of-24.csv,22,24,1000,36526
-complete,Diseases & Conditions,complete/diseases-conditions-23-of-24.csv,23,24,1000,43151
-complete,Diseases & Conditions,complete/diseases-conditions-24-of-24.csv,24,24,108,5950
-complete,Anatomy,complete/anatomy-1-of-6.csv,1,6,1000,14995
-complete,Anatomy,complete/anatomy-2-of-6.csv,2,6,1000,12484
-complete,Anatomy,complete/anatomy-3-of-6.csv,3,6,1000,16113
-complete,Anatomy,complete/anatomy-4-of-6.csv,4,6,1000,19537
-complete,Anatomy,complete/anatomy-5-of-6.csv,5,6,1000,24525
-complete,Anatomy,complete/anatomy-6-of-6.csv,6,6,647,21252
-complete,Procedures,complete/procedures-1-of-8.csv,1,8,1000,16525
-complete,Procedures,complete/procedures-2-of-8.csv,2,8,1000,20560
-complete,Procedures,complete/procedures-3-of-8.csv,3,8,1000,15229
-complete,Procedures,complete/procedures-4-of-8.csv,4,8,1000,19570
-complete,Procedures,complete/procedures-5-of-8.csv,5,8,1000,23391
-complete,Procedures,complete/procedures-6-of-8.csv,6,8,1000,27452
-complete,Procedures,complete/procedures-7-of-8.csv,7,8,1000,34243
-complete,Procedures,complete/procedures-8-of-8.csv,8,8,181,8364
+complete,Medications,complete/medications-1-of-11.csv,1,11,1000,11006
+complete,Medications,complete/medications-2-of-11.csv,2,11,1000,13131
+complete,Medications,complete/medications-3-of-11.csv,3,11,1000,19138
+complete,Medications,complete/medications-4-of-11.csv,4,11,1000,22804
+complete,Medications,complete/medications-5-of-11.csv,5,11,1000,8219
+complete,Medications,complete/medications-6-of-11.csv,6,11,1000,9159
+complete,Medications,complete/medications-7-of-11.csv,7,11,1000,10057
+complete,Medications,complete/medications-8-of-11.csv,8,11,1000,11517
+complete,Medications,complete/medications-9-of-11.csv,9,11,1000,15059
+complete,Medications,complete/medications-10-of-11.csv,10,11,1000,28971
+complete,Medications,complete/medications-11-of-11.csv,11,11,303,9926
+complete,Diseases & Conditions,complete/diseases-conditions-1-of-21.csv,1,21,1000,12266
+complete,Diseases & Conditions,complete/diseases-conditions-2-of-21.csv,2,21,1000,19245
+complete,Diseases & Conditions,complete/diseases-conditions-3-of-21.csv,3,21,1000,26024
+complete,Diseases & Conditions,complete/diseases-conditions-4-of-21.csv,4,21,1000,16210
+complete,Diseases & Conditions,complete/diseases-conditions-5-of-21.csv,5,21,1000,22453
+complete,Diseases & Conditions,complete/diseases-conditions-6-of-21.csv,6,21,1000,28610
+complete,Diseases & Conditions,complete/diseases-conditions-7-of-21.csv,7,21,1000,27207
+complete,Diseases & Conditions,complete/diseases-conditions-8-of-21.csv,8,21,1000,12990
+complete,Diseases & Conditions,complete/diseases-conditions-9-of-21.csv,9,21,1000,15941
+complete,Diseases & Conditions,complete/diseases-conditions-10-of-21.csv,10,21,1000,17600
+complete,Diseases & Conditions,complete/diseases-conditions-11-of-21.csv,11,21,1000,19336
+complete,Diseases & Conditions,complete/diseases-conditions-12-of-21.csv,12,21,1000,20707
+complete,Diseases & Conditions,complete/diseases-conditions-13-of-21.csv,13,21,1000,22278
+complete,Diseases & Conditions,complete/diseases-conditions-14-of-21.csv,14,21,1000,23611
+complete,Diseases & Conditions,complete/diseases-conditions-15-of-21.csv,15,21,1000,25261
+complete,Diseases & Conditions,complete/diseases-conditions-16-of-21.csv,16,21,1000,26776
+complete,Diseases & Conditions,complete/diseases-conditions-17-of-21.csv,17,21,1000,28758
+complete,Diseases & Conditions,complete/diseases-conditions-18-of-21.csv,18,21,1000,30961
+complete,Diseases & Conditions,complete/diseases-conditions-19-of-21.csv,19,21,1000,33434
+complete,Diseases & Conditions,complete/diseases-conditions-20-of-21.csv,20,21,1000,37423
+complete,Diseases & Conditions,complete/diseases-conditions-21-of-21.csv,21,21,870,39605
+complete,Anatomy,complete/anatomy-1-of-6.csv,1,6,1000,15788
+complete,Anatomy,complete/anatomy-2-of-6.csv,2,6,1000,12521
+complete,Anatomy,complete/anatomy-3-of-6.csv,3,6,1000,17300
+complete,Anatomy,complete/anatomy-4-of-6.csv,4,6,1000,21220
+complete,Anatomy,complete/anatomy-5-of-6.csv,5,6,1000,27728
+complete,Anatomy,complete/anatomy-6-of-6.csv,6,6,196,7574
+complete,Procedures,complete/procedures-1-of-6.csv,1,6,1000,18466
+complete,Procedures,complete/procedures-2-of-6.csv,2,6,1000,16434
+complete,Procedures,complete/procedures-3-of-6.csv,3,6,1000,18262
+complete,Procedures,complete/procedures-4-of-6.csv,4,6,1000,22793
+complete,Procedures,complete/procedures-5-of-6.csv,5,6,1000,27499
+complete,Procedures,complete/procedures-6-of-6.csv,6,6,978,35906
 complete,Microbiology,complete/microbiology-1-of-5.csv,1,5,1000,14237
-complete,Microbiology,complete/microbiology-2-of-5.csv,2,5,1000,18752
-complete,Microbiology,complete/microbiology-3-of-5.csv,3,5,1000,16786
+complete,Microbiology,complete/microbiology-2-of-5.csv,2,5,1000,18747
+complete,Microbiology,complete/microbiology-3-of-5.csv,3,5,1000,16791
 complete,Microbiology,complete/microbiology-4-of-5.csv,4,5,1000,25118
 complete,Microbiology,complete/microbiology-5-of-5.csv,5,5,256,9640
-complete,Laboratory,complete/laboratory-1-of-2.csv,1,2,1000,19461
-complete,Laboratory,complete/laboratory-2-of-2.csv,2,2,435,13757
+complete,Laboratory,complete/laboratory-1-of-2.csv,1,2,1000,21196
+complete,Laboratory,complete/laboratory-2-of-2.csv,2,2,169,6255
 complete,Abbreviations,complete/abbreviations.csv,1,1,762,4086
-complete,Eponyms,complete/eponyms.csv,1,1,766,17360
+complete,Eponyms,complete/eponyms.csv,1,1,739,16772

@@ -15,7 +15,6 @@ GETA
 ORIF
 PACU
 TAVR
-TIPS
 TURP
 ex lap
 pre-op
@@ -35,10 +34,8 @@ Axotomy
 Cautery
 Myotomy
 Suction
-Drainage
 Ligation
 Tenotomy
-Traction
 Vagotomy
 Amniotomy
 Cecostomy
@@ -108,8 +105,6 @@ Laparoscopy
 Lithotripsy
 Mammaplasty
 Nephrectomy
-Nerve Block
-Nerve Crush
 Orchiectomy
 Ovariectomy
 Pallidotomy
@@ -138,7 +133,6 @@ Hysteroscopy
 Laminoplasty
 Laryngectomy
 Laryngoscopy
-Limb Salvage
 Meniscectomy
 Microsurgery
 Morcellation
@@ -159,7 +153,6 @@ Adenoidectomy
 Adrenalectomy
 Alveoloplasty
 Amniocentesis
-Body Piercing
 Capsulorhexis
 Cementoplasty
 Cervicoplasty
@@ -169,11 +162,9 @@ Esophagectomy
 Esophagoscopy
 Esophagostomy
 Gingivoplasty
-Heart Massage
 Hemoperfusion
 Herniorrhaphy
 Laryngoplasty
-Laser Therapy
 Mastoidectomy
 Myringoplasty
 Pharyngectomy
@@ -188,7 +179,6 @@ Rhytidoplasty
 Salpingectomy
 Salpingostomy
 Sigmoidoscopy
-Spinal Fusion
 Sympathectomy
 Symphysiotomy
 Thoracentesis
@@ -202,7 +192,6 @@ Warm Ischemia
 Abdominoplasty
 Arthrocentesis
 Blepharoplasty
-Device Removal
 Electrosurgery
 Endarterectomy
 Esophagoplasty
@@ -212,16 +201,12 @@ Gastric Bypass
 Hemipelvectomy
 Hemofiltration
 Hypophysectomy
-Maze Procedure
 Metastasectomy
-Nerve Transfer
 Neuroendoscopy
-Operative Time
 Pancreatectomy
 Plasmapheresis
 Sphincterotomy
 Stapes Surgery
-Tattoo Removal
 Trabeculectomy
 Venous Cutdown
 Vertebroplasty
@@ -233,18 +218,15 @@ Cholecystectomy
 Cholecystostomy
 Choledochostomy
 Disarticulation
-Donor Selection
 Epikeratophakia
 Eye Enucleation
 Hemispherectomy
 Mediastinoscopy
 Microdissection
 Neck Dissection
-Nerve Expansion
 Neuronavigation
 Oral Frenectomy
 Pericardiectomy
-Plasma Exchange
 Septal Myectomy
 Sperm Retrieval
 Spinal Puncture
@@ -256,20 +238,15 @@ Ventriculostomy
 Vestibuloplasty
 Bone Lengthening
 Cesarean Section
-Collapse Therapy
 Counterpulsation
 Eye Evisceration
-Hardware Removal
 Hemiarthroplasty
 Hemorrhoidectomy
 Oocyte Retrieval
 Scleral Buckling
-Tissue Expansion
-Tooth Extraction
 Vacuum Curettage
 Bariatric Surgery
 Catheter Ablation
-Filtering Surgery
 Fracture Fixation
 Gastroenterostomy
 Hemodiafiltration
@@ -279,7 +256,6 @@ Papanicolaou Test
 Parasympathectomy
 Parathyroidectomy
 Preoperative Care
-Serial Extraction
 Surgical Stapling
 Urinary Diversion
 Vascular Grafting
@@ -305,14 +281,11 @@ Endolymphatic Shunt
 Image-Guided Biopsy
 Intraoperative Care
 Lymph Node Excision
-Overlapping Surgery
 Pelvic Exenteration
 Penile Implantation
 Phacoemulsification
 Preoperative Period
-Second-Look Surgery
 Stapes Mobilization
-Assisted Circulation
 Bone Transplantation
 Cell Transplantation
 Hand Transplantation
@@ -327,7 +300,6 @@ Cochlear Implantation
 Dacryocystorhinostomy
 Heart Transplantation
 Intraoperative Period
-Joint Capsule Release
 Liver Transplantation
 Organ Transplantation
 Ossicular Replacement
@@ -335,31 +307,22 @@ Peritoneovenous Shunt
 Posterior Capsulotomy
 Preoperative Exercise
 Salpingo-oophorectomy
-Split-Brain Procedure
 Vitreoretinal Surgery
 Alveolar Bone Grafting
 Bronchial Thermoplasty
 Cardiopulmonary Bypass
 Cerebral Decortication
 Coronary Artery Bypass
-Deep Brain Stimulation
-Device Lead Extraction
 Facial Transplantation
-Fertility Preservation
 Kidney Transplantation
 Mandibular Advancement
-Middle Ear Ventilation
 Myocardial Reperfusion
 Pancreaticojejunostomy
 Penile Transplantation
 Sterilization Reversal
 Tissue Transplantation
-Total Disc Replacement
-Video-Assisted Surgery
 Corneal Transplantation
 Mechanical Thrombolysis
-Open Fracture Reduction
-Operative Blood Salvage
 Pancreaticoduodenectomy
 Petrosal Sinus Sampling
 Prophylactic Mastectomy
@@ -376,7 +339,6 @@ Sinus Floor Augmentation
 Arterial Switch Operation
 Biliopancreatic Diversion
 Blalock-Taussig Procedure
-Blood Specimen Collection
 Decompressive Craniectomy
 Hand-Assisted Laparoscopy
 Mitral Valve Annuloplasty
@@ -384,10 +346,8 @@ Stem Cell Transplantation
 Anesthesia Recovery Period
 Cardiac Valve Annuloplasty
 Cerebral Revascularization
-Conversion to Open Surgery
 Double-Balloon Enteroscopy
 Extracorporeal Circulation
-Guided Tissue Regeneration
 Heart-Lung Transplantation
 Sentinel Lymph Node Biopsy
 Single-Balloon Enteroscopy
@@ -397,7 +357,6 @@ Alveolar Ridge Augmentation
 Anterior Temporal Lobectomy
 Bone Marrow Transplantation
 Photorefractive Keratectomy
-Tissue and Organ Harvesting
 Uterine Artery Embolization
 Brain Tissue Transplantation
 Endoscopic Mucosal Resection
@@ -410,9 +369,7 @@ Vaginal Birth after Cesarean
 Axillofemoral Bypass Grafting
 Sphenopalatine Ganglion Block
 Colorectal Surgical Procedures
-Enhanced Recovery After Surgery
 Lateral Internal Sphincterotomy
-Negative-Pressure Wound Therapy
 Auditory Brain Stem Implantation
 Hybrid Renal Replacement Therapy
 Immediate Dental Implant Loading
@@ -469,11 +426,9 @@ TIPSS
 VATSs
 BSIPSS
 CVVHDF
-G-POEM
 SLEDDF
-Tattoo
 EUS-FNA
-Abortion
+Tattoos
 Anoscopy
 Centeses
 Centesis
@@ -482,9 +437,8 @@ Ligature
 Lobotomy
 Pap Test
 Puncture
-C-Section
+Abortions
 Corectomy
-Face Lift
 Goniotomy
 Gyrectomy
 Leucotomy
@@ -493,11 +447,13 @@ Pap Smear
 Pyelotomy
 Tenodeses
 Topectomy
+Tractions
 Tubectomy
 Vasostomy
 Venostomy
 Amnioscopy
 Amputation
+C-Sections
 Callotases
 Callotasis
 Celioscopy
@@ -505,6 +461,7 @@ Chordotomy
 Conisation
 Discectomy
 Embryotomy
+Face Lifts
 Hybrid RRT
 Laminotomy
 Lipoplasty
@@ -515,7 +472,6 @@ Neurectomy
 Phakectomy
 Pyelostomy
 Rectoscopy
-Spinal Tap
 Trepanning
 Tubal Ring
 Uteroscopy
@@ -523,25 +479,21 @@ Vaginotomy
 Vesicotomy
 Arthrodeses
 Craniectomy
-Day Surgery
 Eck Fistula
 Embryoscopy
 Fasciectomy
 Gastropexis
 Gonadectomy
 Isografting
-Jaw Surgery
-Laser Knife
 Laser Knive
 Liposuction
 Litholapaxy
 Mammoplasty
 Moh Surgery
-NAM Therapy
 Nephrostomy
 Orchidopexy
 Pleuroscopy
-Split-Brain
+Spinal Taps
 Thyroplasty
 Trepanation
 Venesection
@@ -552,8 +504,6 @@ Cardioplegia
 Cervicectomy
 Clitorectomy
 Cryoablation
-Ear Piercing
-Egg Freezing
 Fimbriectomy
 Hemosorption
 Hernioplasty
@@ -561,17 +511,16 @@ Homografting
 Infibulation
 Keratoplasty
 Laminaplasty
+Laser Knifes
 LeVeen Shunt
-Lip Piercing
-Maze Surgery
 Myringostomy
+Nerve Blocks
 Oophorectomy
 Orchidectomy
 Paracenteses
 Platysmotomy
 Rhinosurgery
 Rhytidectomy
-Skin Surgery
 Stapedectomy
 Strip Biopsy
 Trephination
@@ -580,27 +529,23 @@ Vas Ligation
 Vein Cutdown
 Venipuncture
 Xenografting
-Abortion Rate
 Amniocenteses
 Bone Grafting
 Cauterization
 Culdocenteses
 Culdocentesis
 Dermatoplasty
+Ear Piercings
 Fetal Version
 Fibroidectomy
-Ghost Surgery
 Hemicolectomy
 Hernia Repair
 Ileal Conduit
-Induced Labor
-Labor Induced
 Laser Scalpel
-Laser Surgery
+Lip Piercings
 Lung Grafting
 Maze Ablation
 Micropuncture
-Minor Surgery
 Moh's Surgery
 Mohs' Surgery
 Nasal Surgery
@@ -608,17 +553,16 @@ Needle Biopsy
 Neurotization
 Pericardotomy
 Pneumonolyses
-Robot Surgery
 Segmentectomy
 Skin Grafting
 Spondylodeses
 Spondylodesis
-Surgical Time
 Thoracenteses
 Trabeculotomy
 Vaginal Smear
 Vas Occlusion
 Arthrocenteses
+Body Piercings
 Capsulorrhexis
 Cervical Smear
 Clitoridectomy
@@ -628,23 +572,18 @@ CVVH Technique
 ECLS Treatment
 ECMO Treatment
 Electrocautery
-EXIT Procedure
 EXIT-to-Airway
 Fontan Circuit
 Galvanocautery
 Heart Grafting
+Heart Massages
 Heterografting
 IRRT Technique
-Joint Revision
 Laser Ablation
-Legal Abortion
 Liver Grafting
 Loop Ileostomy
 Minilaparotomy
-Mustard Repair
 Navel Piercing
-Nerve Blockade
-Office Surgery
 Oral Frenotomy
 Organ Grafting
 Panniculectomy
@@ -656,14 +595,13 @@ Plasmaphereses
 Platysmaplasty
 Pleurocenteses
 Pleurocentesis
-POEM Procedure
 Reimplantation
-Repeat Surgery
 Roux-en-Y Loop
 SCUF Technique
 SLED Technique
-Sperm Freezing
+Spinal Fusions
 STA-MCA Bypass
+Surgical Times
 Suture Technic
 Tendon Release
 Tubal Excision
@@ -671,25 +609,22 @@ Tubal Ligation
 Tube Cecostomy
 Tube Ileostomy
 Apical Myectomy
-Cardiac Massage
-Donor Exclusion
-Donor Screening
 Epikeratoplasty
-Face Transplant
 Fetal Reduction
 Heminephrectomy
 Implant Removal
 Kidney Grafting
 Kidney Incision
-Labor Induction
-Lip Tie Release
+Legal Abortions
 Lumbar Puncture
 Lymphadenectomy
 Male Castration
 Meniett Therapy
 Neophalloplasty
-Nerve Crossover
+Nerve Blockades
+Nerve Transfers
 Nipple Piercing
+Operative Times
 Organ Retrieval
 Pericardiostomy
 Prehabilitation
@@ -698,48 +633,50 @@ Puncture Biopsy
 Rastelli Repair
 Rectum Excision
 SLEDD Technique
+Tattoo Removals
 Thoracocenteses
 Thoracocentesis
 Tissue Grafting
-Tongue Piercing
 Trabeculoplasty
 Tubal Occlusion
 Tympanocenteses
 Venovenous ECMO
-Abortion Failure
-Abortion History
 Abortion Technic
 Capsular Release
+Cardiac Massages
 Chemodenervation
 Chest Aspiration
 Corneal Grafting
 Dacryocystostomy
 Device Retrieval
+Donor Exclusions
+Donor Screenings
 Embryo Reduction
 Eugenic Abortion
 Eyebrow Piercing
+Face Transplants
 Fontan Operation
 Heller Operation
 Heller's Myotomy
 Ilizarov Technic
-Induced Abortion
 Intermittent RRT
 Jatene Operation
 Jatene Procedure
 Jatene Technique
+Labor Inductions
 Laser Neurectomy
 LeFort Osteotomy
-Liver Transplant
+Lip Tie Releases
 Meyer Mastectomy
-Nerve Stretching
+Nerve Crossovers
+Nerve Expansions
 Nissen Operation
-Organ Harvesting
 Patey Mastectomy
 Photocoagulation
 Photokeratectomy
+Plasma Exchanges
 Portacaval Shunt
 Rectum Resection
-Revision Surgery
 Rivanol Abortion
 Sperm Aspiration
 Spondylosyndeses
@@ -747,55 +684,47 @@ Spondylosyndesis
 Stomach Stapling
 Suction Drainage
 Suture Technique
+Tongue Piercings
 Total Mastectomy
 Truncal Vagotomy
-Vascular Surgery
 Vasectomy Seeker
+Abortion Failures
 Aspiration Biopsy
 Bloodless Surgery
-Body Lift Surgery
 Caesarean Section
 Cervical Cerclage
 Colpohysterectomy
 Cutaneous Surgery
-Device Extraction
 EXIT-to-Resection
-Facial Transplant
 Female Castration
 Fontan Palliation
 Gastrojejunostomy
 Grommet Insertion
-Heart-Assist Pump
-Heart-Lung Bypass
-Heel-Cord Release
 Hemi-Arthroplasty
 Implant Retrieval
+Induced Abortions
 Intestinal Bypass
 Intravasal Thread
-Joint Replacement
 Knee Arthroplasty
 Labial Frenectomy
 Laser Angioplasty
 Laser Keratectomy
 Laser Lithotripsy
 Le Fort Osteotomy
-Left Heart Bypass
+Liver Transplants
 Male Circumcision
-Maze IV Procedure
 Median Sternotomy
-Metabolic Surgery
-Mustard Operation
-Mustard Procedure
 Nerve Lengthening
+Nerve Stretchings
 Norwood Operation
 Obstetric Surgery
 Oocyte Aspiration
 Oocyte Collection
 Oral Frenulectomy
 Oral Frenumectomy
+Organ Harvestings
 Pancreas Grafting
 Pleural Endoscopy
-Previous Abortion
 Radial Keratotomy
 Senning Operation
 Senning Procedure
@@ -805,18 +734,15 @@ Splenorenal Shunt
 Suction Curettage
 Suction Lipectomy
 Suction Lipolysis
-Surgical Revision
 Sutureless Repair
 Thermocoagulation
-Tissue Harvesting
+Tissue Expansions
+Tooth Extractions
 Uterine Aspirator
 Uterine Endoscopy
 Vas Reanastomosis
 Venoarterial ECMO
-Abdominal Delivery
 Ablation Technique
-Abortion on Demand
-Abortion Technique
 Aldridge Procedure
 Ambulatory Surgery
 Cerclage of Cervix
@@ -826,26 +752,25 @@ Cold Ischemia Time
 Cold Ischemic Time
 Concurrent Surgery
 Core Needle Biopsy
-Cox-Maze Operation
-Cox-Maze Procedure
 Endoluminal Repair
+Facial Transplants
 Fetoscopic Surgery
 Filtration Surgery
 Fine-Needle Biopsy
 Fontan Circulation
-Fracture Reduction
 Gastroileal Bypass
 Halsted Mastectomy
+Heart-Assist Pumps
+Heel-Cord Releases
 Ileojejunal Bypass
 Implant Extraction
-Induction of Labor
 Interventional MRI
 Intranasal Surgery
+Joint Replacements
 Laser Vaporization
 LINAC Radiosurgery
 Lingual Frenectomy
 Male Sterilization
-Maze III Procedure
 Meniscal Resection
 Obstetric Delivery
 Oral Frenuloplasty
@@ -856,6 +781,7 @@ Partial Cystectomy
 Partial Mastectomy
 Pericardiocenteses
 Pleural Aspiration
+Previous Abortions
 Prosthesis Removal
 Radical Cystectomy
 Radical Mastectomy
@@ -864,20 +790,15 @@ Rastelli Operation
 Rastelli Procedure
 Rastelli Technique
 Refractive Surgery
-Right Heart Bypass
-Selective Abortion
+Serial Extractions
 Surgical Diathermy
 Surgical Endoscopy
-Surgical Procedure
 Sutureless Surgery
 Synovium Resection
 Tendon Lengthening
 TMJ Arthrocenteses
 TMJ Arthrocentesis
-Tommy John Surgery
-Tongue Tie Release
 Ultrasonic Surgery
-Ultrasound Surgery
 Ureteronephrectomy
 Vasectomy Reversal
 Warm Ischemia Time
@@ -885,47 +806,44 @@ Warm Ischemic Time
 Allogeneic Grafting
 Amnioscopic Surgery
 Angioscopic Surgery
-Anti-Abortion Group
 Autotransplantation
 Balloon Angioplasty
-Blue Baby Operation
 Cavopulmonary Shunt
 Chemical Neurolyses
 Chemical Neurolysis
 Collis Gastroplasty
 Colposcopic Surgery
 Continent Ileostomy
-Cord Blood Sampling
 Cornual Coagulation
+Cox-Maze Operations
 Culdoscopic Surgery
 Cystoscopic Surgery
 Enucleation Surgery
 Female Circumcision
+Fracture Reductions
 Gynecologic Surgery
-Heart-Assist Device
+Heart-Lung Bypasses
 Heart-Lung Grafting
 ICD Lead Extraction
 Jejuno-Ileal Bypass
-Mini Maze Procedure
+Left Heart Bypasses
 Mitral Annuloplasty
 Modified Mastectomy
 Needle Thoracostomy
 Nephro-ureterectomy
 Obstetrical Surgery
-Operative Procedure
 PICC Line Placement
 Portasystemic Shunt
 Portosystemic Shunt
 Proctosigmoidoscopy
 Roux-en-Y Diversion
+Selective Abortions
 Stereotaxic Technic
 Surgery Angioscopic
-Surgery Time Length
 Surgical Amputation
 Surgical Hemostases
 Surgical Hemostasis
-Surgical Navigation
-Tommy Johns Surgery
+Tongue Tie Releases
 Tubal Reanastomosis
 Tubal Sterilization
 Xenotransplantation
@@ -937,15 +855,16 @@ Aspiration Lipolysis
 Atrial Switch Repair
 Billroth I Operation
 Billroth I Procedure
+Blue Baby Operations
 Body Contour Surgery
 Bone Marrow Grafting
 Bone Tunnel Widening
 Cell Saver Technique
 CIED Lead Extraction
 Colonoscopic Surgery
+Cord Blood Samplings
 Coronary Atherectomy
 Coronary Reperfusion
-Cox Maze III Surgery
 Dermatologic Surgery
 Embryoscopic Surgery
 Endometrial Ablation
@@ -954,24 +873,19 @@ Female Sterilization
 Forced Sterilization
 Frameless Stereotaxy
 Gastroscopic Surgery
-Image-Guided Surgery
-Induced Heart Arrest
 Jaw Fixation Technic
 Kroener Fimbriectomy
 Laparoscopic Surgery
-Neck Plastic Surgery
 Obstetric Extraction
-Open Abdomen Therapy
 Orbital Evisceration
 Orthopedic Procedure
 Pancreatojejunostomy
 Postcesarean Section
 Proctoscopic Surgery
+Right Heart Bypasses
 Segmental Mastectomy
-Simultaneous Surgery
+Surgery Time Lengths
 Surgical Anastomosis
-Therapeutic Abortion
-Tommy John's Surgery
 Tooth Reimplantation
 Tracheostomy Capping
 Vaginal Cervicectomy
@@ -983,18 +897,104 @@ Billroth II Procedure
 Blood Vessel Grafting
 Brain Tissue Grafting
 Breast Quadrantectomy
-Breast Reconstruction
 Bronchoscopic Surgery
 Chemical Face Peeling
 Choledochojejunostomy
-Cox Maze IV Procedure
 Cytoreductive Surgery
 Delayed Cord Clamping
 Drainage and Puncture
-Drug-Induced Abortion
 Duodenopancreatectomy
 Duodenoscopic Surgery
 EC-IC Arterial Bypass
 Enucleation Technique
 Enzymatic Zonulolyses
 Enzymatic Zonulolysis
+Fetal Tissue Donation
+Fetal Tissue Grafting
+Gynecological Surgery
+Hemi-Fontan Procedure
+Hysteroscopic Surgery
+Imaging Guided Biopsy
+Incontinent Ileostomy
+Islet Transplantation
+Lamellar Keratoplasty
+Large Bowel Resection
+Laryngoscopic Surgery
+Laser Corneal Surgery
+Laser Tissue Ablation
+Lymph Node Dissection
+Male Urologic Surgery
+Mechanical Aspiration
+Pancreatoduodenectomy
+Partial Pneumonectomy
+Penis Transplantation
+Peripheral Neurectomy
+Placental Transfusion
+Pomeroy Sterilization
+Puncture and Drainage
+Radical Mastoidectomy
+Renal Transplantation
+Roux-en-Y Anastomosis
+Stereotaxic Technique
+Suprapubic Cystostomy
+Surgical Replantation
+Therapeutic Abortions
+Thoracoscopic Surgery
+Thromboendarterectomy
+Total Hemispherectomy
+Total Proctocolectomy
+Ureteroscopic Surgery
+Vaginal Trachelectomy
+Valvular Annuloplasty
+Vasal Sperm Retrieval
+Argon Beam Coagulation
+Balloon Vertebroplasty
+Biliopancreatic Bypass
+Breast Reconstructions
+Breast-Sparing Surgery
+Carotid Endarterectomy
+Cervical Esophagostomy
+Chemical Sympathectomy
+Choledochoduodenostomy
+Chorionic Villi Biopsy
+Complete Mastoidectomy
+Cornea Transplantation
+Dental Implant Therapy
+Dilatation & Curettage
+Drug-Induced Abortions
+Endoscopic Papillotomy
+Endovascular Procedure
+Endovascular Technique
+Esophagoscopic Surgery
+EXIT-to-ECMO Procedure
+Fine-Needle Aspiration
+Heminephroureterectomy
+Hepatoportoenterostomy
+Intramedullary Nailing
+Jaw Fixation Technique
+Labyrinth Fenestration
+Laser Lead Extractions
+Lateral Sphincterotomy
+Nasal Alveolar Molding
+Obstetrical Extraction
+Operative Time Lengths
+Pacemaker Lead Removal
+Parietal Cell Vagotomy
+Peritoneo-Venous Shunt
+Piezo-Electric Surgery
+Portacaval Anastomosis
+Preoperative Procedure
+Rotational Atherectomy
+Sigmoidoscopic Surgery
+Stereotactic Radiation
+Stereotactic Technique
+Surgical Decompression
+Total Hip Arthroplasty
+Total Hip Replacements
+Ultrasonic Lithotripsy
+Umbilical Cord Milking
+Vasal Sperm Aspiration
+Alveolar Cleft Grafting
+Artificial Pneumothorax
+Aspiration and Puncture
+Aspiration Thrombectomy

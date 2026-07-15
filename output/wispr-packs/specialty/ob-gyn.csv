@@ -37,15 +37,10 @@ C-section
 Wilms tumor
 Fallopian tube
 Bartholin gland
-Turner syndrome
-Fetus
 Hymen
-Liver
 Ovary
-Shock
 Vulva
 Uterus
-Vagina
 Decidua
 Luteoma
 Thecoma
@@ -104,7 +99,6 @@ Oligohydramnios
 Ovarian Torsion
 Perinatal Death
 Placenta Previa
-Premature Birth
 Prenatal Injury
 Pruritus Vulvae
 Thromboembolism
@@ -116,7 +110,6 @@ Fetal Macrosomia
 Fetal Resorption
 Follicular Fluid
 Herpes Genitalis
-Morning Sickness
 Ovarian Follicle
 Placenta Accreta
 Uterine Prolapse
@@ -137,7 +130,6 @@ Uterine Perforation
 Vulvar Vestibulitis
 Denys-Drash Syndrome
 Granulosa Cell Tumor
-Pregnancy in Obesity
 Rectovaginal Fistula
 Uterine Retroversion
 Postpartum Hemorrhage
@@ -172,67 +164,36 @@ Non-Muscle Invasive Bladder Neoplasms
 IIIa
 IIIb
 IIIc
-Mild
-Labor
-Onset
 PUPPP
 ASC-US
-Damage
-Failed
 Pyemic
-Spinal
-Delayed
-Induced
 Pyrexia
-Smoking
-Complete
-Maternal
 Agalactia
 Endocrine
-Pregnancy
 Cervicitis
-Disruption
 Hypertonic
-Incomplete
 Laceration
-Long labor
 Trisomy 13
 Trisomy 18
 Trisomy 21
-False labor
 Gestational
 Placentitis
 Air Embolism
-Failed trial
 Fetal anemia
 Fetal stress
 Hypogalactia
 Malformation
-Pre-existing
-Shock during
 Blighted ovum
 Genital tract
-Late vomiting
 Preterm Labor
 Renal Failure
-Term delivery
 Cracked nipple
-Toxic reaction
-Twin pregnancy
-Cardiac Failure
 Cerebral Anoxia
 Genital varices
-Low weight gain
-Missed Abortion
-Prolonged first
-Abnormal product
-Delayed delivery
-Failed induction
 Obstetric damage
 Obstetric trauma
 Obstructed labor
 Placenta Increta
-Prolonged second
 Puerperal sepsis
 Retracted nipple
 Bartholin's Gland
@@ -241,9 +202,7 @@ Papyraceous fetus
 Placenta Percreta
 Precipitate labor
 Premature rupture
-Pressure collapse
 Retained Placenta
-Retained portions
 Triplet pregnancy
 Corpus Luteum Cyst
 Female Infertility
@@ -251,30 +210,21 @@ Herpes Gestationis
 Low lying placenta
 Multiple gestation
 Obstetric hematoma
-Abdominal Pregnancy
 Cervical shortening
 Meconium Aspiration
-Post-term pregnancy
-Prolonged Pregnancy
 Salpingo-oophoritis
-Threatened Abortion
 Venous complication
 Abnormal chromosomal
-Inappropriate change
 Nonpurulent mastitis
 Obstetric laceration
 Placental infarction
 Postpartum inversion
-Premature separation
 Pyrexia during labor
 Quadruplet pregnancy
 Severe pre-eclampsia
 Suppressed lactation
 Antepartum hemorrhage
-Attempted application
-Cardiac complications
 Deep phlebothrombosis
-Excessive weight gain
 Postpartum Depression
 Velamentous insertion
 Aspiration pneumonitis
@@ -282,24 +232,19 @@ Circumvallate placenta
 Fetal Alcohol Syndrome
 Intrapartum hemorrhage
 Intrauterine Synechiae
-Maternal care for face
 Third-stage hemorrhage
 Amniotic Fluid Embolism
 Atypical Squamous Cells
 Gestational proteinuria
-Maternal care for known
 Partial placenta previa
 Complete placenta previa
 Conjoined twin pregnancy
-Failed medical induction
 Intrahepatic Cholestasis
-Maternal care for anti-D
 Decreased fetal movements
 Pre-existing hypertension
 Preterm premature rupture
 Cerebral venous thrombosis
 Maternal care for prolapse
-Pregnancy care for patient
 Abnormal ultrasonic finding
 Classical hydatidiform mole
 Full-term premature rupture
@@ -310,13 +255,11 @@ Pruritic urticarial papules
 Abnormal biochemical finding
 Abnormal cytological finding
 Eclampsia complicating labor
-Failed attempted termination
 Maternal care for transverse
 Pregnancy related exhaustion
 Superficial thrombophlebitis
 Abnormal radiological finding
 Anemia complicating pregnancy
-Failed instrumental induction
 Gestational Diabetes Mellitus
 Maternal care for abnormality
 Maternal hypotension syndrome
@@ -325,12 +268,10 @@ Uterine size-date discrepancy
 Abnormal hematological finding
 Anemia complicating childbirth
 Maternal care for retroversion
-Maternal distress during labor
 Obesity complicating pregnancy
 Postpartum coagulation defects
 Preterm labor second trimester
 Drug use complicating pregnancy
-Incomplete spontaneous abortion
 Maternal care for disproportion
 Maternal care for incarceration
 Obesity complicating childbirth
@@ -352,7 +293,6 @@ Obesity complicating the puerperium
 Perineal laceration during delivery
 Sexual abuse complicating pregnancy
 Tuberculosis complicating pregnancy
-Central nervous system complications
 Sexual abuse complicating childbirth
 Syphilis complicating the puerperium
 Tuberculosis complicating childbirth
@@ -378,12 +318,13 @@ Psychological abuse complicating childbirth
 Severe pre-eclampsia complicating childbirth
 FAE
 FASD
-Womb
 ASCUS
 DOHaD
 NMIBC
 Uteri
+Wombs
 Cervix
+Vaginas
 Deciduum
 Spotting
 Adnexitis
@@ -397,7 +338,6 @@ Hydramnios
 Theca Cell
 Vulva Pain
 Wilm Tumor
-Double Womb
 Embryopathy
 EPH Complex
 EPH Toxemia
@@ -407,13 +347,13 @@ Lutein Cell
 Miscarriage
 Pyelectases
 Cumulus Cell
+Double Wombs
 Embryo Death
 Endometrioma
 EPH Gestosis
 Fetal Anoxia
 Fetal Demise
 Fundus Uteri
-Heavy Period
 Hydatid Mole
 Ovarian Cyst
 Ovary Cancer
@@ -427,7 +367,6 @@ WAGR Complex
 Wilm's Tumor
 Wilms' Tumor
 Androblastoma
-Bladder Tumor
 Cervix Cancer
 Chorioadenoma
 Corpora Lutea
@@ -438,8 +377,6 @@ Fundus Uterus
 Grawitz Tumor
 HBOC Syndrome
 Hypernephroma
-Invasive Mole
-Kidney Cancer
 Meig Syndrome
 Preterm Birth
 Theca Externa
@@ -449,10 +386,8 @@ Ureter Cancer
 Uterine Atony
 Uterus Cancer
 Uterus Cornua
-Vagina Cancer
 Vulvar Cancer
 Wilms Tumor 1
-Bladder Cancer
 Cervix Disease
 Cervix Erosion
 Drash Syndrome
@@ -460,6 +395,8 @@ Female Genital
 Genital Herpes
 Granulosa Cell
 Hypermenorrhea
+Invasive Moles
+Kidney Cancers
 Neonatal Death
 Nephroblastoma
 Ovarian Cancer
@@ -473,6 +410,7 @@ Uterine Cornua
 Uterine Fundus
 Uterine Muscle
 Uterine Septum
+Vagina Cancers
 Vaginal Cancer
 Vestibulodynia
 Vulva Neoplasm
@@ -481,6 +419,7 @@ WAGR Complices
 Adnexal Disease
 Adnexal Torsion
 Arrhenoblastoma
+Bladder Cancers
 Cancer of Ovary
 Cancer of Vulva
 Cervical Cancer
@@ -495,7 +434,6 @@ Meig's Syndrome
 Meigs' Syndrome
 Molar Pregnancy
 Ovarian Disease
-Premature Labor
 Renal Carcinoma
 Septic Abortion
 Tubal Pregnancy
@@ -513,17 +451,15 @@ Atretic Follicle
 Bartholins Gland
 Bladder Neoplasm
 Cancer of Cervix
-Cancer of Kidney
 Cancer of Ureter
 Cancer of Uterus
-Cancer of Vagina
 Cervix Dysplasia
 Didelphic Uterus
 Female Genitalia
 Female Sterility
 Kraurosis Vulvae
 Liquor Folliculi
-Maternal Obesity
+Missed Abortions
 Ovarian Neoplasm
 Placenta Disease
 Placenta Praevia
@@ -536,9 +472,7 @@ Uterus Inversion
 Vaginal Bleeding
 Vaginal Neoplasm
 Vaginal Prolapse
-Angular Pregnancy
 Asherman Syndrome
-Cancer of Bladder
 Cancer of Urethra
 Cervical Neoplasm
 Cornual Pregnancy
@@ -611,7 +545,6 @@ Fetal Mummification
 Genital Candidiasis
 Gestational Luteoma
 Gynecologic Disease
-Incomplete Abortion
 Inversion of Uterus
 Meconium Inhalation
 Neoplasms of Ureter
@@ -623,18 +556,13 @@ Sepsis in Pregnancy
 Trophoblastic Tumor
 Urogenital Neoplasm
 Urological Neoplasm
-Veterinary Abortion
 Benign Brenner Tumor
 Bicornuate Unicollis
 Cancer of the Cervix
-Cancer of the Kidney
 Cancer of the Ureter
 Cancer of the Uterus
-Cancer of the Vagina
-Early Pregnancy Loss
 Endometrial Neoplasm
 Female Genital Organ
-Female Sub-Fertility
 Genitourinary Cancer
 Gestational Diabetes
 Gynecologic Neoplasm
@@ -642,9 +570,9 @@ Human Trichomoniases
 Human Trichomoniasis
 Hyperechogenic Bowel
 Incompetent Cervices
+Incomplete Abortions
 Luteoma of Pregnancy
 Mesoblastic Nephroma
-Obesity in Pregnancy
 Pelvic Floor Disease
 Post-Natal Dysphoria
 Postnatal Depression
@@ -653,17 +581,15 @@ Postpartum Sterility
 Pregnancy in Diabete
 Renal Adenocarcinoma
 Renal Cell Carcinoma
-Spontaneous Abortion
+Threatened Abortions
 Toxemia Of Pregnancy
 Trophoblast Neoplasm
 Trophoblastic Cancer
 Urinary Tract Cancer
 Uterine Retroflexion
-Adverse Birth Outcome
+Veterinary Abortions
 Bilateral Wilms Tumor
-Breakthrough Bleeding
 Cancer of Endometrium
-Cancer of the Bladder
 Cancer of the Urethra
 Embryo Disintegration
 Endometrial Carcinoma
@@ -683,11 +609,14 @@ Post-Partum Dysphoria
 Pregnancy in Diabetic
 Quadruple Nuchal Cord
 Recurrent Miscarriage
+Spontaneous Abortions
 Uterus Round Ligament
+Adverse Birth Outcomes
 Brenner Tumor of Ovary
 Cervix Uteri Dysplasia
 Complete Septate Uteri
 Cumulus Granulosa Cell
+Early Pregnancy Losses
 Endometrioid Carcinoma
 Extrauterine Pregnancy
 Fallopian Tube Disease
@@ -732,7 +661,6 @@ Vaginal Yeast Infection
 Vesico-Vaginal Fistulae
 Vulvovaginal Moniliasis
 Adenocarcinoma Of Kidney
-Bleeding Between Periods
 Carcinoma of Endometrium
 Disintegration of Embryo
 Fetal Growth Restriction
@@ -782,12 +710,10 @@ Uterine Cervical Neoplasm
 Bicornuate Bicollis Uterus
 Clear Cell Renal Carcinoma
 Complete Hydatidiform Mole
-Female Reproductive System
 Invasive Hydatidiform Mole
 Membrane Premature Rupture
 Morbidly Adherent Placenta
 Non-Immune Hydrops Fetalis
-Pregnancy-Induced Diabetes
 Prenatal Fetal Pyelectases
 Prenatal Fetal Pyelectasis
 ASC Atypical Squamous Cells
@@ -804,7 +730,6 @@ Sclerocystic Ovary Syndrome
 Cancer of the Fallopian Tube
 Cancer of the Uterine Cervix
 Cervical Canal of the Uterus
-Disease Developmental Origin
 Disintegration of Blastocyst
 Endolymphatic Stromal Myosis
 Epithelial Ovarian Carcinoma
@@ -812,10 +737,8 @@ Hemolytic Disease of Newborn
 Obstetric Labor Complication
 Ovarian Epithelial Carcinoma
 Pregnancy in Phenylketonuria
-Reproductive Tract Infection
 Vulvar Vestibulitis Syndrome
 11p Partial Monosomy Syndrome
-Alcohol-Related Birth Defects
 Delayed Postpartum Hemorrhage
 Placental Trophoblastic Tumor
 Pregnancy Pernicious Vomiting
@@ -831,7 +754,6 @@ Chromophil Renal Cell Carcinoma
 Clear Cell Renal Cell Carcinoma
 Complex Endometrial Hyperplasia
 Congenital Mesoblastic Nephroma
-Developmental Origins of Health
 Fetal Alcohol Spectrum Disorder
 Immediate Postpartum Hemorrhage
 Incarcerated Retroverted Uterus
@@ -842,7 +764,6 @@ Renal Collecting Duct Carcinoma
 Atypical Cervical Squamous Cells
 Atypical Endometrial Hyperplasia
 Chromophobe Renal Cell Carcinoma
-Developmental Origins of Disease
 Genital Vulvovaginal Candidiasis
 Parasitic Pregnancy Complication
 Pernicious Vomiting of Pregnancy
@@ -858,7 +779,6 @@ Chromosome 11p13 Deletion Syndrome
 Gestational Trophoblastic Neoplasm
 Hematologic Pregnancy Complication
 Malignant Tumor of Urinary Bladder
-Non-Muscle Invasive Bladder Cancer
 Placental-Site Trophoblastic Tumor
 Familial Non-Immune Hydrops Fetalis
 Fragile X Premature Ovarian Failure

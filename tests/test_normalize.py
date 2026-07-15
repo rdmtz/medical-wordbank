@@ -47,6 +47,37 @@ class ParensAndSingular(unittest.TestCase):
         self.assertIn("abscess", ex.singular_candidates("abscesses"))
 
 
+class OrdinaryEnglishFilter(unittest.TestCase):
+    """The product is SPECIALTY vocabulary — words the recognizer already knows
+    add nothing and can bias it. See pipeline/gen_common_english.py."""
+
+    def _rec(self, term, category="diseases", source="MeSH", brand=False):
+        r = CanonicalRecord(term=term, category=category, source=source)
+        r.is_brand_name = brand
+        return r
+
+    def test_drops_ordinary_english(self):
+        from pipeline.normalize import is_ordinary_english
+        for w in ["heart", "pain", "cancer", "milk", "shock", "the heart"]:
+            self.assertTrue(is_ordinary_english(self._rec(w)), f"should drop: {w!r}")
+
+    def test_keeps_specialty_vocabulary(self):
+        from pipeline.normalize import is_ordinary_english
+        for w in ["pheochromocytoma", "metoprolol", "epistaxis", "thoracentesis",
+                  "atrial fibrillation", "Pseudopseudohypoparathyroidism"]:
+            self.assertFalse(is_ordinary_english(self._rec(w)), f"should keep: {w!r}")
+
+    def test_exempts_required_and_proper_nouns(self):
+        from pipeline.normalize import is_ordinary_english
+        # aspirin is ordinary English BUT explicitly required (ClinCalc Top 250)
+        self.assertFalse(is_ordinary_english(
+            self._rec("aspirin", category="medications", source="Drugs@FDA|ClinCalc Top 250")))
+        # brand names, abbreviations and eponyms are exempt by construction
+        self.assertFalse(is_ordinary_english(self._rec("Advil", category="medications", brand=True)))
+        self.assertFalse(is_ordinary_english(self._rec("MI", category="abbreviations")))
+        self.assertFalse(is_ordinary_english(self._rec("Bell palsy", category="eponyms")))
+
+
 class NormalizePass(unittest.TestCase):
     def _rec(self, term, category="diseases", source="MeSH"):
         return CanonicalRecord(term=term, category=category, source=source)

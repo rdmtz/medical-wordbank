@@ -1,92 +1,3 @@
-Congenital corneal opacity
-Congenital mitral stenosis
-Congenital pancreatic cyst
-Congenital viral hepatitis
-Developmental ovarian cyst
-Environmental hyperthermia
-Hallervorden-Spatz Disease
-Hypoplastic heart syndrome
-Male Pseudohermaphroditism
-Neonatal cerebral ischemia
-Neonatal diabetes mellitus
-Neonatal rectal hemorrhage
-Oculomandibular dysostosis
-Sex Chromosome Abnormality
-von Hippel-Lindau Syndrome
-Chondroectodermal Dysplasia
-Congenital complete absence
-Congenital compression facy
-Congenital facial asymmetry
-Congenital pharyngeal pouch
-Congenital Rubella Syndrome
-Hereditary Hemolytic Anemia
-Intraventricular hemorrhage
-Longitudinal vaginal septum
-Neonatal adrenal hemorrhage
-Neonatal infective mastitis
-Neonatal vaginal hemorrhage
-Neurodevelopmental Disorder
-Niemann-Pick Disease Type C
-Niemann-Pick Disease Type D
-Non-ketotic Hyperglycinemia
-Thanatophoric Short Stature
-Velo-Cardio-Facial Syndrome
-Arterial tortuosity syndrome
-Congenital lens malformation
-Congenital single renal cyst
-Congenital spondylolisthesis
-Female Pseudohermaphroditism
-Late Onset Cerebellar Ataxia
-Massive umbilical hemorrhage
-Metachromatic Leukodystrophy
-Neonatal cerebral depression
-Neonatal cerebral infarction
-Neonatal withdrawal symptoms
-Spondyloepiphyseal Dysplasia
-Transitory neonatal disorder
-Congenital falciparum malaria
-Congenital subaortic stenosis
-Congenital tricuspid stenosis
-Congenital Zika virus disease
-Early Onset Cerebellar Ataxia
-Familial Hypercholesterolemia
-Hereditary Spastic Paraplegia
-Longitudinal reduction defect
-Multiple congenital exostosis
-Neonatal Adrenoleukodystrophy
-Neonatal cutaneous hemorrhage
-Persistent superior vena cava
-Pneumomediastinum originating
-Pneumopericardium originating
-Polyostotic Fibrous Dysplasia
-PTEN Hamartoma Tumor Syndrome
-Secundum atrial septal defect
-Supravalvular Aortic Stenosis
-Transient myocardial ischemia
-X-Linked Adrenoleukodystrophy
-Acquired Epidermolysis Bullosa
-Acquired periventricular cysts
-Atrioventricular septal defect
-Congenital metatarsus adductus
-Congenital partial dislocation
-Congenital Subglottic Stenosis
-Congenital Talipes Equinovarus
-Familial Adenomatous Polyposis
-Limb-Girdle Muscular Dystrophy
-Neonatal cerebral irritability
-Neonatal Cerebral Leukomalacia
-Noninfective neonatal diarrhea
-Ruvalcaba-Myhre-Smith Syndrome
-Transient neonatal neutropenia
-Congenital Diaphragmatic Hernia
-Congenital mitral insufficiency
-Congenital multiple renal cysts
-Congenital non-neoplastic nevus
-Congenital rectovaginal fistula
-Hereditary Fructose Intolerance
-Hypoxic-Ischemic Encephalopathy
-Newborn affected by abnormality
-Pulmonary Infundibular Stenosis
 Vascular Ehlers-Danlos Syndrome
 Balanced autosomal rearrangement
 Classical Ehlers-Danlos syndrome
@@ -94,7 +5,6 @@ Congenital renal artery stenosis
 Congenital talipes calcaneovarus
 Congenital urethrorectal fistula
 Congenital vasocutaneous fistula
-Exceptionally large newborn baby
 Iatrogenic neonatal hypoglycemia
 Infantile Papular Acrodermatitis
 Meconium passage during delivery
@@ -201,17 +111,9 @@ HSAN5
 IBMFS
 IOMID
 MELAS
-MEN 2
-MEN 3
-MEN2a
-MEN2b
 MERRF
-MPS3A
-MPS3B
-MPS3C
 NBCCS
 NOMID
-PHD1b
 PHPIa
 PLSVC
 PROMM
@@ -223,7 +125,6 @@ XSCID
 ACDMPV
 Agyria
 ALCAPA
-Amelia
 Anotia
 ARVD-C
 EBS-DM
@@ -248,8 +149,6 @@ LGMD2K
 MDDGA1
 MEA 2a
 MEA 2b
-MEN 2a
-MEN 2b
 Nanism
 PHD Ib
 PHP Ia
@@ -260,7 +159,6 @@ X-SCID
 ACD-MPV
 Acrania
 Asauria
-Catch22
 DIDMOAD
 Epiloia
 Harelip
@@ -279,10 +177,6 @@ MEA IIa
 MEA IIb
 MEN IIa
 MEN IIb
-MPS 3 A
-MPS 3 B
-MPS 3 C
-MPS 3 D
 Tylosis
 XL-FEVR
 CADASILM
@@ -296,23 +190,15 @@ MPS IIIA
 MPS IIIB
 MPS IIIC
 MPS IIID
-MPS IV A
-MPS IV B
 Odontome
 Sialuria
-22q11.2DS
 Alactasia
 Cretinism
 DIDMOADUD
 Epispadia
-Flat Feet
 Funisitis
 Hemimelia
 Mongolism
-MPS III A
-MPS III B
-MPS III C
-MPS III D
 Myelocele
 Pes Cavus
 SED Tarda
@@ -335,35 +221,27 @@ Lipoidosis
 Macrogyria
 MGA Type 2
 Monosomy X
-Open Spine
 Oxycephaly
 Pachygyria
 Pes Planus
-SC Disease
 Sialidosis
 Taylor FCD
 Type 3 VWD
 Wilm Tumor
 XXXY Males
-Absent Iris
 Acrocephaly
 Buphthalmos
 C-C Fistula
-Cake Kidney
 Cephalocele
 Cleft Spine
 Convex Foot
-Double Womb
 Embryopathy
 Equinovarus
 Exencephaly
 Fetal Edema
 Fructosemia
-Ghost Teeth
-Ghost Tooth
 Haemophilia
 HbS Disease
-Her Disease
 HMSN Type I
 HMSN Type V
 HSAN Type I
@@ -374,6 +252,7 @@ Megacephaly
 MGA Type II
 Nodose Hair
 Oligodontia
+Open Spines
 Pie Torcido
 Pyelectases
 Sirenomelia
@@ -386,8 +265,6 @@ Type 2 FFDD
 Type 3 FFDD
 Type 4 FFDD
 XXY Trisomy
-4p- Syndrome
-5p- Syndrome
 Acatalasemia
 Alcaptonuria
 Anal Atresia
@@ -395,19 +272,16 @@ Anencephalia
 Anencephalus
 Anophthalmia
 Atypical PKU
-Best Disease
-Birth Defect
 BOF Syndrome
 BOR Syndrome
-CAVE Complex
+Cake Kidneys
 Colloid Cyst
 Cryptorchism
 CST Syndrome
-Del Syndrome
 Dermal Sinus
 Dermatolyses
 Dermatolysis
-Double Tooth
+Double Wombs
 Emerinopathy
 EMG Syndrome
 FCS Syndrome
@@ -418,7 +292,6 @@ Fra Syndrome
 Fukuyama CMD
 Glycogenosis
 Hemophilia C
-Hers Disease
 HIE Syndrome
 HMSN Type II
 HMSN Type IV
@@ -428,9 +301,7 @@ HSAN Type IV
 Hyperdactyly
 Hypolactasia
 Kufs Disease
-Lowe Disease
 Mannosidosis
-Mar Syndrome
 MEB Syndrome
 Micrognathia
 Myodystrophy
@@ -457,12 +328,11 @@ Wilms' Tumor
 WPW Syndrome
 X-Linked SED
 XXY Syndrome
+5p- Syndromes
 A-Thalassemia
 Adhalinopathy
 Amniotic Band
-AR Deficiency
 Atopic Eczema
-BIDS Syndrome
 Bifid Cranium
 Bilateral SVC
 Brachycephaly
@@ -475,7 +345,6 @@ Dents Disease
 Dermatomegaly
 Double Uterus
 Duane Anomaly
-F9 Deficiency
 Fetal Anomaly
 Fetal Disease
 Fetal Hydrops
@@ -483,32 +352,24 @@ Fuchs Atrophy
 Gastroschises
 Haemophilia B
 Hageman Trait
-HARD Syndrome
 HBOC Syndrome
 HEMPAS Anemia
-Hers' Disease
 HMSN Type III
 HMSN Type VII
 HSAN Type III
 Hypocatalasia
-Jobs Syndrome
-Kidney Fusion
+Job Syndromes
 Kuf's Disease
-LAMB Syndrome
 Leber Disease
 Leprechaunism
-Lowe Syndrome
 Mal de Meleda
 Megalocephaly
 Mohr Syndrome
 Monilethrices
-NAME Syndrome
 Norum Disease
 Osler Disease
-Otto Syndrome
 Owren Disease
 Piebald Trait
-Pitt Syndrome
 Polydactylism
 Retrognathism
 Rett Disorder
@@ -519,7 +380,6 @@ Soto Syndrome
 Talipes Varus
 Tarui Disease
 Wilms Tumor 1
-Wolf Syndrome
 X-Linked CdLS
 X-Linked SCID
 X-Linked SEDT
@@ -537,37 +397,31 @@ ASA Deficiency
 ASL Deficiency
 ASM Deficiency
 ASP Deficiency
-ASS Deficiency
 Azorean Ataxia
 Batten Disease
 Becker Disease
 Behcet Disease
-Best's Disease
 BH4 Deficiency
+BIDS Syndromes
 Bile Duct Cyst
 Brachydactylia
 Bronchial Cyst
 BTD Deficiency
 Caffey Disease
 CAVE Complices
-CBS Deficiency
 Choledochocele
 CINCA Syndrome
 Conjoined Twin
 Cori's Disease
 Cowden Disease
-Cox Deficiency
 Craniostenosis
 Cutis Elastica
-Dent's Disease
-Downs Syndrome
 DPD Deficiency
 Drash Syndrome
 Duane Syndrome
 Fallot Trilogy
 FAMMM Syndrome
 Farber Disease
-Forbes Disease
 FRAXA Syndrome
 FRAXE Syndrome
 GAA Deficiency
@@ -586,6 +440,7 @@ Glycogenosis 7
 Glycogenosis 8
 Goltz Syndrome
 GPD Deficiency
+HARD Syndromes
 Hemochromatose
 HIGM1 Syndrome
 HIGM2 Syndrome
@@ -593,23 +448,18 @@ HIGM3 Syndrome
 HIGM5 Syndrome
 Hurler Disease
 Hyperlysinemia
-I-Cell Disease
-I2S Deficiency
 IBIDS Syndrome
 Intersexuality
 IOMID Syndrome
-Job's Syndrome
-Joseph Disease
 Kaposi Disease
-Klein Syndrome
+Kidney Fusions
 LAL Deficiency
+LAMB Syndromes
 Laron Dwarfism
 Lebers Disease
-Leigh Syndrome
 Leighs Disease
 Lindau Disease
 Lissencephalia
-Lynch Syndrome
 Meleda Disease
 Menkes Disease
 Microphthalmia
@@ -617,6 +467,7 @@ Micropolygyria
 Mottled Enamel
 Mucoviscidosis
 Myodystrophica
+NAME Syndromes
 Nephroblastoma
 Nevus Flammeus
 Noack Syndrome
@@ -631,13 +482,12 @@ Parahemophilia
 Parasitic Twin
 PCC Deficiency
 PDH Deficiency
+Pitt Syndromes
 Poland Anomaly
 Polyposis Coli
 Pompes Disease
-POR Deficiency
 Retts Syndrome
 Rigid Flatfoot
-Robin Sequence
 Rossi Syndrome
 Rotor Syndrome
 Royer Syndrome
@@ -649,7 +499,7 @@ Talipes Valgus
 Taruis Disease
 Tat Deficiency
 Trigonocephaly
-UPS Deficiency
+Vascular Rings
 Vertical Talus
 WAGR Complices
 X-Linked CdLSs
@@ -670,7 +520,6 @@ BCKD Deficiency
 Beuren Syndrome
 Brachydactylism
 Brauer Syndrome
-Bronze Diabetes
 Capdepont Teeth
 Carney Syndrome
 Caroli Syndrome
@@ -680,8 +529,6 @@ Cerebral Hernia
 Chemke Syndrome
 Cheney Syndrome
 Citrullinemia 1
-COD-MD Syndrome
-Coffin Syndrome
 Collodion Fetus
 Cooley's Anemia
 Cowdens Disease
@@ -693,7 +540,6 @@ Cystine Disease
 Dariers Disease
 DHPR Deficiency
 DHTR Deficiency
-Down's Syndrome
 Duanes Syndrome
 Dunbar Syndrome
 Dysplastic Nevi
@@ -707,14 +553,11 @@ Fallots Trilogy
 Farbers Disease
 Folling Disease
 Fuchs Dystrophy
-G6PD Deficiency
 GALC Deficiency
-GALE Deficiency
 GALK Deficiency
 GALT Deficiency
 Gbe1 Deficiency
 Generalized EBS
-Genetic Disease
 Gierkes Disease
 GLB1 Deficiency
 Glycogenosis IV
@@ -727,13 +570,11 @@ GUSB Deficiency
 Herlitz Disease
 HexA Deficiency
 HLCS Deficiency
-Hunter Syndrome
 Hurler Syndrome
 Hypocatalasemia
 Infantile Colic
 Jejunal Atresia
 Kaposis Disease
-Kennedy Disease
 Kleins Syndrome
 Krabbes Disease
 LCAT Deficiency
@@ -744,14 +585,12 @@ LIPD Deficiency
 Lipoma Dolorosa
 Lipoproteinosis
 Lissencephaly 1
-MEN-2A Syndrome
 Menkea Syndrome
 Menkes Syndrome
 Menkes' Disease
 Morgagni Hernia
 Morquio Disease
 Mucolipidosis I
-Murray Syndrome
 Myotonia Levior
 Möbius Sequence
 Neonatal Anemia
@@ -768,12 +607,10 @@ Persistent LSVC
 Pfkm Deficiency
 Phenylketonuria
 PIBIDS Syndrome
-Poland Sequence
 Polyposis Colus
 Pompe's Disease
 Ppox Deficiency
 Pseudosclerosis
-Puppet Children
 PYGM Deficiency
 Pyknodysostosis
 QDPR Deficiency
@@ -793,15 +630,12 @@ Tarui's Disease
 Thomsen Disease
 Total Anodontia
 Triatrial Heart
-Two Vessel Cord
 UROS Deficiency
 Ushers Syndrome
 Verrucous Nevus
-Watson Syndrome
 Wermer Syndrome
 Wilsons Disease
 Wolmans Disease
-XX Sex Reversal
 17p11.2 Monosomy
 Adenoma Sebaceum
 ALDOB Deficiency
@@ -811,14 +645,14 @@ Andersen Disease
 AVM Intracranial
 Baltic Myoclonus
 Bladder Extrophy
-Bloom's Syndrome
 Bochdalek Hernia
 Buckley Syndrome
 Caroli's Disease
-Cat Cry Syndrome
+CHARGE Syndromes
 Chotzen Syndrome
 Classic Type RTA
 Cockett Syndrome
+COD-MD Syndromes
 Cowden's Disease
 Cowdens Syndrome
 CPS 1 Deficiency
@@ -838,9 +672,7 @@ Fallot Tetralogy
 Fallot's Trilogy
 Fanconi's Anemia
 Farber's Disease
-Fish-Eye Disease
 Fukuhara Disease
-Fusion of Kidney
 G Gangliosidosis
 Galactosemia III
 GALNS Deficiency
@@ -849,7 +681,6 @@ Gangliosidosis G
 Gaucher Syndrome
 Gauchers Disease
 Generalized EBSs
-Genetic Disorder
 Gierke's Disease
 Gilberts Disease
 Goltz's Syndrome
@@ -862,7 +693,6 @@ Herlitzs Disease
 HGPRT Deficiency
 High-Arched Foot
 Horseshoe Kidney
-Hunters Syndrome
 Hurler's Disease
 Hutchinson Teeth
 Hypertyrosinemia
@@ -871,17 +701,15 @@ Infantile Eczema
 Ivemark Syndrome
 Kaposi's Disease
 Kartagener Triad
-Kennedy Syndrome
-Klein's Syndrome
 Krabbe's Disease
 LCATA Deficiency
 Lindau's Disease
 Lobstein Disease
 Lobulated Kidney
-Lynch Syndrome I
 Marfans Syndrome
 Mcardle Syndrome
 McArdles Disease
+MEN-2A Syndromes
 Menzel Type OPCA
 Mermaid Syndrome
 Moebius Sequence
@@ -901,7 +729,7 @@ Okihiro Syndrome
 Omenn's Syndrome
 Partial Albinism
 Patau's Syndrome
-Periodic Disease
+Port-Wine Stains
 Presenile Ataxia
 Primary Oxalosis
 Primary Oxaluria
@@ -928,13 +756,12 @@ Torsion Dystonia
 Tourette Disease
 Turners Syndrome
 Twin Transfusion
-Usher's Syndrome
+Two Vessel Cords
 Warburg Syndrome
 Werners Syndrome
 Wiskott Syndrome
 Wolman's Disease
-XX Male Syndrome
-5p Minus Syndrome
+XX Sex Reversals
 Alport's Syndrome
 Alstroms Syndrome
 Andersens Disease
@@ -943,13 +770,13 @@ Anorectal Anomaly
 Anorectal Atresia
 Aorta Coarctation
 Asplenia Syndrome
-B-K Mole Syndrome
 Behcet's Syndrome
+Bloom's Syndromes
 Bronzed Cirrhosis
 Brunzell Syndrome
 Caroli's Syndrome
+Cat Cry Syndromes
 Cerebellar Hernia
-Christmas Disease
 Clouston Syndrome
 Congenital Defect
 Convex Pes Valgus
@@ -977,10 +804,10 @@ Folling's Disease
 Fragilitas Ossium
 Fukuhara Syndrome
 Fukuyama Syndrome
+Gardner Syndromes
 Gardners Syndrome
 Gaucher's Disease
 Genital Ambiguity
-Gilbert's Disease
 Gilberts Syndrome
 GM2 Gangliosidose
 Goldenhar Disease
@@ -991,10 +818,183 @@ Heart Abnormality
 Hepatic Porphyria
 Herlitz's Disease
 HMN Distal Type I
-Hunter's Syndrome
 Huntington Chorea
 Hutchinsons Teeth
 Hyperphosphaturia
 Jacobsen Syndrome
 Kartageners Triad
-Kennedy's Disease
+Kidney Lobulation
+LEOPARD Syndromes
+Limit Dextrinosis
+Lipoidproteinosis
+Lobsteins Disease
+Majewski Syndrome
+Marfan's Syndrome
+McArdle's Disease
+Mevalonicaciduria
+Morgagni's Hernia
+Morquio A Disease
+Morquio's Disease
+Morquio-B Disease
+Morquios Syndrome
+Mucolipidosis III
+Netherton Disease
+Neuroenteric Cyst
+Noonan Syndrome 1
+Notoencephalocele
+Obrinsky Syndrome
+Opalescent Dentin
+Open Spina Bifida
+Ovotesticular DSD
+Partial Anodontia
+Pfeiffer Syndrome
+Phenylketonuria I
+PHHI Hypoglycemia
+Poland Syndactyly
+Propionicacidemia
+Propionicaciduria
+Proximal Type RTA
+Rathke Cleft Cyst
+Refsum's Syndrome
+Sandhoffs Disease
+Steinerts Disease
+Streeter Syndrome
+Takaharas Disease
+Talipes Calcaneus
+Tarsal Synostosis
+Teeth Abnormality
+Thalassemia Major
+Thalassemia-alpha
+Thomsen's Disease
+Tourette Disorder
+Tourettes Disease
+Werner's Syndrome
+Westphall Disease
+XX Male Syndromes
+Zellweger Disease
+5p Minus Syndromes
+Acidemia Propionic
+Aicardi's Syndrome
+Alagilles Syndrome
+Alexanders Disease
+Alstrom's Syndrome
+Andersen's Disease
+Anorectal Stenosis
+Basilar Impression
+Blindness-Deafness
+Brugada Syndrome 1
+Cantrell Pentalogy
+Cerebral Gigantism
+Cerebral Sclerosis
+Ciliary Dyskinesia
+Circumcaval Ureter
+Classic Hemophilia
+Cloustons Syndrome
+Clubbing of Digits
+CNS Venous Angioma
+Cortical Dysplasia
+Craniorachischises
+Cutaneous Albinism
+Deafness-Blindness
+Diaphyseal Aclases
+Diaphyseal Aclasis
+Double Nuchal Cord
+Fallot's Tetralogy
+Familial Exostosis
+Familial Nephritis
+Fetal Malformation
+Fifth Phacomatosis
+Friedreich Disease
+Fucosidosis Type 1
+Fucosidosis Type I
+Gangliosidoses GM2
+Gangliosidosis GM1
+GM1 Gangliosidosis
+Graves Orbitopathy
+Greenfield Disease
+Greither Keratosis
+Groenouw Dystrophy
+Haim-Monk Syndrome
+Hereditary Disease
+Hyper-IgD Syndrome
+Hyper-IgE Syndrome
+Hyper-IgM Syndrome
+Hyperpipecolatemia
+Hypoplastic Enamel
+Ichthyosis Simplex
+Immunodeficiency 2
+Immunodeficiency 4
+Immunodeficiency 6
+Imprinting Disease
+Intersex Condition
+Kallmanns Syndrome
+Kartagener's Triad
+Kerasin Lipoidosis
+Ketotic Glycinemia
+Kinky Hair Disease
+Kjer Optic Atrophy
+Lamellar Ichthyose
+Laryngeal Stenosis
+Lobstein's Disease
+Long QT Syndrome 1
+Long QT Syndrome 7
+Marker X Syndromes
+Metopic Synostosis
+Mevalonic Aciduria
+Microlissencephaly
+Mixed Hyperlipemia
+Molluscum Fibrosum
+Morquio B Syndrome
+Morquio Syndrome A
+Morquio Syndrome B
+Morquio's Syndrome
+Mucolipidosis IIIa
+Multicystic Kidney
+Multiple Exostosis
+Myotonia Atrophica
+Naffziger Syndrome
+Pancreatic Divisum
+Pelvic Cake Kidney
+Phenylketonuria II
+Phosphate Diabetes
+Propionic Aciduria
+Rathkes Cleft Cyst
+Rocker-Bottom Foot
+Rod-Cone Dystrophy
+Rosenthal Syndrome
+Sandhoff's Disease
+Sclerosis Tuberosa
+Sex Chromosome DSD
+Sickle Cell Anemia
+Single Nuchal Cord
+Status Dysraphicus
+Steinert's Disease
+Takahara's Disease
+Takatsuki Syndrome
+Thyroid Hypoplasia
+Tourette's Disease
+Tourettes Disorder
+Tourettes Syndrome
+Triple Nuchal Cord
+Trisomy E Syndrome
+Tuberose Sclerosis
+Type 2 Tyrosinemia
+Type I Tyrosinemia
+Tyrosinemia Type 1
+Undescended Testes
+Undescended Testis
+Unverricht Disease
+Van Buchem Disease
+von Gierke Disease
+Wiedemann Syndrome
+Wolfram Syndrome 1
+Zellweger Spectrum
+Acid Lipase Disease
+Alagille Syndrome 1
+Alagille Syndrome 2
+Alagille's Syndrome
+Ambiguous Genitalia
+Arginase Deficiency
+Beta-Galactosidosis
+Bourneville Disease
+Brancher Deficiency
