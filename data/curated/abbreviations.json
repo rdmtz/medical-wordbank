@@ -1,0 +1,3567 @@
+[
+ {
+  "abbrev": "BID",
+  "expansion": "twice daily",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "TID",
+  "expansion": "three times daily",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "QID",
+  "expansion": "four times daily",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "QD",
+  "expansion": "once daily",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "QOD",
+  "expansion": "every other day",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "QAM",
+  "expansion": "every morning",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "QPM",
+  "expansion": "every evening",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "QHS",
+  "expansion": "every night at bedtime",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "HS",
+  "expansion": "at bedtime",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "q6h",
+  "expansion": "every 6 hours",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "q4h",
+  "expansion": "every 4 hours",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "q8h",
+  "expansion": "every 8 hours",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "q12h",
+  "expansion": "every 12 hours",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "q2h",
+  "expansion": "every 2 hours",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "q3h",
+  "expansion": "every 3 hours",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "q1h",
+  "expansion": "every hour",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "q24h",
+  "expansion": "every 24 hours",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "q48h",
+  "expansion": "every 48 hours",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "QWK",
+  "expansion": "every week",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "PRN",
+  "expansion": "as needed",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "STAT",
+  "expansion": "immediately",
+  "subcategory": "timing"
+ },
+ {
+  "abbrev": "AC",
+  "expansion": "before meals",
+  "subcategory": "timing"
+ },
+ {
+  "abbrev": "PC",
+  "expansion": "after meals",
+  "subcategory": "timing"
+ },
+ {
+  "abbrev": "ACHS",
+  "expansion": "before meals and at bedtime",
+  "subcategory": "timing"
+ },
+ {
+  "abbrev": "PO",
+  "expansion": "by mouth (orally)",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "IV",
+  "expansion": "intravenous",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "IVP",
+  "expansion": "intravenous push",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "IVPB",
+  "expansion": "intravenous piggyback",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "IM",
+  "expansion": "intramuscular",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "SubQ",
+  "expansion": "subcutaneous",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "SC",
+  "expansion": "subcutaneous",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "SL",
+  "expansion": "sublingual",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "PR",
+  "expansion": "per rectum",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "PV",
+  "expansion": "per vagina",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "NG",
+  "expansion": "nasogastric",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "NGT",
+  "expansion": "nasogastric tube",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "PEG",
+  "expansion": "percutaneous endoscopic gastrostomy",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "ID",
+  "expansion": "intradermal",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "IT",
+  "expansion": "intrathecal",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "INH",
+  "expansion": "inhaled",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "NEB",
+  "expansion": "nebulized",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "TOP",
+  "expansion": "topical",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "TD",
+  "expansion": "transdermal",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "OU",
+  "expansion": "both eyes",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "OD",
+  "expansion": "right eye",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "OS",
+  "expansion": "left eye",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "AU",
+  "expansion": "both ears",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "AD",
+  "expansion": "right ear",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "AS",
+  "expansion": "left ear",
+  "subcategory": "route"
+ },
+ {
+  "abbrev": "NPO",
+  "expansion": "nothing by mouth",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "DNR",
+  "expansion": "do not resuscitate",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "DNI",
+  "expansion": "do not intubate",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "DNAR",
+  "expansion": "do not attempt resuscitation",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "OOB",
+  "expansion": "out of bed",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "BRP",
+  "expansion": "bathroom privileges",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "ADAT",
+  "expansion": "advance diet as tolerated",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "I&O",
+  "expansion": "intake and output",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "VS",
+  "expansion": "vital signs",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "KVO",
+  "expansion": "keep vein open",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "TKO",
+  "expansion": "to keep open",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "D/C",
+  "expansion": "discontinue or discharge",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "amp",
+  "expansion": "ampule",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "tab",
+  "expansion": "tablet",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "cap",
+  "expansion": "capsule",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "gtt",
+  "expansion": "drops",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "supp",
+  "expansion": "suppository",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "mEq",
+  "expansion": "milliequivalent",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "mcg",
+  "expansion": "microgram",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "mg",
+  "expansion": "milligram",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "mL",
+  "expansion": "milliliter",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "BSA",
+  "expansion": "body surface area",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "AC/HS",
+  "expansion": "before meals and at bedtime",
+  "subcategory": "timing"
+ },
+ {
+  "abbrev": "ATC",
+  "expansion": "around the clock",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "UD",
+  "expansion": "as directed",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "NKDA",
+  "expansion": "no known drug allergies",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "NKA",
+  "expansion": "no known allergies",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "PCA",
+  "expansion": "patient-controlled analgesia",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "HOB",
+  "expansion": "head of bed",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "NS",
+  "expansion": "normal saline",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "D5W",
+  "expansion": "dextrose 5% in water",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "LR",
+  "expansion": "lactated Ringer's",
+  "subcategory": "dosing"
+ },
+ {
+  "abbrev": "IVF",
+  "expansion": "intravenous fluids",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "BIW",
+  "expansion": "twice weekly",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "TIW",
+  "expansion": "three times weekly",
+  "subcategory": "frequency"
+ },
+ {
+  "abbrev": "HEENT",
+  "expansion": "head, eyes, ears, nose, and throat",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "WNL",
+  "expansion": "within normal limits",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "ROM",
+  "expansion": "range of motion",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "NAD",
+  "expansion": "no acute distress",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "Hx",
+  "expansion": "history",
+  "subcategory": "general"
+ },
+ {
+  "abbrev": "Dx",
+  "expansion": "diagnosis",
+  "subcategory": "general"
+ },
+ {
+  "abbrev": "Tx",
+  "expansion": "treatment",
+  "subcategory": "general"
+ },
+ {
+  "abbrev": "Rx",
+  "expansion": "prescription",
+  "subcategory": "general"
+ },
+ {
+  "abbrev": "Sx",
+  "expansion": "symptoms",
+  "subcategory": "general"
+ },
+ {
+  "abbrev": "PMH",
+  "expansion": "past medical history",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "PSH",
+  "expansion": "past surgical history",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "FHx",
+  "expansion": "family history",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "SHx",
+  "expansion": "social history",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "SOB",
+  "expansion": "shortness of breath",
+  "subcategory": "symptoms"
+ },
+ {
+  "abbrev": "N/V",
+  "expansion": "nausea and vomiting",
+  "subcategory": "symptoms"
+ },
+ {
+  "abbrev": "ADL",
+  "expansion": "activities of daily living",
+  "subcategory": "functional status"
+ },
+ {
+  "abbrev": "PERRLA",
+  "expansion": "pupils equal, round, reactive to light and accommodation",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "CC",
+  "expansion": "chief complaint",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "HPI",
+  "expansion": "history of present illness",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "ROS",
+  "expansion": "review of systems",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "PE",
+  "expansion": "physical examination",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "BP",
+  "expansion": "blood pressure",
+  "subcategory": "vitals"
+ },
+ {
+  "abbrev": "HR",
+  "expansion": "heart rate",
+  "subcategory": "vitals"
+ },
+ {
+  "abbrev": "RR",
+  "expansion": "respiratory rate",
+  "subcategory": "vitals"
+ },
+ {
+  "abbrev": "O2 sat",
+  "expansion": "oxygen saturation",
+  "subcategory": "vitals"
+ },
+ {
+  "abbrev": "BMI",
+  "expansion": "body mass index",
+  "subcategory": "vitals"
+ },
+ {
+  "abbrev": "A&O",
+  "expansion": "alert and oriented",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "AAOx3",
+  "expansion": "awake, alert, and oriented times three",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "RRR",
+  "expansion": "regular rate and rhythm",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "CTAB",
+  "expansion": "clear to auscultation bilaterally",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "BS",
+  "expansion": "bowel sounds",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "NABS",
+  "expansion": "normoactive bowel sounds",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "S1S2",
+  "expansion": "first and second heart sounds",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "M/R/G",
+  "expansion": "murmurs, rubs, or gallops",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "EOMI",
+  "expansion": "extraocular movements intact",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "JVD",
+  "expansion": "jugular venous distension",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "LAD",
+  "expansion": "lymphadenopathy",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "HSM",
+  "expansion": "hepatosplenomegaly",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "CVA",
+  "expansion": "costovertebral angle",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "CN",
+  "expansion": "cranial nerves",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "DTR",
+  "expansion": "deep tendon reflexes",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "MAE",
+  "expansion": "moves all extremities",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "TTP",
+  "expansion": "tender to palpation",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "CCE",
+  "expansion": "clubbing, cyanosis, or edema",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "NTND",
+  "expansion": "nontender, nondistended",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "c/o",
+  "expansion": "complains of",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "h/o",
+  "expansion": "history of",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "r/o",
+  "expansion": "rule out",
+  "subcategory": "assessment"
+ },
+ {
+  "abbrev": "w/u",
+  "expansion": "workup",
+  "subcategory": "assessment"
+ },
+ {
+  "abbrev": "f/u",
+  "expansion": "follow-up",
+  "subcategory": "plan"
+ },
+ {
+  "abbrev": "DDx",
+  "expansion": "differential diagnosis",
+  "subcategory": "assessment"
+ },
+ {
+  "abbrev": "WD/WN",
+  "expansion": "well-developed, well-nourished",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "PCP",
+  "expansion": "primary care provider",
+  "subcategory": "general"
+ },
+ {
+  "abbrev": "ED",
+  "expansion": "emergency department",
+  "subcategory": "general"
+ },
+ {
+  "abbrev": "ER",
+  "expansion": "emergency room",
+  "subcategory": "general"
+ },
+ {
+  "abbrev": "OTC",
+  "expansion": "over the counter",
+  "subcategory": "medications"
+ },
+ {
+  "abbrev": "WBAT",
+  "expansion": "weight bearing as tolerated",
+  "subcategory": "orders"
+ },
+ {
+  "abbrev": "SOAP",
+  "expansion": "subjective, objective, assessment, plan",
+  "subcategory": "documentation"
+ },
+ {
+  "abbrev": "A/P",
+  "expansion": "assessment and plan",
+  "subcategory": "documentation"
+ },
+ {
+  "abbrev": "LMP",
+  "expansion": "last menstrual period",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "GERD",
+  "expansion": "gastroesophageal reflux disease",
+  "subcategory": "diagnoses"
+ },
+ {
+  "abbrev": "URI",
+  "expansion": "upper respiratory infection",
+  "subcategory": "diagnoses"
+ },
+ {
+  "abbrev": "UTI",
+  "expansion": "urinary tract infection",
+  "subcategory": "diagnoses"
+ },
+ {
+  "abbrev": "LOC",
+  "expansion": "loss of consciousness",
+  "subcategory": "symptoms"
+ },
+ {
+  "abbrev": "NC/AT",
+  "expansion": "normocephalic, atraumatic",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "PMHx",
+  "expansion": "past medical history",
+  "subcategory": "history"
+ },
+ {
+  "abbrev": "BMP",
+  "expansion": "basic metabolic panel",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "MI",
+  "expansion": "Myocardial Infarction",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "STEMI",
+  "expansion": "ST-Elevation Myocardial Infarction",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "NSTEMI",
+  "expansion": "Non-ST-Elevation Myocardial Infarction",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "ACS",
+  "expansion": "Acute Coronary Syndrome",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "CHF",
+  "expansion": "Congestive Heart Failure",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "HFrEF",
+  "expansion": "Heart Failure with reduced Ejection Fraction",
+  "subcategory": "heart failure"
+ },
+ {
+  "abbrev": "HFpEF",
+  "expansion": "Heart Failure with preserved Ejection Fraction",
+  "subcategory": "heart failure"
+ },
+ {
+  "abbrev": "CAD",
+  "expansion": "Coronary Artery Disease",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "IHD",
+  "expansion": "Ischemic Heart Disease",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "HTN",
+  "expansion": "Hypertension",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "AFib",
+  "expansion": "Atrial Fibrillation",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "AF",
+  "expansion": "Atrial Fibrillation",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "AFL",
+  "expansion": "Atrial Flutter",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "PVC",
+  "expansion": "Premature Ventricular Contraction",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "PAC",
+  "expansion": "Premature Atrial Contraction",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "SVT",
+  "expansion": "Supraventricular Tachycardia",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "VT",
+  "expansion": "Ventricular Tachycardia",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "VF",
+  "expansion": "Ventricular Fibrillation",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "PSVT",
+  "expansion": "Paroxysmal Supraventricular Tachycardia",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "WPW",
+  "expansion": "Wolff-Parkinson-White syndrome",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "AVNRT",
+  "expansion": "Atrioventricular Nodal Reentrant Tachycardia",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "AVRT",
+  "expansion": "Atrioventricular Reentrant Tachycardia",
+  "subcategory": "arrhythmia"
+ },
+ {
+  "abbrev": "LBBB",
+  "expansion": "Left Bundle Branch Block",
+  "subcategory": "conduction"
+ },
+ {
+  "abbrev": "RBBB",
+  "expansion": "Right Bundle Branch Block",
+  "subcategory": "conduction"
+ },
+ {
+  "abbrev": "LAFB",
+  "expansion": "Left Anterior Fascicular Block",
+  "subcategory": "conduction"
+ },
+ {
+  "abbrev": "AVB",
+  "expansion": "Atrioventricular Block",
+  "subcategory": "conduction"
+ },
+ {
+  "abbrev": "LVH",
+  "expansion": "Left Ventricular Hypertrophy",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "RVH",
+  "expansion": "Right Ventricular Hypertrophy",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "LAE",
+  "expansion": "Left Atrial Enlargement",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "EF",
+  "expansion": "Ejection Fraction",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "LVEF",
+  "expansion": "Left Ventricular Ejection Fraction",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "LVEDP",
+  "expansion": "Left Ventricular End-Diastolic Pressure",
+  "subcategory": "hemodynamics"
+ },
+ {
+  "abbrev": "CABG",
+  "expansion": "Coronary Artery Bypass Graft",
+  "subcategory": "procedures"
+ },
+ {
+  "abbrev": "PCI",
+  "expansion": "Percutaneous Coronary Intervention",
+  "subcategory": "procedures"
+ },
+ {
+  "abbrev": "PTCA",
+  "expansion": "Percutaneous Transluminal Coronary Angioplasty",
+  "subcategory": "procedures"
+ },
+ {
+  "abbrev": "TAVR",
+  "expansion": "Transcatheter Aortic Valve Replacement",
+  "subcategory": "procedures"
+ },
+ {
+  "abbrev": "TAVI",
+  "expansion": "Transcatheter Aortic Valve Implantation",
+  "subcategory": "procedures"
+ },
+ {
+  "abbrev": "ICD",
+  "expansion": "Implantable Cardioverter-Defibrillator",
+  "subcategory": "devices"
+ },
+ {
+  "abbrev": "CRT",
+  "expansion": "Cardiac Resynchronization Therapy",
+  "subcategory": "devices"
+ },
+ {
+  "abbrev": "PPM",
+  "expansion": "Permanent Pacemaker",
+  "subcategory": "devices"
+ },
+ {
+  "abbrev": "IABP",
+  "expansion": "Intra-Aortic Balloon Pump",
+  "subcategory": "devices"
+ },
+ {
+  "abbrev": "LVAD",
+  "expansion": "Left Ventricular Assist Device",
+  "subcategory": "devices"
+ },
+ {
+  "abbrev": "DVT",
+  "expansion": "Deep Vein Thrombosis",
+  "subcategory": "vascular"
+ },
+ {
+  "abbrev": "PAD",
+  "expansion": "Peripheral Arterial Disease",
+  "subcategory": "vascular"
+ },
+ {
+  "abbrev": "AAA",
+  "expansion": "Abdominal Aortic Aneurysm",
+  "subcategory": "vascular"
+ },
+ {
+  "abbrev": "JVP",
+  "expansion": "Jugular Venous Pressure",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "PMI",
+  "expansion": "Point of Maximal Impulse",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "S3",
+  "expansion": "Third Heart Sound",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "S4",
+  "expansion": "Fourth Heart Sound",
+  "subcategory": "exam"
+ },
+ {
+  "abbrev": "BNP",
+  "expansion": "B-type Natriuretic Peptide",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "NT-proBNP",
+  "expansion": "N-terminal pro B-type Natriuretic Peptide",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "CK-MB",
+  "expansion": "Creatine Kinase-MB",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "hs-cTn",
+  "expansion": "High-sensitivity Cardiac Troponin",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "TTE",
+  "expansion": "Transthoracic Echocardiogram",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "TEE",
+  "expansion": "Transesophageal Echocardiogram",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "ECG",
+  "expansion": "Electrocardiogram",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "EKG",
+  "expansion": "Electrocardiogram",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "CTA",
+  "expansion": "Computed Tomography Angiography",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "CCTA",
+  "expansion": "Coronary Computed Tomography Angiography",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "MPI",
+  "expansion": "Myocardial Perfusion Imaging",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "RCA",
+  "expansion": "Right Coronary Artery",
+  "subcategory": "anatomy"
+ },
+ {
+  "abbrev": "LCx",
+  "expansion": "Left Circumflex artery",
+  "subcategory": "anatomy"
+ },
+ {
+  "abbrev": "LMCA",
+  "expansion": "Left Main Coronary Artery",
+  "subcategory": "anatomy"
+ },
+ {
+  "abbrev": "LV",
+  "expansion": "Left Ventricle",
+  "subcategory": "anatomy"
+ },
+ {
+  "abbrev": "RV",
+  "expansion": "Right Ventricle",
+  "subcategory": "anatomy"
+ },
+ {
+  "abbrev": "LA",
+  "expansion": "Left Atrium",
+  "subcategory": "anatomy"
+ },
+ {
+  "abbrev": "RA",
+  "expansion": "Right Atrium",
+  "subcategory": "anatomy"
+ },
+ {
+  "abbrev": "AR",
+  "expansion": "Aortic Regurgitation",
+  "subcategory": "valvular"
+ },
+ {
+  "abbrev": "MS",
+  "expansion": "Mitral Stenosis",
+  "subcategory": "valvular"
+ },
+ {
+  "abbrev": "MR",
+  "expansion": "Mitral Regurgitation",
+  "subcategory": "valvular"
+ },
+ {
+  "abbrev": "MVP",
+  "expansion": "Mitral Valve Prolapse",
+  "subcategory": "valvular"
+ },
+ {
+  "abbrev": "TR",
+  "expansion": "Tricuspid Regurgitation",
+  "subcategory": "valvular"
+ },
+ {
+  "abbrev": "PFO",
+  "expansion": "Patent Foramen Ovale",
+  "subcategory": "congenital"
+ },
+ {
+  "abbrev": "ASD",
+  "expansion": "Atrial Septal Defect",
+  "subcategory": "congenital"
+ },
+ {
+  "abbrev": "VSD",
+  "expansion": "Ventricular Septal Defect",
+  "subcategory": "congenital"
+ },
+ {
+  "abbrev": "PAH",
+  "expansion": "Pulmonary Arterial Hypertension",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "PDA",
+  "expansion": "Patent Ductus Arteriosus",
+  "subcategory": "congenital"
+ },
+ {
+  "abbrev": "HCM",
+  "expansion": "Hypertrophic Cardiomyopathy",
+  "subcategory": "cardiomyopathy"
+ },
+ {
+  "abbrev": "DCM",
+  "expansion": "Dilated Cardiomyopathy",
+  "subcategory": "cardiomyopathy"
+ },
+ {
+  "abbrev": "CTO",
+  "expansion": "Chronic Total Occlusion",
+  "subcategory": "procedures"
+ },
+ {
+  "abbrev": "DES",
+  "expansion": "Drug-Eluting Stent",
+  "subcategory": "procedures"
+ },
+ {
+  "abbrev": "DAPT",
+  "expansion": "Dual Antiplatelet Therapy",
+  "subcategory": "pharmacology"
+ },
+ {
+  "abbrev": "DOAC",
+  "expansion": "Direct Oral Anticoagulant",
+  "subcategory": "pharmacology"
+ },
+ {
+  "abbrev": "HLD",
+  "expansion": "Hyperlipidemia",
+  "subcategory": "cardiology"
+ },
+ {
+  "abbrev": "COPD",
+  "expansion": "chronic obstructive pulmonary disease",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "ARDS",
+  "expansion": "acute respiratory distress syndrome",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "PNA",
+  "expansion": "pneumonia",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "CPAP",
+  "expansion": "continuous positive airway pressure",
+  "subcategory": "respiratory support"
+ },
+ {
+  "abbrev": "BiPAP",
+  "expansion": "bilevel positive airway pressure",
+  "subcategory": "respiratory support"
+ },
+ {
+  "abbrev": "ETT",
+  "expansion": "endotracheal tube",
+  "subcategory": "airway"
+ },
+ {
+  "abbrev": "ABG",
+  "expansion": "arterial blood gas",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "SpO2",
+  "expansion": "peripheral oxygen saturation",
+  "subcategory": "monitoring"
+ },
+ {
+  "abbrev": "OSA",
+  "expansion": "obstructive sleep apnea",
+  "subcategory": "sleep medicine"
+ },
+ {
+  "abbrev": "PFT",
+  "expansion": "pulmonary function test",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "DOE",
+  "expansion": "dyspnea on exertion",
+  "subcategory": "symptoms"
+ },
+ {
+  "abbrev": "NIV",
+  "expansion": "noninvasive ventilation",
+  "subcategory": "respiratory support"
+ },
+ {
+  "abbrev": "NPPV",
+  "expansion": "noninvasive positive pressure ventilation",
+  "subcategory": "respiratory support"
+ },
+ {
+  "abbrev": "HFNC",
+  "expansion": "high-flow nasal cannula",
+  "subcategory": "respiratory support"
+ },
+ {
+  "abbrev": "NC",
+  "expansion": "nasal cannula",
+  "subcategory": "respiratory support"
+ },
+ {
+  "abbrev": "FiO2",
+  "expansion": "fraction of inspired oxygen",
+  "subcategory": "mechanical ventilation"
+ },
+ {
+  "abbrev": "PEEP",
+  "expansion": "positive end-expiratory pressure",
+  "subcategory": "mechanical ventilation"
+ },
+ {
+  "abbrev": "PIP",
+  "expansion": "peak inspiratory pressure",
+  "subcategory": "mechanical ventilation"
+ },
+ {
+  "abbrev": "MV",
+  "expansion": "mechanical ventilation",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "SIMV",
+  "expansion": "synchronized intermittent mandatory ventilation",
+  "subcategory": "mechanical ventilation"
+ },
+ {
+  "abbrev": "PSV",
+  "expansion": "pressure support ventilation",
+  "subcategory": "mechanical ventilation"
+ },
+ {
+  "abbrev": "PCV",
+  "expansion": "pressure control ventilation",
+  "subcategory": "mechanical ventilation"
+ },
+ {
+  "abbrev": "SBT",
+  "expansion": "spontaneous breathing trial",
+  "subcategory": "mechanical ventilation"
+ },
+ {
+  "abbrev": "ARF",
+  "expansion": "acute respiratory failure",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "AHRF",
+  "expansion": "acute hypoxemic respiratory failure",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "IPF",
+  "expansion": "idiopathic pulmonary fibrosis",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "ILD",
+  "expansion": "interstitial lung disease",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "PH",
+  "expansion": "pulmonary hypertension",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "CF",
+  "expansion": "cystic fibrosis",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "TB",
+  "expansion": "tuberculosis",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "LTBI",
+  "expansion": "latent tuberculosis infection",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "HAP",
+  "expansion": "hospital-acquired pneumonia",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "VAP",
+  "expansion": "ventilator-associated pneumonia",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "VTE",
+  "expansion": "venous thromboembolism",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "CTPA",
+  "expansion": "CT pulmonary angiogram",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "CXR",
+  "expansion": "chest x-ray",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "HRCT",
+  "expansion": "high-resolution computed tomography",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "VQ",
+  "expansion": "ventilation-perfusion scan",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "FEV1",
+  "expansion": "forced expiratory volume in one second",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "FVC",
+  "expansion": "forced vital capacity",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "DLCO",
+  "expansion": "diffusing capacity of the lungs for carbon monoxide",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "TLC",
+  "expansion": "total lung capacity",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "PEFR",
+  "expansion": "peak expiratory flow rate",
+  "subcategory": "diagnostics"
+ },
+ {
+  "abbrev": "PaO2",
+  "expansion": "partial pressure of arterial oxygen",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "PaCO2",
+  "expansion": "partial pressure of arterial carbon dioxide",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "SaO2",
+  "expansion": "arterial oxygen saturation",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "AaDO2",
+  "expansion": "alveolar-arterial oxygen gradient",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "VBG",
+  "expansion": "venous blood gas",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "BAL",
+  "expansion": "bronchoalveolar lavage",
+  "subcategory": "procedures"
+ },
+ {
+  "abbrev": "EBUS",
+  "expansion": "endobronchial ultrasound",
+  "subcategory": "procedures"
+ },
+ {
+  "abbrev": "ECMO",
+  "expansion": "extracorporeal membrane oxygenation",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "VV ECMO",
+  "expansion": "venovenous extracorporeal membrane oxygenation",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "CVC",
+  "expansion": "central venous catheter",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "CVP",
+  "expansion": "central venous pressure",
+  "subcategory": "monitoring"
+ },
+ {
+  "abbrev": "MAP",
+  "expansion": "mean arterial pressure",
+  "subcategory": "monitoring"
+ },
+ {
+  "abbrev": "ETCO2",
+  "expansion": "end-tidal carbon dioxide",
+  "subcategory": "monitoring"
+ },
+ {
+  "abbrev": "MDI",
+  "expansion": "metered-dose inhaler",
+  "subcategory": "pharmacology"
+ },
+ {
+  "abbrev": "ICS",
+  "expansion": "inhaled corticosteroid",
+  "subcategory": "pharmacology"
+ },
+ {
+  "abbrev": "LABA",
+  "expansion": "long-acting beta agonist",
+  "subcategory": "pharmacology"
+ },
+ {
+  "abbrev": "LAMA",
+  "expansion": "long-acting muscarinic antagonist",
+  "subcategory": "pharmacology"
+ },
+ {
+  "abbrev": "SABA",
+  "expansion": "short-acting beta agonist",
+  "subcategory": "pharmacology"
+ },
+ {
+  "abbrev": "DPI",
+  "expansion": "dry powder inhaler",
+  "subcategory": "pharmacology"
+ },
+ {
+  "abbrev": "AECOPD",
+  "expansion": "acute exacerbation of chronic obstructive pulmonary disease",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "WOB",
+  "expansion": "work of breathing",
+  "subcategory": "critical care"
+ },
+ {
+  "abbrev": "NSCLC",
+  "expansion": "non-small cell lung cancer",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "SCLC",
+  "expansion": "small cell lung cancer",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "SPN",
+  "expansion": "solitary pulmonary nodule",
+  "subcategory": "pulmonology"
+ },
+ {
+  "abbrev": "OHS",
+  "expansion": "obesity hypoventilation syndrome",
+  "subcategory": "sleep medicine"
+ },
+ {
+  "abbrev": "AHI",
+  "expansion": "apnea-hypopnea index",
+  "subcategory": "sleep medicine"
+ },
+ {
+  "abbrev": "IBD",
+  "expansion": "inflammatory bowel disease",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "IBS",
+  "expansion": "irritable bowel syndrome",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "UGIB",
+  "expansion": "upper gastrointestinal bleed",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "LGIB",
+  "expansion": "lower gastrointestinal bleed",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "GIB",
+  "expansion": "gastrointestinal bleed",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "PUD",
+  "expansion": "peptic ulcer disease",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "PPI",
+  "expansion": "proton pump inhibitor",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "EGD",
+  "expansion": "esophagogastroduodenoscopy",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "ERCP",
+  "expansion": "endoscopic retrograde cholangiopancreatography",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "EUS",
+  "expansion": "endoscopic ultrasound",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "NAFLD",
+  "expansion": "non-alcoholic fatty liver disease",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "NASH",
+  "expansion": "non-alcoholic steatohepatitis",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "MASLD",
+  "expansion": "metabolic dysfunction-associated steatotic liver disease",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "HCC",
+  "expansion": "hepatocellular carcinoma",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "LFT",
+  "expansion": "liver function test",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "LFTs",
+  "expansion": "liver function tests",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "ALT",
+  "expansion": "alanine aminotransferase",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "AST",
+  "expansion": "aspartate aminotransferase",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "ALP",
+  "expansion": "alkaline phosphatase",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "GGT",
+  "expansion": "gamma-glutamyl transferase",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "TBili",
+  "expansion": "total bilirubin",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "SBP",
+  "expansion": "spontaneous bacterial peritonitis",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "HE",
+  "expansion": "hepatic encephalopathy",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "TIPS",
+  "expansion": "transjugular intrahepatic portosystemic shunt",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "PSC",
+  "expansion": "primary sclerosing cholangitis",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "PBC",
+  "expansion": "primary biliary cholangitis",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "CD",
+  "expansion": "Crohn disease",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "UC",
+  "expansion": "ulcerative colitis",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "BRBPR",
+  "expansion": "bright red blood per rectum",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "FOBT",
+  "expansion": "fecal occult blood test",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "FIT",
+  "expansion": "fecal immunochemical test",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "CDI",
+  "expansion": "Clostridioides difficile infection",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "SBO",
+  "expansion": "small bowel obstruction",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "LBO",
+  "expansion": "large bowel obstruction",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "CRC",
+  "expansion": "colorectal cancer",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "IBS-D",
+  "expansion": "irritable bowel syndrome with diarrhea",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "IBS-C",
+  "expansion": "irritable bowel syndrome with constipation",
+  "subcategory": "GI"
+ },
+ {
+  "abbrev": "NAFL",
+  "expansion": "non-alcoholic fatty liver",
+  "subcategory": "GI/hepatology"
+ },
+ {
+  "abbrev": "CKD",
+  "expansion": "chronic kidney disease",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "ESRD",
+  "expansion": "end-stage renal disease",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "AKI",
+  "expansion": "acute kidney injury",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "ATN",
+  "expansion": "acute tubular necrosis",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "AIN",
+  "expansion": "acute interstitial nephritis",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "GFR",
+  "expansion": "glomerular filtration rate",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "eGFR",
+  "expansion": "estimated glomerular filtration rate",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "BUN",
+  "expansion": "blood urea nitrogen",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "Cr",
+  "expansion": "creatinine",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "HD",
+  "expansion": "hemodialysis",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "PD",
+  "expansion": "peritoneal dialysis",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "CRRT",
+  "expansion": "continuous renal replacement therapy",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "RRT",
+  "expansion": "renal replacement therapy",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "AVF",
+  "expansion": "arteriovenous fistula",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "AVG",
+  "expansion": "arteriovenous graft",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "RTA",
+  "expansion": "renal tubular acidosis",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "ADPKD",
+  "expansion": "autosomal dominant polycystic kidney disease",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "FSGS",
+  "expansion": "focal segmental glomerulosclerosis",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "GN",
+  "expansion": "glomerulonephritis",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "RPGN",
+  "expansion": "rapidly progressive glomerulonephritis",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "UACR",
+  "expansion": "urine albumin-to-creatinine ratio",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "FENa",
+  "expansion": "fractional excretion of sodium",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "FEUrea",
+  "expansion": "fractional excretion of urea",
+  "subcategory": "renal"
+ },
+ {
+  "abbrev": "UA",
+  "expansion": "urinalysis",
+  "subcategory": "labs"
+ },
+ {
+  "abbrev": "BPH",
+  "expansion": "benign prostatic hyperplasia",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "LUTS",
+  "expansion": "lower urinary tract symptoms",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "PSA",
+  "expansion": "prostate-specific antigen",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "CAUTI",
+  "expansion": "catheter-associated urinary tract infection",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "ESWL",
+  "expansion": "extracorporeal shock wave lithotripsy",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "TURP",
+  "expansion": "transurethral resection of the prostate",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "TURBT",
+  "expansion": "transurethral resection of bladder tumor",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "UPJ",
+  "expansion": "ureteropelvic junction",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "VUR",
+  "expansion": "vesicoureteral reflux",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "OAB",
+  "expansion": "overactive bladder",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "SUI",
+  "expansion": "stress urinary incontinence",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "RCC",
+  "expansion": "renal cell carcinoma",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "Foley",
+  "expansion": "Foley catheter",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "KUB",
+  "expansion": "kidneys, ureters, and bladder radiograph",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "PVR",
+  "expansion": "post-void residual",
+  "subcategory": "GU"
+ },
+ {
+  "abbrev": "HCTZ",
+  "expansion": "hydrochlorothiazide",
+  "subcategory": "medications"
+ },
+ {
+  "abbrev": "TIA",
+  "expansion": "transient ischemic attack",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "TBI",
+  "expansion": "traumatic brain injury",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "SAH",
+  "expansion": "subarachnoid hemorrhage",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "ICH",
+  "expansion": "intracerebral hemorrhage",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "SDH",
+  "expansion": "subdural hematoma",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "EDH",
+  "expansion": "epidural hematoma",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "IVH",
+  "expansion": "intraventricular hemorrhage",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "ALS",
+  "expansion": "amyotrophic lateral sclerosis",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "GCS",
+  "expansion": "Glasgow Coma Scale",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "AMS",
+  "expansion": "altered mental status",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "MMSE",
+  "expansion": "Mini-Mental State Examination",
+  "subcategory": "neuropsychology"
+ },
+ {
+  "abbrev": "MoCA",
+  "expansion": "Montreal Cognitive Assessment",
+  "subcategory": "neuropsychology"
+ },
+ {
+  "abbrev": "ECT",
+  "expansion": "electroconvulsive therapy",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "GAD",
+  "expansion": "generalized anxiety disorder",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "MDD",
+  "expansion": "major depressive disorder",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "OCD",
+  "expansion": "obsessive-compulsive disorder",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "PTSD",
+  "expansion": "post-traumatic stress disorder",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "ADHD",
+  "expansion": "attention-deficit/hyperactivity disorder",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "BPD",
+  "expansion": "borderline personality disorder",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "SAD",
+  "expansion": "seasonal affective disorder",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "SI",
+  "expansion": "suicidal ideation",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "HI",
+  "expansion": "homicidal ideation",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "AVH",
+  "expansion": "auditory and visual hallucinations",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "NMS",
+  "expansion": "neuroleptic malignant syndrome",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "SSRI",
+  "expansion": "selective serotonin reuptake inhibitor",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "SNRI",
+  "expansion": "serotonin-norepinephrine reuptake inhibitor",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "TCA",
+  "expansion": "tricyclic antidepressant",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "MAOI",
+  "expansion": "monoamine oxidase inhibitor",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "CBT",
+  "expansion": "cognitive behavioral therapy",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "DBT",
+  "expansion": "dialectical behavior therapy",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "MSE",
+  "expansion": "mental status examination",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "GBS",
+  "expansion": "Guillain-Barre syndrome",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "CIDP",
+  "expansion": "chronic inflammatory demyelinating polyneuropathy",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "CP",
+  "expansion": "cerebral palsy",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "NPH",
+  "expansion": "normal pressure hydrocephalus",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "ICP",
+  "expansion": "intracranial pressure",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "CSF",
+  "expansion": "cerebrospinal fluid",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "EEG",
+  "expansion": "electroencephalogram",
+  "subcategory": "neurodiagnostics"
+ },
+ {
+  "abbrev": "EMG",
+  "expansion": "electromyography",
+  "subcategory": "neurodiagnostics"
+ },
+ {
+  "abbrev": "NCS",
+  "expansion": "nerve conduction study",
+  "subcategory": "neurodiagnostics"
+ },
+ {
+  "abbrev": "LP",
+  "expansion": "lumbar puncture",
+  "subcategory": "neurodiagnostics"
+ },
+ {
+  "abbrev": "EVD",
+  "expansion": "external ventricular drain",
+  "subcategory": "neurosurgery"
+ },
+ {
+  "abbrev": "VP",
+  "expansion": "ventriculoperitoneal (shunt)",
+  "subcategory": "neurosurgery"
+ },
+ {
+  "abbrev": "DBS",
+  "expansion": "deep brain stimulation",
+  "subcategory": "neurosurgery"
+ },
+ {
+  "abbrev": "tPA",
+  "expansion": "tissue plasminogen activator",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "NIHSS",
+  "expansion": "National Institutes of Health Stroke Scale",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "MCA",
+  "expansion": "middle cerebral artery",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "ACA",
+  "expansion": "anterior cerebral artery",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "AVM",
+  "expansion": "arteriovenous malformation",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "MRA",
+  "expansion": "MR angiography",
+  "subcategory": "neurodiagnostics"
+ },
+ {
+  "abbrev": "DWI",
+  "expansion": "diffusion-weighted imaging",
+  "subcategory": "neurodiagnostics"
+ },
+ {
+  "abbrev": "GTC",
+  "expansion": "generalized tonic-clonic (seizure)",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "AED",
+  "expansion": "antiepileptic drug",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "SE",
+  "expansion": "status epilepticus",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "PNES",
+  "expansion": "psychogenic non-epileptic seizure",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "RLS",
+  "expansion": "restless legs syndrome",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "UMN",
+  "expansion": "upper motor neuron",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "LMN",
+  "expansion": "lower motor neuron",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "FND",
+  "expansion": "functional neurological disorder",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "MCI",
+  "expansion": "mild cognitive impairment",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "FTD",
+  "expansion": "frontotemporal dementia",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "DLB",
+  "expansion": "dementia with Lewy bodies",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "TN",
+  "expansion": "trigeminal neuralgia",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "CIS",
+  "expansion": "clinically isolated syndrome",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "BPAD",
+  "expansion": "bipolar affective disorder",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "AH",
+  "expansion": "auditory hallucinations",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "VH",
+  "expansion": "visual hallucinations",
+  "subcategory": "psychiatry"
+ },
+ {
+  "abbrev": "HA",
+  "expansion": "headache",
+  "subcategory": "neurology"
+ },
+ {
+  "abbrev": "DM",
+  "expansion": "diabetes mellitus",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "T1DM",
+  "expansion": "type 1 diabetes mellitus",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "T2DM",
+  "expansion": "type 2 diabetes mellitus",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "DKA",
+  "expansion": "diabetic ketoacidosis",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "HHS",
+  "expansion": "hyperosmolar hyperglycemic state",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "GDM",
+  "expansion": "gestational diabetes mellitus",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "FBG",
+  "expansion": "fasting blood glucose",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "FPG",
+  "expansion": "fasting plasma glucose",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "OGTT",
+  "expansion": "oral glucose tolerance test",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "HbA1c",
+  "expansion": "hemoglobin A1c (glycated hemoglobin)",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "A1C",
+  "expansion": "glycated hemoglobin",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "DKD",
+  "expansion": "diabetic kidney disease",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "TSH",
+  "expansion": "thyroid-stimulating hormone",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "T3",
+  "expansion": "triiodothyronine",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "T4",
+  "expansion": "thyroxine",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "FT4",
+  "expansion": "free thyroxine",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "FT3",
+  "expansion": "free triiodothyronine",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "TPO",
+  "expansion": "thyroid peroxidase antibody",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "TRAb",
+  "expansion": "thyrotropin receptor antibody",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "TgAb",
+  "expansion": "thyroglobulin antibody",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "PTH",
+  "expansion": "parathyroid hormone",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "ACTH",
+  "expansion": "adrenocorticotropic hormone",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "ADH",
+  "expansion": "antidiuretic hormone",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "SIADH",
+  "expansion": "syndrome of inappropriate antidiuretic hormone secretion",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "DI",
+  "expansion": "diabetes insipidus",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "GH",
+  "expansion": "growth hormone",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "IGF-1",
+  "expansion": "insulin-like growth factor 1",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "FSH",
+  "expansion": "follicle-stimulating hormone",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "LH",
+  "expansion": "luteinizing hormone",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "PRL",
+  "expansion": "prolactin",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "PCOS",
+  "expansion": "polycystic ovary syndrome",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "CAH",
+  "expansion": "congenital adrenal hyperplasia",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "MEN",
+  "expansion": "multiple endocrine neoplasia",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "DEXA",
+  "expansion": "dual-energy x-ray absorptiometry",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "BMD",
+  "expansion": "bone mineral density",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "25-OH-D",
+  "expansion": "25-hydroxyvitamin D",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "DHEA-S",
+  "expansion": "dehydroepiandrosterone sulfate",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "BG",
+  "expansion": "blood glucose",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "CGM",
+  "expansion": "continuous glucose monitor",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "SGLT2",
+  "expansion": "sodium-glucose cotransporter 2",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "GLP-1",
+  "expansion": "glucagon-like peptide 1",
+  "subcategory": "endocrine"
+ },
+ {
+  "abbrev": "WBC",
+  "expansion": "white blood cell count",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "RBC",
+  "expansion": "red blood cell count",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "Hgb",
+  "expansion": "hemoglobin",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "Hct",
+  "expansion": "hematocrit",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "MCV",
+  "expansion": "mean corpuscular volume",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "MCH",
+  "expansion": "mean corpuscular hemoglobin",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "MCHC",
+  "expansion": "mean corpuscular hemoglobin concentration",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "RDW",
+  "expansion": "red cell distribution width",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "PLT",
+  "expansion": "platelet count",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "MPV",
+  "expansion": "mean platelet volume",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "ANC",
+  "expansion": "absolute neutrophil count",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "ALC",
+  "expansion": "absolute lymphocyte count",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "INR",
+  "expansion": "international normalized ratio",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "PT",
+  "expansion": "prothrombin time",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "PTT",
+  "expansion": "partial thromboplastin time",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "aPTT",
+  "expansion": "activated partial thromboplastin time",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "DIC",
+  "expansion": "disseminated intravascular coagulation",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "HIT",
+  "expansion": "heparin-induced thrombocytopenia",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "ITP",
+  "expansion": "immune thrombocytopenic purpura",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "HUS",
+  "expansion": "hemolytic uremic syndrome",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "IDA",
+  "expansion": "iron deficiency anemia",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "G6PD",
+  "expansion": "glucose-6-phosphate dehydrogenase",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "SCD",
+  "expansion": "sickle cell disease",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "TIBC",
+  "expansion": "total iron-binding capacity",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "LDH",
+  "expansion": "lactate dehydrogenase",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "LMWH",
+  "expansion": "low-molecular-weight heparin",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "vWF",
+  "expansion": "von Willebrand factor",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "retic",
+  "expansion": "reticulocyte count",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "PRBC",
+  "expansion": "packed red blood cells",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "FFP",
+  "expansion": "fresh frozen plasma",
+  "subcategory": "hematology"
+ },
+ {
+  "abbrev": "BMT",
+  "expansion": "bone marrow transplant",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "HSCT",
+  "expansion": "hematopoietic stem cell transplant",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "AML",
+  "expansion": "acute myeloid leukemia",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "ALL",
+  "expansion": "acute lymphoblastic leukemia",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "CML",
+  "expansion": "chronic myeloid leukemia",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "CLL",
+  "expansion": "chronic lymphocytic leukemia",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "HL",
+  "expansion": "Hodgkin lymphoma",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "NHL",
+  "expansion": "non-Hodgkin lymphoma",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "DLBCL",
+  "expansion": "diffuse large B-cell lymphoma",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "MM",
+  "expansion": "multiple myeloma",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "MDS",
+  "expansion": "myelodysplastic syndrome",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "MPN",
+  "expansion": "myeloproliferative neoplasm",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "SD",
+  "expansion": "stable disease",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "MRD",
+  "expansion": "minimal residual disease",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "ECOG",
+  "expansion": "Eastern Cooperative Oncology Group performance status",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "CEA",
+  "expansion": "carcinoembryonic antigen",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "AFP",
+  "expansion": "alpha-fetoprotein",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "CA-125",
+  "expansion": "cancer antigen 125",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "CA 19-9",
+  "expansion": "cancer antigen 19-9",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "TNM",
+  "expansion": "tumor, node, metastasis staging",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "CTx",
+  "expansion": "chemotherapy",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "XRT",
+  "expansion": "radiation therapy",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "IO",
+  "expansion": "immuno-oncology (immunotherapy)",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "TKI",
+  "expansion": "tyrosine kinase inhibitor",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "CAR-T",
+  "expansion": "chimeric antigen receptor T-cell therapy",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "GVHD",
+  "expansion": "graft-versus-host disease",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "FN",
+  "expansion": "febrile neutropenia",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "TLS",
+  "expansion": "tumor lysis syndrome",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "PFS",
+  "expansion": "progression-free survival",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "mets",
+  "expansion": "metastases",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "SPEP",
+  "expansion": "serum protein electrophoresis",
+  "subcategory": "oncology"
+ },
+ {
+  "abbrev": "CMP",
+  "expansion": "comprehensive metabolic panel",
+  "subcategory": "labs & diagnostics"
+ },
+ {
+  "abbrev": "CT",
+  "expansion": "computed tomography",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "MRI",
+  "expansion": "magnetic resonance imaging",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "US",
+  "expansion": "ultrasound",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "PET",
+  "expansion": "positron emission tomography",
+  "subcategory": "imaging"
+ },
+ {
+  "abbrev": "Na",
+  "expansion": "sodium",
+  "subcategory": "chemistry labs"
+ },
+ {
+  "abbrev": "K",
+  "expansion": "potassium",
+  "subcategory": "chemistry labs"
+ },
+ {
+  "abbrev": "Cl",
+  "expansion": "chloride",
+  "subcategory": "chemistry labs"
+ },
+ {
+  "abbrev": "HCO3",
+  "expansion": "bicarbonate",
+  "subcategory": "chemistry labs"
+ },
+ {
+  "abbrev": "Ca",
+  "expansion": "calcium",
+  "subcategory": "chemistry labs"
+ },
+ {
+  "abbrev": "Phos",
+  "expansion": "phosphorus",
+  "subcategory": "chemistry labs"
+ },
+ {
+  "abbrev": "Gluc",
+  "expansion": "glucose",
+  "subcategory": "chemistry labs"
+ },
+ {
+  "abbrev": "ESR",
+  "expansion": "erythrocyte sedimentation rate",
+  "subcategory": "inflammatory markers"
+ },
+ {
+  "abbrev": "CRP",
+  "expansion": "C-reactive protein",
+  "subcategory": "inflammatory markers"
+ },
+ {
+  "abbrev": "Alb",
+  "expansion": "albumin",
+  "subcategory": "chemistry labs"
+ },
+ {
+  "abbrev": "Trop",
+  "expansion": "troponin",
+  "subcategory": "cardiac biomarkers"
+ },
+ {
+  "abbrev": "CK",
+  "expansion": "creatine kinase",
+  "subcategory": "cardiac biomarkers"
+ },
+ {
+  "abbrev": "TnI",
+  "expansion": "troponin I",
+  "subcategory": "cardiac biomarkers"
+ },
+ {
+  "abbrev": "TnT",
+  "expansion": "troponin T",
+  "subcategory": "cardiac biomarkers"
+ },
+ {
+  "abbrev": "LDL",
+  "expansion": "low-density lipoprotein",
+  "subcategory": "lipid panel"
+ },
+ {
+  "abbrev": "HDL",
+  "expansion": "high-density lipoprotein",
+  "subcategory": "lipid panel"
+ },
+ {
+  "abbrev": "TG",
+  "expansion": "triglycerides",
+  "subcategory": "lipid panel"
+ },
+ {
+  "abbrev": "TChol",
+  "expansion": "total cholesterol",
+  "subcategory": "lipid panel"
+ },
+ {
+  "abbrev": "HCG",
+  "expansion": "human chorionic gonadotropin",
+  "subcategory": "endocrine labs"
+ },
+ {
+  "abbrev": "ANA",
+  "expansion": "antinuclear antibody",
+  "subcategory": "immunology labs"
+ },
+ {
+  "abbrev": "RF",
+  "expansion": "rheumatoid factor",
+  "subcategory": "immunology labs"
+ },
+ {
+  "abbrev": "HBsAg",
+  "expansion": "hepatitis B surface antigen",
+  "subcategory": "serology labs"
+ },
+ {
+  "abbrev": "ABO",
+  "expansion": "ABO blood group typing",
+  "subcategory": "blood bank"
+ },
+ {
+  "abbrev": "T&S",
+  "expansion": "type and screen",
+  "subcategory": "blood bank"
+ },
+ {
+  "abbrev": "C&S",
+  "expansion": "culture and sensitivity",
+  "subcategory": "microbiology"
+ },
+ {
+  "abbrev": "BCx",
+  "expansion": "blood culture",
+  "subcategory": "microbiology"
+ },
+ {
+  "abbrev": "UCx",
+  "expansion": "urine culture",
+  "subcategory": "microbiology"
+ },
+ {
+  "abbrev": "BhCG",
+  "expansion": "beta human chorionic gonadotropin",
+  "subcategory": "endocrine labs"
+ },
+ {
+  "abbrev": "D-dimer",
+  "expansion": "D-dimer",
+  "subcategory": "coagulation labs"
+ },
+ {
+  "abbrev": "Lactate",
+  "expansion": "serum lactate",
+  "subcategory": "chemistry labs"
+ },
+ {
+  "abbrev": "Ferritin",
+  "expansion": "serum ferritin",
+  "subcategory": "hematology labs"
+ },
+ {
+  "abbrev": "UDS",
+  "expansion": "urine drug screen",
+  "subcategory": "toxicology labs"
+ },
+ {
+  "abbrev": "ASA",
+  "expansion": "acetylsalicylic acid (aspirin)",
+  "subcategory": "analgesics/antiplatelet"
+ },
+ {
+  "abbrev": "APAP",
+  "expansion": "acetaminophen (paracetamol)",
+  "subcategory": "analgesics"
+ },
+ {
+  "abbrev": "NSAID",
+  "expansion": "nonsteroidal anti-inflammatory drug",
+  "subcategory": "analgesics/drug class"
+ },
+ {
+  "abbrev": "ACEI",
+  "expansion": "angiotensin-converting enzyme inhibitor",
+  "subcategory": "cardiovascular drug class"
+ },
+ {
+  "abbrev": "ARB",
+  "expansion": "angiotensin II receptor blocker",
+  "subcategory": "cardiovascular drug class"
+ },
+ {
+  "abbrev": "CCB",
+  "expansion": "calcium channel blocker",
+  "subcategory": "cardiovascular drug class"
+ },
+ {
+  "abbrev": "ABX",
+  "expansion": "antibiotics",
+  "subcategory": "antimicrobials"
+ },
+ {
+  "abbrev": "PCN",
+  "expansion": "penicillin",
+  "subcategory": "antimicrobials"
+ },
+ {
+  "abbrev": "TPN",
+  "expansion": "total parenteral nutrition",
+  "subcategory": "nutrition/IV"
+ },
+ {
+  "abbrev": "KCl",
+  "expansion": "potassium chloride",
+  "subcategory": "electrolytes"
+ },
+ {
+  "abbrev": "MgSO4",
+  "expansion": "magnesium sulfate",
+  "subcategory": "electrolytes"
+ },
+ {
+  "abbrev": "NaCl",
+  "expansion": "sodium chloride",
+  "subcategory": "electrolytes/fluids"
+ },
+ {
+  "abbrev": "NaHCO3",
+  "expansion": "sodium bicarbonate",
+  "subcategory": "electrolytes"
+ },
+ {
+  "abbrev": "NTG",
+  "expansion": "nitroglycerin",
+  "subcategory": "cardiovascular"
+ },
+ {
+  "abbrev": "UFH",
+  "expansion": "unfractionated heparin",
+  "subcategory": "anticoagulants"
+ },
+ {
+  "abbrev": "NOAC",
+  "expansion": "novel/non-vitamin K oral anticoagulant",
+  "subcategory": "anticoagulants"
+ },
+ {
+  "abbrev": "HRT",
+  "expansion": "hormone replacement therapy",
+  "subcategory": "hormonal"
+ },
+ {
+  "abbrev": "SAMA",
+  "expansion": "short-acting muscarinic antagonist",
+  "subcategory": "pulmonary drug class"
+ },
+ {
+  "abbrev": "PPD",
+  "expansion": "purified protein derivative",
+  "subcategory": "immunology/testing"
+ },
+ {
+  "abbrev": "MME",
+  "expansion": "morphine milligram equivalent",
+  "subcategory": "analgesia/dosing"
+ },
+ {
+  "abbrev": "MSO4",
+  "expansion": "morphine sulfate",
+  "subcategory": "analgesics/opioids"
+ },
+ {
+  "abbrev": "HYDROmorphone",
+  "expansion": "hydromorphone",
+  "subcategory": "analgesics/opioids"
+ },
+ {
+  "abbrev": "H2RA",
+  "expansion": "histamine-2 receptor antagonist",
+  "subcategory": "GI drug class"
+ },
+ {
+  "abbrev": "BB",
+  "expansion": "beta blocker",
+  "subcategory": "cardiovascular drug class"
+ },
+ {
+  "abbrev": "CNI",
+  "expansion": "calcineurin inhibitor",
+  "subcategory": "immunosuppressants"
+ },
+ {
+  "abbrev": "DMARD",
+  "expansion": "disease-modifying antirheumatic drug",
+  "subcategory": "rheumatology drug class"
+ },
+ {
+  "abbrev": "MTX",
+  "expansion": "methotrexate",
+  "subcategory": "immunosuppressant/chemo"
+ },
+ {
+  "abbrev": "MMF",
+  "expansion": "mycophenolate mofetil",
+  "subcategory": "immunosuppressants"
+ },
+ {
+  "abbrev": "TNF",
+  "expansion": "tumor necrosis factor inhibitor",
+  "subcategory": "biologics"
+ },
+ {
+  "abbrev": "BZD",
+  "expansion": "benzodiazepine",
+  "subcategory": "psychiatric/sedatives"
+ },
+ {
+  "abbrev": "SGLT2i",
+  "expansion": "sodium-glucose cotransporter-2 inhibitor",
+  "subcategory": "antidiabetic drug class"
+ },
+ {
+  "abbrev": "DPP4i",
+  "expansion": "dipeptidyl peptidase-4 inhibitor",
+  "subcategory": "antidiabetic drug class"
+ },
+ {
+  "abbrev": "GLP1",
+  "expansion": "glucagon-like peptide-1 receptor agonist",
+  "subcategory": "antidiabetic drug class"
+ },
+ {
+  "abbrev": "TZD",
+  "expansion": "thiazolidinedione",
+  "subcategory": "antidiabetic drug class"
+ },
+ {
+  "abbrev": "ISS",
+  "expansion": "insulin sliding scale",
+  "subcategory": "antidiabetic/insulin"
+ },
+ {
+  "abbrev": "ADT",
+  "expansion": "androgen deprivation therapy",
+  "subcategory": "oncology drug class"
+ },
+ {
+  "abbrev": "HAART",
+  "expansion": "highly active antiretroviral therapy",
+  "subcategory": "antivirals"
+ },
+ {
+  "abbrev": "ART",
+  "expansion": "antiretroviral therapy",
+  "subcategory": "antivirals"
+ },
+ {
+  "abbrev": "IVIG",
+  "expansion": "intravenous immunoglobulin",
+  "subcategory": "immunology"
+ },
+ {
+  "abbrev": "PPN",
+  "expansion": "peripheral parenteral nutrition",
+  "subcategory": "nutrition/IV"
+ },
+ {
+  "abbrev": "SQ",
+  "expansion": "subcutaneous",
+  "subcategory": "route of administration"
+ },
+ {
+  "abbrev": "EC",
+  "expansion": "enteric coated",
+  "subcategory": "formulation"
+ },
+ {
+  "abbrev": "XR",
+  "expansion": "extended release",
+  "subcategory": "formulation"
+ },
+ {
+  "abbrev": "SR",
+  "expansion": "sustained release",
+  "subcategory": "formulation"
+ },
+ {
+  "abbrev": "IR",
+  "expansion": "immediate release",
+  "subcategory": "formulation"
+ },
+ {
+  "abbrev": "PCN-VK",
+  "expansion": "penicillin V potassium",
+  "subcategory": "antimicrobials"
+ },
+ {
+  "abbrev": "TMP-SMX",
+  "expansion": "trimethoprim-sulfamethoxazole",
+  "subcategory": "antimicrobials"
+ },
+ {
+  "abbrev": "FQ",
+  "expansion": "fluoroquinolone",
+  "subcategory": "antimicrobials"
+ },
+ {
+  "abbrev": "AmB",
+  "expansion": "amphotericin B",
+  "subcategory": "antifungals"
+ },
+ {
+  "abbrev": "5-FU",
+  "expansion": "5-fluorouracil",
+  "subcategory": "oncology/chemo"
+ },
+ {
+  "abbrev": "HFA",
+  "expansion": "hydrofluoroalkane (inhaler propellant)",
+  "subcategory": "drug delivery"
+ },
+ {
+  "abbrev": "C-section",
+  "expansion": "Cesarean section",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "APGAR",
+  "expansion": "Appearance, Pulse, Grimace, Activity, Respiration score",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "NICU",
+  "expansion": "Neonatal Intensive Care Unit",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "EDC",
+  "expansion": "Estimated Date of Confinement",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "EDD",
+  "expansion": "Estimated Date of Delivery",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "IUGR",
+  "expansion": "Intrauterine Growth Restriction",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "ORIF",
+  "expansion": "Open Reduction Internal Fixation",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "I&D",
+  "expansion": "Incision and Drainage",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "EBL",
+  "expansion": "Estimated Blood Loss",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "post-op",
+  "expansion": "Postoperative",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "pre-op",
+  "expansion": "Preoperative",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "SVD",
+  "expansion": "Spontaneous Vaginal Delivery",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "NSVD",
+  "expansion": "Normal Spontaneous Vaginal Delivery",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "VBAC",
+  "expansion": "Vaginal Birth After Cesarean",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "TOLAC",
+  "expansion": "Trial of Labor After Cesarean",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "PROM",
+  "expansion": "Premature Rupture of Membranes",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "PPROM",
+  "expansion": "Preterm Premature Rupture of Membranes",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "SROM",
+  "expansion": "Spontaneous Rupture of Membranes",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "AROM",
+  "expansion": "Artificial Rupture of Membranes",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "TAH",
+  "expansion": "Total Abdominal Hysterectomy",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "BSO",
+  "expansion": "Bilateral Salpingo-Oophorectomy",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "TVH",
+  "expansion": "Total Vaginal Hysterectomy",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "D&C",
+  "expansion": "Dilation and Curettage",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "D&E",
+  "expansion": "Dilation and Evacuation",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "LEEP",
+  "expansion": "Loop Electrosurgical Excision Procedure",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "IUD",
+  "expansion": "Intrauterine Device",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "PID",
+  "expansion": "Pelvic Inflammatory Disease",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "TVUS",
+  "expansion": "Transvaginal Ultrasound",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "AUB",
+  "expansion": "Abnormal Uterine Bleeding",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "HPV",
+  "expansion": "Human Papillomavirus",
+  "subcategory": "gynecology"
+ },
+ {
+  "abbrev": "PIH",
+  "expansion": "Pregnancy-Induced Hypertension",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "HELLP",
+  "expansion": "Hemolysis, Elevated Liver enzymes, Low Platelets syndrome",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "FHR",
+  "expansion": "Fetal Heart Rate",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "FHT",
+  "expansion": "Fetal Heart Tones",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "NST",
+  "expansion": "Nonstress Test",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "BPP",
+  "expansion": "Biophysical Profile",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "AFI",
+  "expansion": "Amniotic Fluid Index",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "EGA",
+  "expansion": "Estimated Gestational Age",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "GA",
+  "expansion": "Gestational Age",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "IOL",
+  "expansion": "Induction of Labor",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "Pit",
+  "expansion": "Pitocin (oxytocin)",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "Preg",
+  "expansion": "Pregnancy",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "TPAL",
+  "expansion": "Term, Preterm, Abortions, Living children",
+  "subcategory": "obstetrics"
+ },
+ {
+  "abbrev": "LGA",
+  "expansion": "Large for Gestational Age",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "SGA",
+  "expansion": "Small for Gestational Age",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "AGA",
+  "expansion": "Appropriate for Gestational Age",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "RDS",
+  "expansion": "Respiratory Distress Syndrome",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "TTN",
+  "expansion": "Transient Tachypnea of the Newborn",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "MAS",
+  "expansion": "Meconium Aspiration Syndrome",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "NEC",
+  "expansion": "Necrotizing Enterocolitis",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "ROP",
+  "expansion": "Retinopathy of Prematurity",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "VLBW",
+  "expansion": "Very Low Birth Weight",
+  "subcategory": "neonatology"
+ },
+ {
+  "abbrev": "AOM",
+  "expansion": "Acute Otitis Media",
+  "subcategory": "pediatrics"
+ },
+ {
+  "abbrev": "RSV",
+  "expansion": "Respiratory Syncytial Virus",
+  "subcategory": "pediatrics"
+ },
+ {
+  "abbrev": "FTT",
+  "expansion": "Failure to Thrive",
+  "subcategory": "pediatrics"
+ },
+ {
+  "abbrev": "HFMD",
+  "expansion": "Hand, Foot, and Mouth Disease",
+  "subcategory": "pediatrics"
+ },
+ {
+  "abbrev": "WCC",
+  "expansion": "Well Child Check",
+  "subcategory": "pediatrics"
+ },
+ {
+  "abbrev": "DTaP",
+  "expansion": "Diphtheria, Tetanus, acellular Pertussis vaccine",
+  "subcategory": "pediatrics"
+ },
+ {
+  "abbrev": "MMR",
+  "expansion": "Measles, Mumps, Rubella vaccine",
+  "subcategory": "pediatrics"
+ },
+ {
+  "abbrev": "Hib",
+  "expansion": "Haemophilus influenzae type b vaccine",
+  "subcategory": "pediatrics"
+ },
+ {
+  "abbrev": "lap chole",
+  "expansion": "Laparoscopic Cholecystectomy",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "ex lap",
+  "expansion": "Exploratory Laparotomy",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "appy",
+  "expansion": "Appendectomy",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "BKA",
+  "expansion": "Below-Knee Amputation",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "AKA",
+  "expansion": "Above-Knee Amputation",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "TKA",
+  "expansion": "Total Knee Arthroplasty",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "THA",
+  "expansion": "Total Hip Arthroplasty",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "POD",
+  "expansion": "Postoperative Day",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "PACU",
+  "expansion": "Post-Anesthesia Care Unit",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "GETA",
+  "expansion": "General Endotracheal Anesthesia",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "JP",
+  "expansion": "Jackson-Pratt drain",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "SSI",
+  "expansion": "Surgical Site Infection",
+  "subcategory": "surgery"
+ },
+ {
+  "abbrev": "DPL",
+  "expansion": "Diagnostic Peritoneal Lavage",
+  "subcategory": "surgery"
+ }
+]

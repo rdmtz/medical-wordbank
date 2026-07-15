@@ -1,0 +1,114 @@
+# Source registry for the medical wordbank.
+#
+# Verified 2026-07-14 by the source-dossier run (live URL checks + adversarial
+# license review). URLs are the exact bulk downloads. `redistributable` gates
+# what may enter the OPEN exports.
+#
+# redistributable: yes | conditional | no
+#   yes         -> US-gov public domain / CC0; ship freely (attribution courteous)
+#   conditional -> ship only if license conditions (attribution/notice/currency) met
+#   no          -> never ship term strings; internal reference only
+
+phase_1_open:            # confirmed redistributable — the MVP corpus
+  - key: drugsatfda
+    name: Drugs@FDA data files (Products.txt)
+    categories: [medications]
+    primary_download_url: https://www.fda.gov/media/89850/download?attachment
+    format: ZIP of tab-delimited .txt; vocabulary in Products.txt (cols 6 DrugName, 7 ActiveIngredient)
+    approx_size: ~6 MB zip; ~10-11k unique terms after splitting combos
+    license: Public Domain (US Gov)
+    redistributable: yes
+    update_cadence: business days (datdafYYYYMMDD.zip)
+    notes: cleanest, smallest medication source — START HERE. Combo ingredients use mixed delimiters (; , || AND)
+
+  - key: icd10cm
+    name: ICD-10-CM Code Descriptions (FY2026)
+    categories: [diseases, anatomy, microbiology, eponyms]
+    primary_download_url: https://ftp.cdc.gov/pub/health_statistics/nchs/publications/ICD10CM/2026/icd10cm-Code%20Descriptions-2026.zip
+    format: ZIP -> icd10cm-codes-2026.txt (code + long description)
+    approx_size: ~2.2 MB zip; ~74k codes
+    license: Public Domain (US Gov)     # US clinical modification; WHO ICD base is copyrighted, CM descriptions are not
+    redistributable: yes
+    update_cadence: annual (Oct 1) + Apr 1 addendum
+    notes: descriptions are long diagnostic SENTENCES — REQUIRES tokenization + stop-phrase removal, never import whole
+
+  - key: icd10pcs
+    name: ICD-10-PCS codes (FY2026)
+    categories: [procedures, anatomy]
+    primary_download_url: https://www.cms.gov/files/zip/2026-icd-10-pcs-codes-file.zip
+    format: ZIP -> icd10pcs_codes_2026.txt (7-char code + long title)
+    approx_size: ~648 KB zip; 79k codes but only a few thousand UNIQUE useful phrases
+    license: Public Domain (US Gov)
+    redistributable: yes
+    update_cadence: annual (Oct 1) + Apr 1
+    notes: titles are machine-assembled from a fixed vocabulary — tokenize + dedup aggressively (root ops, anatomy, devices, approaches)
+
+  - key: cdc_cvx
+    name: CDC CVX/MVX vaccine names (+ CMS HCPCS Level II)
+    categories: [medications, abbreviations, microbiology]
+    primary_download_url: https://www2a.cdc.gov/vaccines/iis/iisstandards/downloads/cvx.txt
+    format: pipe-delimited TXT
+    approx_size: ~50 KB (~350 vaccine rows)
+    license: Public Domain (US Gov)
+    redistributable: yes
+    update_cadence: rolling
+    notes: EXCLUDE HCPCS Level I / CPT (AMA-copyrighted). Only CMS-authored HCPCS Level II (A-V) is public domain
+
+  - key: mesh
+    name: MeSH descriptors + supplementary concepts (2026)
+    categories: [diseases, anatomy, microbiology, medications, laboratory]
+    primary_download_url: https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/xmlmesh/desc2026.xml
+    alt_urls:
+      - https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/xmlmesh/supp2026.xml
+    format: XML (DescriptorName + entry-term synonyms; SCR names in supp file)
+    approx_size: desc ~300 MB, supp ~600 MB uncompressed (extracted strings compress to a few MB)
+    license: Public Domain (US NLM) — attribution "Courtesy of the U.S. National Library of Medicine" requested
+    redistributable: yes
+    update_cadence: descriptors annual; SCRs daily
+    notes: highest coverage but LARGE download; drop comma-inverted forms, qualifiers (tree V/Z), long IUPAC chemical names
+
+  - key: openfda_ndc
+    name: openFDA NDC Directory
+    categories: [medications]
+    primary_download_url: https://download.open.fda.gov/drug/ndc/drug-ndc-0001-of-0001.json.zip
+    format: JSON in ZIP (brand_name, generic_name, active_ingredients[].name, pharm_class)
+    approx_size: ~27 MB zip; ~137k records (~43k brand, ~25k generic, ~8k ingredient)
+    license: CC0 1.0 (public domain dedication)
+    redistributable: yes
+    update_cadence: weekly
+    notes: broader brand coverage than Drugs@FDA but noisier (cosmetic/OTC junk) — filter hard; dedupe against drugsatfda
+
+conditional:             # ship only with the stated conditions met
+  - key: rxnorm
+    name: RxNorm Current Prescribable Content subset
+    categories: [medications]
+    primary_download_url: https://download.nlm.nih.gov/rxnorm/RxNorm_full_prescribe_current.zip
+    format: RRF (pipe-delimited); use RXNCONSO.RRF, filter SAB=RXNORM, TTY in {IN,PIN,BN,MIN,DF}
+    approx_size: ~74 MB zip
+    license: Public Domain subset, but RxNorm Terms of Service apply
+    redistributable: conditional
+    conditions: attribution ("publicly available data courtesy of U.S. NLM RxNorm") + keep current or disclaim staleness
+    notes: use the PRESCRIBABLE subset only (no UTS login); full release bundles restricted proprietary sources — exclude them
+
+  - key: specialist
+    name: SPECIALIST Lexicon (Lexical Tools / LVG 2026)
+    categories: [abbreviations, spelling-variants]
+    primary_download_url: https://data.lhncbc.nlm.nih.gov/public/lsg/lvg/2026/release/lvg2026.tgz
+    format: brace-delimited unit records (base= + spelling_variant=)
+    approx_size: ~587 MB tgz
+    license: BSD-3-style US-Gov open-source (NOT MIT)
+    redistributable: conditional
+    conditions: must include the SPECIALIST NLP Tools terms + attribution (release number + date); state modifications
+    notes: general-English + biomedical; value is US/UK spelling variants. Lower priority; needs a stopword filter
+
+excluded:                # never ship term strings — internal reference only
+  - key: loinc
+    name: LOINC
+    redistributable: no      # for a bare word list: license requires each term stay associated with its LOINC identifier
+    notes: >
+      Royalty-free but the "extracted information must always be associated with the corresponding LOINC identifier"
+      clause makes a stripped word list non-compliant. Get lab terms from MeSH/ICD instead. Revisit only with legal sign-off.
+  - key: snomed
+    name: SNOMED CT (US Edition)
+    redistributable: no      # Affiliate License prohibits extracting substantial portions into an open list
+    notes: UTS-login gated. Use only internally to find coverage GAPS to fill from open sources; never ship its strings.

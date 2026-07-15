@@ -1,0 +1,754 @@
+K
+Ca
+Cl
+Cr
+Na
+RF
+UA
+VQ
+ABG
+Alb
+ALP
+ALT
+ANA
+AST
+BMP
+BNP
+BUN
+CMP
+CXR
+FVC
+GGT
+INR
+PCA
+PFT
+TLC
+UDS
+VBG
+CTPA
+DLCO
+FEV1
+Gluc
+HCO3
+HRCT
+OGTT
+PaO2
+PEFR
+Phos
+SaO2
+AaDO2
+CK-MB
+HBsAg
+PaCO2
+TBili
+hs-cTn
+Lactate
+NT-proBNP
+Biopsy
+Oximetry
+Microtomy
+Cell Count
+Conization
+Dissection
+FIGLU Test
+Hematocrit
+Karyometry
+Kveim Test
+Phlebotomy
+Ribotyping
+Serotyping
+Urinalysis
+Viral Load
+Coombs Test
+HIV Testing
+Karyotyping
+Sperm Count
+Limulus Test
+Occult Blood
+Paracentesis
+Amniocentesis
+Bleeding Time
+Blood Culture
+CD4-CD8 Ratio
+Cell Tracking
+Cordocentesis
+Cytodiagnosis
+Freeze Drying
+Liquid Biopsy
+Mitotic Index
+Parasite Load
+Thoracentesis
+Thrombin Time
+Xenodiagnosis
+Arthrocentesis
+Axenic Culture
+Bacterial Load
+Cytophotometry
+Flow Cytometry
+Freeze Etching
+Platelet Count
+Pooled Testing
+Schilling Test
+Serial Passage
+Sperm Motility
+Autoradiography
+Cell Separation
+Clot Retraction
+Genetic Testing
+Image Cytometry
+Immunodiffusion
+Leukocyte Count
+Microdissection
+Silver Staining
+Spinal Puncture
+Tissue Fixation
+Tuberculin Test
+Tympanocentesis
+Blood Cell Count
+COVID-19 Testing
+Cryopreservation
+Hemoglobinometry
+Lymph Node Ratio
+Lymphocyte Count
+Molecular Typing
+Prothrombin Time
+Tissue Embedding
+Corrosion Casting
+DNA Contamination
+Erythrocyte Count
+Fluoroimmunoassay
+Freeze Fracturing
+Immunophenotyping
+Negative Staining
+Osmotic Fragility
+Papanicolaou Test
+Plastic Embedding
+Radioligand Assay
+Rosette Formation
+Specimen Handling
+Virus Cultivation
+AIDS Serodiagnosis
+Chromosome Banding
+Cryoultramicrotomy
+Histocytochemistry
+Neonatal Screening
+Paraffin Embedding
+Parasite Egg Count
+Pericardiocentesis
+Reticulocyte Count
+Thrombelastography
+Viral Plaque Assay
+Viral Pseudotyping
+Virus Inactivation
+Blood Sedimentation
+Blood Urea Nitrogen
+Chromosome Painting
+Erythrocyte Indices
+Freeze Substitution
+Image-Guided Biopsy
+Tissue Preservation
+Bacteriophage Typing
+CD4 Lymphocyte Count
+Immunohistochemistry
+Mean Platelet Volume
+Pre-Analytical Phase
+Primary Cell Culture
+Spectral Karyotyping
+Immunoelectrophoresis
+In Situ Hybridization
+Lymphocyte Activation
+Skin Window Technique
+Staining and Labeling
+Tumor Stem Cell Assay
+Fibrin Clot Lysis Time
+Glucose Tolerance Test
+Lactose Tolerance Test
+Local Lymph Node Assay
+Prussian Blue Reaction
+Syphilis Serodiagnosis
+Bone Marrow Examination
+Erythrocyte Aggregation
+Glucose Clamp Technique
+Petrosal Sinus Sampling
+Pharmacogenomic Testing
+Primed In Situ Labeling
+Serum Bactericidal Test
+Chorionic Villi Sampling
+Dried Blood Spot Testing
+Laser Scanning Cytometry
+Metabolic Clearance Rate
+Radioallergosorbent Test
+Blood Specimen Collection
+Decalcification Technique
+Genetic Carrier Screening
+Immune Adherence Reaction
+Urine Specimen Collection
+Colony-Forming Units Assay
+Hemolytic Plaque Technique
+Histocompatibility Testing
+Multilocus Sequence Typing
+Sentinel Lymph Node Biopsy
+Basophil Degranulation Test
+Partial Thromboplastin Time
+Counterimmunoelectrophoresis
+COVID-19 Serological Testing
+Noninvasive Prenatal Testing
+Whole Blood Coagulation Time
+Blood Glucose Self-Monitoring
+Blood Protein Electrophoresis
+Comprehensive Metabolic Panel
+Continuous Glucose Monitoring
+COVID-19 Nucleic Acid Testing
+Gastric Acidity Determination
+Laser Capture Microdissection
+Passive Cutaneous Anaphylaxis
+Periodic Acid-Schiff Reaction
+Sex Determination by Skeleton
+Skin Test End-Point Titration
+Treponema Immobilization Test
+Enzyme-Linked Immunospot Assay
+Fluorescent Antibody Technique
+International Normalized Ratio
+Radioimmunoprecipitation Assay
+Blood Grouping and Crossmatching
+Serum Bactericidal Antibody Assay
+Disk Diffusion Antimicrobial Tests
+Complement Hemolytic Activity Assay
+Leukocyte Adherence Inhibition Test
+Fluorescence Polarization Immunoassay
+Fluorescent Treponemal Antibody-Absorption Test
+Endoscopic Ultrasound-Guided Fine Needle Aspiration
+LLNA
+Etest
+PRINS
+PtcO2
+BSIPSS
+TcPCO2
+ELISPOT
+EUS-FNA
+Centeses
+Centesis
+DISC-PCR
+LAI Test
+Pap Test
+Ribotype
+Staining
+CD4 Count
+Kahn Test
+Pap Smear
+Riboprint
+Shadowing
+Skin Test
+Viropexis
+Blood Test
+CD4+ Count
+CGM Device
+CH50 Assay
+Conisation
+Coomb Test
+Farr Assay
+HLA Typing
+Organ Chip
+Patch Test
+Quick Test
+Spinal Tap
+Urinalyses
+Antibiogram
+Cell Number
+CMP Testing
+Spore Count
+T4-T8 Ratio
+Thrombotest
+Venesection
+Virus Titer
+AHG-CDC Test
+AIDS Testing
+Blood Typing
+Cell Culture
+Cell Density
+Coomb's Test
+Coombs' Test
+Coon Technic
+Cryofixation
+Data Pooling
+FISH Technic
+FTA-ABS Test
+Fungal Count
+HPV DNA Test
+Paracenteses
+PAS Reaction
+Phage Typing
+Pool Testing
+Riboprinting
+Sperm Number
+Venipuncture
+Viral Burden
+AIDS Serology
+Amniocenteses
+Blastogenesis
+Coons Technic
+Culdocenteses
+Culdocentesis
+Cytochemistry
+Fungal Typing
+Glucose Clamp
+Needle Biopsy
+Patch Testing
+Pooled Sample
+Semen Quality
+Serodiagnosis
+Thoracenteses
+Tissue Typing
+Vaginal Smear
+Arthrocenteses
+Blood Grouping
+CD4 Cell Count
+Cell Isolation
+Cervical Smear
+Complement H50
+Coon Technique
+Coon's Technic
+Cryosectioning
+FISH Technique
+Frozen Section
+Lyophilization
+Organs on Chip
+Parasitic Load
+Pleurocenteses
+Pleurocentesis
+Pregnancy Test
+Pulse Oximetry
+Red Cell Index
+Reptilase Time
+Serologic Test
+Ultramicrotomy
+3D Cell Culture
+Bacterial Count
+CD4+ Cell Count
+Clot Lysis Time
+Coons Technique
+COVID19 Testing
+Immunodiagnosis
+Lumbar Puncture
+Mitotic Indices
+Organ-on-a-Chip
+Platelet Number
+Precipitin Test
+Puncture Biopsy
+Radioautography
+Replica Technic
+Schlichter Test
+Stem Cell Assay
+Thin Sectioning
+Thoracocenteses
+Thoracocentesis
+Tympanocenteses
+3-D Cell Culture
+Bacterial Typing
+Cancer Drug Test
+Cell Segregation
+Chest Aspiration
+Coon's Technique
+Electrosyneresis
+Epsilometer Test
+Euglycemic Clamp
+Glucose Clamping
+Hematologic Test
+HIV-AIDS Testing
+Immunologic Test
+Intradermal Test
+Leukocyte Number
+Mean Cell Volume
+Microfluorometry
+Pour Plate Count
+Rapid Diagnostic
+Red Cell Indices
+Saline Fragility
+Serological Test
+Urine Collection
+Antiglobulin Test
+Aspiration Biopsy
+Blood Cell Number
+Cytologic Technic
+Erythrocyte Index
+Euglycaemic Clamp
+Flocculation Test
+Freeze Sectioning
+HIV Serodiagnosis
+HTLV-III Serology
+Immune Monitoring
+Lymphocyte Number
+Molecular Testing
+Newborn Screening
+Pseudotyped Virus
+Replica Technique
+Viral Cultivation
+Agglutination Test
+Bacteriocin Typing
+Blood Culture Test
+Core Needle Biopsy
+Cryonic Suspension
+Cutaneous Oximetry
+Direct Coombs Test
+Erythrocyte Number
+Fine-Needle Biopsy
+Gel Diffusion Test
+Genetic Screenings
+Hematological Test
+Histologic Technic
+Immunofluorescence
+Immunogold Technic
+Immunological Test
+Immunosurveillance
+Papanicolaou Smear
+Pericardiocenteses
+Pleural Aspiration
+SARS-CoV-2 Testing
+Spread Plate Count
+Streak Plate Count
+Thromboelastometry
+TMJ Arthrocenteses
+TMJ Arthrocentesis
+Viral Inactivation
+Virus Pseudotyping
+Agar Dilution Count
+Bacterial Biotyping
+Blood Crossmatching
+Cell Motility Assay
+Cord Blood Sampling
+Cytogenetic Technic
+Cytological Technic
+Euglycemic Clamping
+Histology Shadowing
+Immunocytoadherence
+Immunocytochemistry
+Latex Fixation Test
+Neutralization Test
+Organoids-on-a-Chip
+Organotypic Culture
+Preanalytical Phase
+Radioreceptor Assay
+Reticulocyte Number
+Shadowing Technique
+Skin Window Technic
+Specimen Collection
+T4 Lymphocyte Count
+Thromboelastography
+Wassermann Reaction
+Blast Transformation
+Blood Platelet Count
+Cell Migration Assay
+Clinical Enzyme Test
+Complete Blood Count
+Erythrocyte Diameter
+Euglycaemic Clamping
+Flow Cytofluorometry
+Histologic Technique
+Histological Technic
+Immunogold Technique
+Indirect Coombs Test
+Jerne Plaque Technic
+Laboratory Diagnosis
+Lymphocyte Subtyping
+Red Blood Cell Count
+Tissue Crossmatching
+Antitumor Drug Screen
+Bacteriologic Technic
+Blood Platelet Number
+Clonogenic Cell Assay
+COVID19 Serodiagnosis
+COVID19 Virus Testing
+Cytogenetic Technique
+Cytological Technique
+Drainage and Puncture
+Erythrocyte Thickness
+Euglobulin Lysis Time
+Ferrocyanide Reaction
+Flow Microfluorimetry
+Flow Microfluorometry
+Fungal Typing Technic
+Glucose Clamp Technic
+Hemagglutination Test
+Histological Labeling
+Hybridization in Situ
+Imaging Guided Biopsy
+Immunologic Diagnosis
+Immunologic Subtyping
+Jernes Plaque Technic
+Labeling and Staining
+Microbiologic Technic
+Mycological Biotyping
+Passive Transfer Test
+Pooled Sample Testing
+Puncture and Drainage
+Rapid Diagnostic Test
+Scaffold Cell Culture
+Aspirin Tolerance Test
+Blood Coagulation Test
+Cell Culture Technique
+Chorionic Villi Biopsy
+COVID-19 Serodiagnosis
+COVID-19 Virus Testing
+Fine-Needle Aspiration
+Heterozygote Detection
+Heterozygote Screening
+Histological Technique
+HTLV-III Serodiagnosis
+Immunolabeling Technic
+Immunologic Monitoring
+Jerne Plaque Technique
+Jerne's Plaque Technic
+Laboratory Alert Value
+Lymphocyte Phenotyping
+Lymphocyte Stimulation
+Microbial Colony Count
+Microcytotoxicity Test
+Neuron Pathway Tracing
+Oral Glucose Tolerance
+Organ-on-a-Chip Device
+Packed Red-Cell Volume
+Plasma Clot Lysis Time
+Platelet Function Test
+Prausnitz-Kustner Test
+Serum Complement Titer
+Template Bleeding Time
+Total Lymphocyte Count
+White Blood Cell Count
+Whole Complement Titer
+Anti-Cancer Drug Screen
+Aspiration and Puncture
+Bacteriologic Technique
+Bacteriological Technic
+Clinical Chemistry Test
+Conglutination Reaction
+COVID-19 RT-PCR Testing
+Decalcification Technic
+Diagnostic Pool Testing
+Direct In Situ Copy PCR
+Fecal Occult Blood Test
+Fungal Typing Technique
+HIV Infection Diagnosis
+Immunological Diagnosis
+Jernes Plaque Technique
+Mean Corpuscular Volume
+Microbiologic Technique
+Microbiological Technic
+Pharmacogenetic Testing
+Pooled Sample Screening
+Puncture and Aspiration
+Silver Nitrate Staining
+Transcutaneous Oximetry
+Viral Cytopathic Effect
+2D Immunoelectrophoresis
+Bacterial Typing Technic
+Basophil Activation Test
+Clinical Laboratory Test
+Complement Fixation Test
+COVID19 Antibody Testing
+Direct Antiglobulin Test
+Hemolytic Plaque Technic
+Immunofluorometric Assay
+Immunohistocytochemistry
+Immunolabeling Technique
+Immunological Monitoring
+Jerne's Plaque Technique
+Large-Core Needle Biopsy
+Latex Agglutination Test
+Leukocyte Migration Test
+Mixed Leukocyte Reaction
+Neoplasm Stem Cell Assay
+Neuronal Pathway Tracing
+Newborn Infant Screening
+Organotypic Cell Culture
+Prenatal cfDNA Screening
+Russell Viper Venom Time
+SARS-CoV2 RT-PCR Testing
+Scaffold 3D Cell Culture
+Skin End-Point Titration
+2-D Immunoelectrophoresis
+Bacteriological Technique
+Chorionic Villus Sampling
+COVID-19 Antibody Testing
+Direct Immunofluorescence
+Erythrocyte Sedimentation
+Genetic Carrier Detection
+Hemolytic Titration Assay
+Immunoelectroosmophoresis
+Immunogold-Silver Technic
+Laboratory Critical Value
+Leukocyte Migration Assay
+LMAT Cell Migration Assay
+LMCT Cell Migration Assay
+Lymphocyte Transformation
+Macrophage Migration Test
+Microbiological Technique
+Microphysiological System
+Mixed Lymphocyte Reaction
+Packed Erythrocyte Volume
+Parasite Sensitivity Test
+Pharmacogenetic Screening
+Pharmacogenomic Screening
+Russells Viper Venom Time
+Sex Determination Technic
+Total Body Clearance Rate
+Transcutaneous Capnometry
+3-Dimensional Cell Culture
+Bacterial Sensitivity Test
+Bacterial Typing Technique
+Bacteriophage Plaque Assay
+Continuous Glucose Monitor
+Euglobulin Clot Lysis Time
+Genetic Predictive Testing
+Hemoglobin Electrophoresis
+Immunofluorescence Technic
+Immunologic Pregnancy Test
+Indirect Antiglobulin Test
+Lymphoblast Transformation
+Microbial Sensitivity Test
+Mycological Typing Technic
+Parasitic Sensitivity Test
+Predictive Genetic Testing
+Protein-Binding Radioassay
+Russell's Viper Venom Time
+SARS Coronavirus 2 Testing
+SARS-COV-2 Antigen Testing
+Total Hemolytic Complement
+Bactericidal Antibody Assay
+Blood Sugar Self-Monitoring
+Clinical Laboratory Testing
+COVID-19 Diagnostic Testing
+COVID19 Serological Testing
+Fluorescent Protein Tracing
+Formiminoglutamic Acid Test
+Immunogold-Silver Technique
+Indirect Immunofluorescence
+Intravascular Agglutination
+Mean Corpuscular Hemoglobin
+Oral Glucose Tolerance Test
+Radioimmunologic Monitoring
+Red Cell Distribution Width
+Sex Determination Technique
+Viral Cytopathogenic Effect
+Whole Blood Clot Lysis Time
+COVID19 Nucleic Acid Testing
+Differential Leukocyte Count
+Fluorescent Antibody Technic
+Immunofluorescence Technique
+Immunological Pregnancy Test
+Lymphocyte Immunophenotyping
+Mixed Leukocyte Culture Test
+Molecular Diagnostic Technic
+Molecular Diagnostic Testing
+Mycological Typing Technique
+Rebuck Skin Window Technique
+Skin Test Endpoint Titration
+Viral Drug Sensitivity Tests
+Virus Drug Sensitivity Tests
+Antiglobulin Consumption Test
+Clinical Laboratory Diagnosis
+Clinical Laboratory Technique
+Crossed Immunoelectrophoresis
+Fine-Needle Aspiration Biopsy
+Fungal Drug Sensitivity Tests
+Fungus Drug Sensitivity Tests
+Hemadsorption Inhibition Test
+Histology Shadowing Technique
+Home Blood Glucose Monitoring
+Human Papillomavirus DNA Test
+Immunologic Cytotoxicity Test
+Interferon-gamma Release Test
+Intravenous Glucose Tolerance
+Mixed Lymphocyte Culture Test
+Molecular Cytogenetic Technic
+Neuroanatomical Tract-Tracing
+Radioimmunological Monitoring
+Serology Testing for COVID-19
+Coronavirus Disease-19 Testing
+Erythrocyte Rouleaux Formation
+Erythrocyte Sedimentation Rate
+Erythrocyte Size Determination
+Genetic Predisposition Testing
+Interferon-gamma Release Assay
+Molecular Diagnostic Technique
+Noninvasive Prenatal Diagnosis
+Noninvasive Prenatal Screening
+Polarization Fluoroimmunoassay
+Three-Dimensional Cell Culture
+Antitumor Drug Screening Assays
+Crossover Immunoelectrophoresis
+Direct Immunofluorescence Assay
+Helminth Drug Sensitivity Tests
+Immunological Cytotoxicity Test
+Molecular Cytogenetic Technique
+Protozoa Drug Sensitivity Tests
+Cephalin-Kaolin Coagulation Time
+Hemagglutination Inhibition Test
+Inferior Petrosal Sinus Sampling
+Kaolin-Cephalin Coagulation Time
+Leukocyte Migration Agarose Test
+Minimum Inhibitory Concentration
+Prenatal Cell-Free DNA Screening
+Protozoal Drug Sensitivity Tests
+Rinkel Serial Dilution Titration
+Scaffold Cell Culture Techniques
+Anticancer Drug Sensitivity Tests
+Direct Immunofluorescence Technic
+Fluorescent in Situ Hybridization
+Indirect Immunofluorescence Assay
+Organ-on-Chip Microfluidic Device
+SARS Coronavirus 2 RT-PCR Testing
+Allergens Radioimmunosorbent Assay
+Cytohistologic Preparation Technic
+Histocytologic Preparation Technic
+Intravenous Glucose Tolerance Test
+Mean Cell Hemoglobin Concentration
+Serial Dilution Endpoint Titration
+Temporomandibular Joint Aspiration
+Antihuman Globulin Consumption Test
+Direct Fluorescent Antibody Technic
+Direct Immunofluorescence Technique
+Fluorescence-Activated Cell Sorting
+Indirect Immunofluorescence Technic
+Serial Dilution End-Point Titration
+Transcutaneous Blood Gas Monitoring
+Tumor-Specific Drug Screening Tests
+Anti-Human Globulin Consumption Test
+Continuous Glucose Monitoring Device
+Countercurrent Immunoelectrophoresis
+Cytohistologic Preparation Technique
+Cytohistological Preparation Technic
+Histocytologic Preparation Technique
+Histocytological Preparation Technic
+Leukocyte Migration Inhibition Tests
+Macrophage Migration Inhibition Test
+Activated Partial Thromboplastin Time
+Comprehensive Metabolic Panel Testing
+Diagnoses and Laboratory Examinations
+Direct Fluorescent Antibody Technique
+Fluorescent Antinuclear Antibody Test
+Indirect Fluorescent Antibody Technic
+Indirect Immunofluorescence Technique
+Intravascular Erythrocyte Aggregation
+Laboratory Examinations and Diagnosis
+Percutaneous Umbilical Blood Sampling
+Radioimmunosorbent Assay of Allergens
+SARS-CoV-2 Infection Antibody Testing
+Two-Dimensional Immunoelectrophoresis
+Urinary Antibody-Coated Bacteria Test
+Cytohistological Preparation Technique
+Histocytological Preparation Technique
+Temporomandibular Joint Arthrocenteses
+Temporomandibular Joint Arthrocentesis
+Time-Resolved Immunofluorometric Assay
+Indirect Fluorescent Antibody Technique
+Leukocyte Capillary Tube Migration Test
+Neuroanatomical Tract-Tracing Technique
+SARS-CoV-2 Infection Serological Testing
+Conglutinating Complement Absorption Test
+SARS-CoV-2 Infection Nucleic Acid Testing
+Mean Corpuscular Hemoglobulin Concentration
+Leukocyte Migration Capillary Tube Technique
+Antiglobulin-Augmented Lymphocytotoxicity Test
+Antibacterial Susceptibility Breakpoint Determination
+Antimicrobial Susceptibility Breakpoint Determination
+Anti-Human Globulin Complement-Dependent Cytotoxicity Test

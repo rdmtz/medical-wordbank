@@ -1,0 +1,23 @@
+# Raw source downloads can be large and are reproducible — don't commit them.
+data/raw/*
+!data/raw/.gitkeep
+data/staged/*
+!data/staged/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# NOTE: output/ (the master CSV + Wispr packs) IS committed — it is the product.
+
+# The imported Claude Design working file — not part of the open dataset.
+design/
+# Internal QA sampling artifacts.
+output/qa-samples/

@@ -1,0 +1,1402 @@
+[
+ {
+  "term": "Crohn disease",
+  "subcategory": "disease",
+  "description": "Chronic inflammatory bowel disease affecting any part of the GI tract."
+ },
+ {
+  "term": "Hodgkin lymphoma",
+  "subcategory": "disease",
+  "description": "Lymphoma characterized by Reed-Sternberg cells."
+ },
+ {
+  "term": "Kawasaki disease",
+  "subcategory": "disease",
+  "description": "Acute febrile vasculitis of childhood affecting coronary arteries."
+ },
+ {
+  "term": "Cushing syndrome",
+  "subcategory": "disease",
+  "description": "Disorder from prolonged excess cortisol exposure."
+ },
+ {
+  "term": "Addison disease",
+  "subcategory": "disease",
+  "description": "Primary adrenal insufficiency."
+ },
+ {
+  "term": "Graves disease",
+  "subcategory": "disease",
+  "description": "Autoimmune hyperthyroidism with diffuse goiter."
+ },
+ {
+  "term": "Parkinson disease",
+  "subcategory": "disease",
+  "description": "Progressive neurodegenerative movement disorder."
+ },
+ {
+  "term": "Alzheimer disease",
+  "subcategory": "disease",
+  "description": "Progressive neurodegenerative dementia."
+ },
+ {
+  "term": "Guillain-Barré syndrome",
+  "subcategory": "disease",
+  "description": "Acute immune-mediated demyelinating polyneuropathy."
+ },
+ {
+  "term": "Wilson disease",
+  "subcategory": "disease",
+  "description": "Hereditary copper accumulation disorder."
+ },
+ {
+  "term": "Marfan syndrome",
+  "subcategory": "disease",
+  "description": "Connective tissue disorder from fibrillin-1 mutations."
+ },
+ {
+  "term": "Ehlers-Danlos syndrome",
+  "subcategory": "disease",
+  "description": "Group of connective tissue disorders affecting collagen."
+ },
+ {
+  "term": "Sjögren syndrome",
+  "subcategory": "disease",
+  "description": "Autoimmune disorder causing dry eyes and mouth."
+ },
+ {
+  "term": "Wegener granulomatosis",
+  "subcategory": "disease",
+  "description": "Granulomatosis with polyangiitis, a systemic vasculitis."
+ },
+ {
+  "term": "Raynaud phenomenon",
+  "subcategory": "disease",
+  "description": "Episodic vasospasm of digits causing color changes."
+ },
+ {
+  "term": "Paget disease",
+  "subcategory": "disease",
+  "description": "Disorder of excessive disordered bone remodeling."
+ },
+ {
+  "term": "Bell palsy",
+  "subcategory": "disease",
+  "description": "Idiopathic acute peripheral facial nerve palsy."
+ },
+ {
+  "term": "Huntington disease",
+  "subcategory": "disease",
+  "description": "Hereditary progressive neurodegenerative chorea."
+ },
+ {
+  "term": "Behçet disease",
+  "subcategory": "disease",
+  "description": "Systemic vasculitis with oral and genital ulcers."
+ },
+ {
+  "term": "Takayasu arteritis",
+  "subcategory": "disease",
+  "description": "Large-vessel granulomatous vasculitis of the aorta."
+ },
+ {
+  "term": "Buerger disease",
+  "subcategory": "disease",
+  "description": "Thromboangiitis obliterans affecting small and medium vessels."
+ },
+ {
+  "term": "Whipple disease",
+  "subcategory": "disease",
+  "description": "Systemic infection by Tropheryma whipplei."
+ },
+ {
+  "term": "Gaucher disease",
+  "subcategory": "disease",
+  "description": "Lysosomal storage disorder from glucocerebrosidase deficiency."
+ },
+ {
+  "term": "Tay-Sachs disease",
+  "subcategory": "disease",
+  "description": "Fatal lysosomal storage disorder from hexosaminidase A deficiency."
+ },
+ {
+  "term": "Niemann-Pick disease",
+  "subcategory": "disease",
+  "description": "Lysosomal lipid storage disorder."
+ },
+ {
+  "term": "Pompe disease",
+  "subcategory": "disease",
+  "description": "Glycogen storage disease type II from acid maltase deficiency."
+ },
+ {
+  "term": "von Willebrand disease",
+  "subcategory": "disease",
+  "description": "Inherited bleeding disorder from von Willebrand factor deficiency."
+ },
+ {
+  "term": "Hashimoto thyroiditis",
+  "subcategory": "disease",
+  "description": "Autoimmune chronic lymphocytic thyroiditis causing hypothyroidism."
+ },
+ {
+  "term": "Berger disease",
+  "subcategory": "disease",
+  "description": "IgA nephropathy, the most common glomerulonephritis."
+ },
+ {
+  "term": "Goodpasture syndrome",
+  "subcategory": "disease",
+  "description": "Anti-GBM disease affecting lungs and kidneys."
+ },
+ {
+  "term": "Charcot-Marie-Tooth disease",
+  "subcategory": "disease",
+  "description": "Inherited peripheral sensorimotor neuropathy."
+ },
+ {
+  "term": "Creutzfeldt-Jakob disease",
+  "subcategory": "disease",
+  "description": "Prion-mediated rapidly progressive dementia."
+ },
+ {
+  "term": "Duchenne muscular dystrophy",
+  "subcategory": "disease",
+  "description": "X-linked progressive muscle degeneration from dystrophin loss."
+ },
+ {
+  "term": "Becker muscular dystrophy",
+  "subcategory": "disease",
+  "description": "Milder X-linked dystrophinopathy."
+ },
+ {
+  "term": "Wernicke encephalopathy",
+  "subcategory": "disease",
+  "description": "Acute thiamine deficiency causing confusion, ataxia, ophthalmoplegia."
+ },
+ {
+  "term": "Korsakoff syndrome",
+  "subcategory": "disease",
+  "description": "Chronic amnestic syndrome from thiamine deficiency."
+ },
+ {
+  "term": "Ménière disease",
+  "subcategory": "disease",
+  "description": "Inner ear disorder with vertigo, tinnitus, hearing loss."
+ },
+ {
+  "term": "Paget-Schroetter syndrome",
+  "subcategory": "disease",
+  "description": "Effort-induced thrombosis of the subclavian vein."
+ },
+ {
+  "term": "Peutz-Jeghers syndrome",
+  "subcategory": "disease",
+  "description": "Hereditary polyposis with mucocutaneous pigmentation."
+ },
+ {
+  "term": "Klinefelter syndrome",
+  "subcategory": "disease",
+  "description": "XXY chromosomal disorder in males."
+ },
+ {
+  "term": "Turner syndrome",
+  "subcategory": "disease",
+  "description": "Monosomy X chromosomal disorder in females."
+ },
+ {
+  "term": "Down syndrome",
+  "subcategory": "disease",
+  "description": "Trisomy 21 chromosomal disorder."
+ },
+ {
+  "term": "Edwards syndrome",
+  "subcategory": "disease",
+  "description": "Trisomy 18 chromosomal disorder."
+ },
+ {
+  "term": "Patau syndrome",
+  "subcategory": "disease",
+  "description": "Trisomy 13 chromosomal disorder."
+ },
+ {
+  "term": "Cushing disease",
+  "subcategory": "disease",
+  "description": "Hypercortisolism caused by a pituitary ACTH-secreting adenoma."
+ },
+ {
+  "term": "Conn syndrome",
+  "subcategory": "disease",
+  "description": "Primary hyperaldosteronism."
+ },
+ {
+  "term": "Reiter syndrome",
+  "subcategory": "disease",
+  "description": "Reactive arthritis with urethritis and conjunctivitis."
+ },
+ {
+  "term": "Sheehan syndrome",
+  "subcategory": "disease",
+  "description": "Postpartum pituitary necrosis causing hypopituitarism."
+ },
+ {
+  "term": "Budd-Chiari syndrome",
+  "subcategory": "disease",
+  "description": "Hepatic venous outflow obstruction."
+ },
+ {
+  "term": "Zollinger-Ellison syndrome",
+  "subcategory": "disease",
+  "description": "Gastrin-secreting tumor causing refractory peptic ulcers."
+ },
+ {
+  "term": "Fanconi anemia",
+  "subcategory": "disease",
+  "description": "Inherited bone marrow failure syndrome."
+ },
+ {
+  "term": "Wiskott-Aldrich syndrome",
+  "subcategory": "disease",
+  "description": "X-linked immunodeficiency with eczema and thrombocytopenia."
+ },
+ {
+  "term": "DiGeorge syndrome",
+  "subcategory": "disease",
+  "description": "22q11 deletion causing thymic and parathyroid hypoplasia."
+ },
+ {
+  "term": "Prader-Willi syndrome",
+  "subcategory": "disease",
+  "description": "Imprinting disorder with hyperphagia and hypotonia."
+ },
+ {
+  "term": "Angelman syndrome",
+  "subcategory": "disease",
+  "description": "Imprinting disorder with ataxia and developmental delay."
+ },
+ {
+  "term": "Rett syndrome",
+  "subcategory": "disease",
+  "description": "X-linked neurodevelopmental regression disorder in girls."
+ },
+ {
+  "term": "Kaposi sarcoma",
+  "subcategory": "disease",
+  "description": "Vascular tumor associated with HHV-8."
+ },
+ {
+  "term": "Burkitt lymphoma",
+  "subcategory": "disease",
+  "description": "Highly aggressive B-cell lymphoma associated with EBV."
+ },
+ {
+  "term": "Wilms tumor",
+  "subcategory": "disease",
+  "description": "Nephroblastoma, a childhood kidney malignancy."
+ },
+ {
+  "term": "Guillain-Barré-Strohl syndrome",
+  "subcategory": "disease",
+  "description": "Full eponym for acute inflammatory demyelinating polyneuropathy."
+ },
+ {
+  "term": "Churg-Strauss syndrome",
+  "subcategory": "disease",
+  "description": "Eosinophilic granulomatosis with polyangiitis."
+ },
+ {
+  "term": "Henoch-Schönlein purpura",
+  "subcategory": "disease",
+  "description": "IgA vasculitis with palpable purpura."
+ },
+ {
+  "term": "Guillain-Mollaret triangle",
+  "subcategory": "anatomy",
+  "description": "Neural pathway involved in palatal tremor."
+ },
+ {
+  "term": "Osgood-Schlatter disease",
+  "subcategory": "disease",
+  "description": "Traction apophysitis of the tibial tubercle."
+ },
+ {
+  "term": "Legg-Calvé-Perthes disease",
+  "subcategory": "disease",
+  "description": "Idiopathic avascular necrosis of the femoral head in children."
+ },
+ {
+  "term": "Dupuytren contracture",
+  "subcategory": "disease",
+  "description": "Progressive palmar fascia fibrosis causing finger flexion."
+ },
+ {
+  "term": "Circle of Willis",
+  "subcategory": "anatomy",
+  "description": "Anastomotic arterial ring at the base of the brain (Thomas Willis)."
+ },
+ {
+  "term": "Islets of Langerhans",
+  "subcategory": "anatomy",
+  "description": "Endocrine cell clusters of the pancreas (Paul Langerhans)."
+ },
+ {
+  "term": "Bundle of His",
+  "subcategory": "anatomy",
+  "description": "Atrioventricular conduction bundle of the heart (Wilhelm His Jr.)."
+ },
+ {
+  "term": "Ligament of Treitz",
+  "subcategory": "anatomy",
+  "description": "Suspensory muscle of the duodenum marking the duodenojejunal flexure (Václav Treitz)."
+ },
+ {
+  "term": "Sphincter of Oddi",
+  "subcategory": "anatomy",
+  "description": "Muscular valve controlling bile/pancreatic flow at the ampulla (Ruggero Oddi)."
+ },
+ {
+  "term": "Loop of Henle",
+  "subcategory": "anatomy",
+  "description": "U-shaped segment of the renal tubule (Friedrich Henle)."
+ },
+ {
+  "term": "Node of Ranvier",
+  "subcategory": "anatomy",
+  "description": "Gaps in the myelin sheath along an axon (Louis-Antoine Ranvier)."
+ },
+ {
+  "term": "Peyer patches",
+  "subcategory": "anatomy",
+  "description": "Lymphoid follicle aggregates in the ileum (Johann Conrad Peyer)."
+ },
+ {
+  "term": "Brodmann areas",
+  "subcategory": "anatomy",
+  "description": "Cytoarchitectural regions of the cerebral cortex (Korbinian Brodmann)."
+ },
+ {
+  "term": "Broca area",
+  "subcategory": "anatomy",
+  "description": "Inferior frontal motor speech region (Paul Broca)."
+ },
+ {
+  "term": "Wernicke area",
+  "subcategory": "anatomy",
+  "description": "Posterior superior temporal language comprehension region (Carl Wernicke)."
+ },
+ {
+  "term": "Fallopian tube",
+  "subcategory": "anatomy",
+  "description": "Uterine tube conveying ova to the uterus (Gabriele Falloppio)."
+ },
+ {
+  "term": "Eustachian tube",
+  "subcategory": "anatomy",
+  "description": "Auditory tube connecting middle ear to nasopharynx (Bartolomeo Eustachi)."
+ },
+ {
+  "term": "Bartholin gland",
+  "subcategory": "anatomy",
+  "description": "Greater vestibular gland of the vulva (Caspar Bartholin the Younger)."
+ },
+ {
+  "term": "Cowper gland",
+  "subcategory": "anatomy",
+  "description": "Bulbourethral gland in males (William Cowper)."
+ },
+ {
+  "term": "Meibomian gland",
+  "subcategory": "anatomy",
+  "description": "Sebaceous glands of the eyelid tarsal plate (Heinrich Meibom)."
+ },
+ {
+  "term": "Ampulla of Vater",
+  "subcategory": "anatomy",
+  "description": "Hepatopancreatic ampulla at the duodenum (Abraham Vater)."
+ },
+ {
+  "term": "Crypts of Lieberkühn",
+  "subcategory": "anatomy",
+  "description": "Intestinal glands of the mucosa (Johann Lieberkühn)."
+ },
+ {
+  "term": "Brunner glands",
+  "subcategory": "anatomy",
+  "description": "Submucosal glands of the duodenum (Johann Conrad Brunner)."
+ },
+ {
+  "term": "Kupffer cells",
+  "subcategory": "anatomy",
+  "description": "Resident macrophages of the liver sinusoids (Karl Wilhelm von Kupffer)."
+ },
+ {
+  "term": "Purkinje fibers",
+  "subcategory": "anatomy",
+  "description": "Terminal cardiac conduction fibers; also Purkinje cerebellar neurons (Jan Evangelista Purkyně)."
+ },
+ {
+  "term": "Space of Disse",
+  "subcategory": "anatomy",
+  "description": "Perisinusoidal space in the liver (Josef Disse)."
+ },
+ {
+  "term": "Canal of Schlemm",
+  "subcategory": "anatomy",
+  "description": "Scleral venous sinus draining aqueous humor (Friedrich Schlemm)."
+ },
+ {
+  "term": "Organ of Corti",
+  "subcategory": "anatomy",
+  "description": "Sensory receptor organ of the cochlea (Alfonso Corti)."
+ },
+ {
+  "term": "Sertoli cells",
+  "subcategory": "anatomy",
+  "description": "Sustentacular cells of the seminiferous tubules (Enrico Sertoli)."
+ },
+ {
+  "term": "Leydig cells",
+  "subcategory": "anatomy",
+  "description": "Testosterone-producing interstitial cells of the testis (Franz Leydig)."
+ },
+ {
+  "term": "Haversian canal",
+  "subcategory": "anatomy",
+  "description": "Central vascular canal of an osteon (Clopton Havers)."
+ },
+ {
+  "term": "Volkmann canal",
+  "subcategory": "anatomy",
+  "description": "Transverse channels connecting Haversian canals (Richard von Volkmann)."
+ },
+ {
+  "term": "Meckel diverticulum",
+  "subcategory": "anatomy",
+  "description": "Congenital ileal outpouching from the vitelline duct (Johann Friedrich Meckel)."
+ },
+ {
+  "term": "Pouch of Douglas",
+  "subcategory": "anatomy",
+  "description": "Rectouterine pouch, the peritoneal recess behind the uterus (James Douglas)."
+ },
+ {
+  "term": "Gerota fascia",
+  "subcategory": "anatomy",
+  "description": "Renal fascia enclosing the kidney (Dimitrie Gerota)."
+ },
+ {
+  "term": "Denonvilliers fascia",
+  "subcategory": "anatomy",
+  "description": "Rectoprostatic fascia between rectum and prostate (Charles-Pierre Denonvilliers)."
+ },
+ {
+  "term": "Scarpa fascia",
+  "subcategory": "anatomy",
+  "description": "Deep membranous layer of abdominal superficial fascia (Antonio Scarpa)."
+ },
+ {
+  "term": "Camper fascia",
+  "subcategory": "anatomy",
+  "description": "Superficial fatty layer of abdominal subcutaneous tissue (Petrus Camper)."
+ },
+ {
+  "term": "Waldeyer ring",
+  "subcategory": "anatomy",
+  "description": "Ring of pharyngeal lymphoid tissue (Heinrich Wilhelm von Waldeyer)."
+ },
+ {
+  "term": "Cistern of Pecquet",
+  "subcategory": "anatomy",
+  "description": "Cisterna chyli, the lymphatic dilation at the thoracic duct origin (Jean Pecquet)."
+ },
+ {
+  "term": "Foramen of Monro",
+  "subcategory": "anatomy",
+  "description": "Interventricular foramen connecting lateral and third ventricles (Alexander Monro)."
+ },
+ {
+  "term": "Aqueduct of Sylvius",
+  "subcategory": "anatomy",
+  "description": "Cerebral aqueduct linking third and fourth ventricles (Franciscus Sylvius)."
+ },
+ {
+  "term": "Foramen of Magendie",
+  "subcategory": "anatomy",
+  "description": "Median aperture of the fourth ventricle (François Magendie)."
+ },
+ {
+  "term": "Foramen of Luschka",
+  "subcategory": "anatomy",
+  "description": "Lateral apertures of the fourth ventricle (Hubert von Luschka)."
+ },
+ {
+  "term": "Sella turcica",
+  "subcategory": "anatomy",
+  "description": "Saddle-shaped bony fossa housing the pituitary (Latin, non-eponymous by name but classical)."
+ },
+ {
+  "term": "Circle of Zinn",
+  "subcategory": "anatomy",
+  "description": "Arterial circle around the optic nerve head (Johann Gottfried Zinn)."
+ },
+ {
+  "term": "Annulus of Zinn",
+  "subcategory": "anatomy",
+  "description": "Common tendinous ring of the extraocular muscles (Johann Gottfried Zinn)."
+ },
+ {
+  "term": "Tenon capsule",
+  "subcategory": "anatomy",
+  "description": "Fascial sheath of the eyeball (Jacques-René Tenon)."
+ },
+ {
+  "term": "Bowman capsule",
+  "subcategory": "anatomy",
+  "description": "Glomerular capsule of the nephron; also Bowman membrane of cornea (William Bowman)."
+ },
+ {
+  "term": "Descemet membrane",
+  "subcategory": "anatomy",
+  "description": "Basement membrane of the corneal endothelium (Jean Descemet)."
+ },
+ {
+  "term": "Bruch membrane",
+  "subcategory": "anatomy",
+  "description": "Innermost layer of the choroid (Karl Bruch)."
+ },
+ {
+  "term": "Glisson capsule",
+  "subcategory": "anatomy",
+  "description": "Fibrous capsule of the liver (Francis Glisson)."
+ },
+ {
+  "term": "Reissner membrane",
+  "subcategory": "anatomy",
+  "description": "Vestibular membrane of the cochlear duct (Ernst Reissner)."
+ },
+ {
+  "term": "Wharton duct",
+  "subcategory": "anatomy",
+  "description": "Excretory duct of the submandibular gland (Thomas Wharton)."
+ },
+ {
+  "term": "Stensen duct",
+  "subcategory": "anatomy",
+  "description": "Parotid gland duct (Niels Stensen)."
+ },
+ {
+  "term": "Wirsung duct",
+  "subcategory": "anatomy",
+  "description": "Main pancreatic duct (Johann Georg Wirsung)."
+ },
+ {
+  "term": "Santorini duct",
+  "subcategory": "anatomy",
+  "description": "Accessory pancreatic duct (Giovanni Domenico Santorini)."
+ },
+ {
+  "term": "Gartner duct",
+  "subcategory": "anatomy",
+  "description": "Vestigial mesonephric duct remnant in females (Hermann Gartner)."
+ },
+ {
+  "term": "Skene gland",
+  "subcategory": "anatomy",
+  "description": "Paraurethral glands in females (Alexander Skene)."
+ },
+ {
+  "term": "Auerbach plexus",
+  "subcategory": "anatomy",
+  "description": "Myenteric nerve plexus of the gut wall (Leopold Auerbach)."
+ },
+ {
+  "term": "Meissner plexus",
+  "subcategory": "anatomy",
+  "description": "Submucosal nerve plexus; also Meissner corpuscles (Georg Meissner)."
+ },
+ {
+  "term": "Pacinian corpuscle",
+  "subcategory": "anatomy",
+  "description": "Deep pressure and vibration mechanoreceptor (Filippo Pacini)."
+ },
+ {
+  "term": "Ruffini endings",
+  "subcategory": "anatomy",
+  "description": "Slow-adapting stretch mechanoreceptors in skin (Angelo Ruffini)."
+ },
+ {
+  "term": "Merkel cells",
+  "subcategory": "anatomy",
+  "description": "Touch-sensitive cells of the epidermis (Friedrich Sigmund Merkel)."
+ },
+ {
+  "term": "Betz cells",
+  "subcategory": "anatomy",
+  "description": "Giant pyramidal motor neurons of the cortex (Vladimir Betz)."
+ },
+ {
+  "term": "Rathke pouch",
+  "subcategory": "anatomy",
+  "description": "Embryonic outpouching forming the anterior pituitary (Martin Rathke)."
+ },
+ {
+  "term": "Cornu Ammonis",
+  "subcategory": "anatomy",
+  "description": "Hippocampal subfields (named for the ram's horn of Ammon)."
+ },
+ {
+  "term": "Sylvian fissure",
+  "subcategory": "anatomy",
+  "description": "Lateral sulcus of the cerebrum (Franciscus Sylvius)."
+ },
+ {
+  "term": "Rolandic fissure",
+  "subcategory": "anatomy",
+  "description": "Central sulcus of the cerebrum (Luigi Rolando)."
+ },
+ {
+  "term": "Calcar avis",
+  "subcategory": "anatomy",
+  "description": "Elevation in the lateral ventricle (classical Latin term)."
+ },
+ {
+  "term": "Gasserian ganglion",
+  "subcategory": "anatomy",
+  "description": "Trigeminal ganglion (Johann Laurentius Gasser)."
+ },
+ {
+  "term": "Dorello canal",
+  "subcategory": "anatomy",
+  "description": "Bony canal transmitting the abducens nerve (Primo Dorello)."
+ },
+ {
+  "term": "Guyon canal",
+  "subcategory": "anatomy",
+  "description": "Ulnar tunnel at the wrist (Jean Casimir Félix Guyon)."
+ },
+ {
+  "term": "Hesselbach triangle",
+  "subcategory": "anatomy",
+  "description": "Inguinal triangle, site of direct hernias (Franz Kaspar Hesselbach)."
+ },
+ {
+  "term": "Calot triangle",
+  "subcategory": "anatomy",
+  "description": "Hepatocystic triangle in cholecystectomy (Jean-François Calot)."
+ },
+ {
+  "term": "Fossa of Rosenmüller",
+  "subcategory": "anatomy",
+  "description": "Pharyngeal recess in the nasopharynx (Johann Christian Rosenmüller)."
+ },
+ {
+  "term": "Kiesselbach plexus",
+  "subcategory": "anatomy",
+  "description": "Anterior nasal vascular plexus, source of epistaxis (Wilhelm Kiesselbach)."
+ },
+ {
+  "term": "Batson plexus",
+  "subcategory": "anatomy",
+  "description": "Valveless vertebral venous plexus (Oscar Batson)."
+ },
+ {
+  "term": "Zuckerkandl organ",
+  "subcategory": "anatomy",
+  "description": "Para-aortic chromaffin body (Emil Zuckerkandl)."
+ },
+ {
+  "term": "Babinski sign",
+  "subcategory": "sign-or-test",
+  "description": "Upgoing great toe on plantar stimulation; indicates upper motor neuron lesion."
+ },
+ {
+  "term": "Murphy sign",
+  "subcategory": "sign-or-test",
+  "description": "Arrest of inspiration on RUQ palpation; suggests acute cholecystitis."
+ },
+ {
+  "term": "McBurney point",
+  "subcategory": "sign-or-test",
+  "description": "Point of maximal tenderness in appendicitis, two-thirds from umbilicus to ASIS."
+ },
+ {
+  "term": "Homan sign",
+  "subcategory": "sign-or-test",
+  "description": "Calf pain on dorsiflexion of the foot; historically associated with DVT."
+ },
+ {
+  "term": "Kernig sign",
+  "subcategory": "sign-or-test",
+  "description": "Resistance/pain on knee extension with hip flexed; meningeal irritation."
+ },
+ {
+  "term": "Brudzinski sign",
+  "subcategory": "sign-or-test",
+  "description": "Involuntary hip/knee flexion on passive neck flexion; meningismus."
+ },
+ {
+  "term": "Chvostek sign",
+  "subcategory": "sign-or-test",
+  "description": "Facial muscle twitch on tapping the facial nerve; hypocalcemia."
+ },
+ {
+  "term": "Trousseau sign",
+  "subcategory": "sign-or-test",
+  "description": "Carpopedal spasm with blood-pressure cuff inflation; hypocalcemia."
+ },
+ {
+  "term": "Cullen sign",
+  "subcategory": "sign-or-test",
+  "description": "Periumbilical ecchymosis; retroperitoneal or intra-abdominal hemorrhage."
+ },
+ {
+  "term": "Grey Turner sign",
+  "subcategory": "sign-or-test",
+  "description": "Flank ecchymosis; retroperitoneal hemorrhage, seen in severe pancreatitis."
+ },
+ {
+  "term": "Romberg sign",
+  "subcategory": "sign-or-test",
+  "description": "Loss of balance with eyes closed; proprioceptive/dorsal column dysfunction."
+ },
+ {
+  "term": "Tinel sign",
+  "subcategory": "sign-or-test",
+  "description": "Tingling on percussion over a nerve; nerve compression/regeneration."
+ },
+ {
+  "term": "Phalen maneuver",
+  "subcategory": "sign-or-test",
+  "description": "Wrist flexion reproducing paresthesia; carpal tunnel syndrome."
+ },
+ {
+  "term": "Valsalva maneuver",
+  "subcategory": "procedure",
+  "description": "Forced expiration against a closed glottis; used cardiac/ENT/autonomic testing."
+ },
+ {
+  "term": "Lasègue sign",
+  "subcategory": "sign-or-test",
+  "description": "Straight-leg-raise reproducing sciatic pain; lumbar radiculopathy."
+ },
+ {
+  "term": "Hoffmann sign",
+  "subcategory": "sign-or-test",
+  "description": "Finger flexion on flicking the middle fingernail; upper motor neuron sign."
+ },
+ {
+  "term": "Spurling test",
+  "subcategory": "sign-or-test",
+  "description": "Neck extension/rotation with compression reproducing radicular arm pain; cervical radiculopathy."
+ },
+ {
+  "term": "Lachman test",
+  "subcategory": "sign-or-test",
+  "description": "Anterior tibial translation assessing anterior cruciate ligament integrity."
+ },
+ {
+  "term": "McMurray test",
+  "subcategory": "sign-or-test",
+  "description": "Rotational knee maneuver producing click/pain; meniscal tear."
+ },
+ {
+  "term": "Ortolani maneuver",
+  "subcategory": "sign-or-test",
+  "description": "Reduction of a dislocated infant hip; developmental dysplasia screening."
+ },
+ {
+  "term": "Barlow maneuver",
+  "subcategory": "sign-or-test",
+  "description": "Provocative dislocation of an unstable infant hip; hip dysplasia screening."
+ },
+ {
+  "term": "Allen test",
+  "subcategory": "sign-or-test",
+  "description": "Assesses radial and ulnar arterial patency of the hand."
+ },
+ {
+  "term": "Adson test",
+  "subcategory": "sign-or-test",
+  "description": "Radial pulse change with arm/head positioning; thoracic outlet syndrome."
+ },
+ {
+  "term": "Trendelenburg sign",
+  "subcategory": "sign-or-test",
+  "description": "Pelvic drop on single-leg stance; hip abductor (gluteus medius) weakness."
+ },
+ {
+  "term": "Froment sign",
+  "subcategory": "sign-or-test",
+  "description": "Thumb IP flexion when pinching paper; ulnar nerve palsy."
+ },
+ {
+  "term": "Finkelstein test",
+  "subcategory": "sign-or-test",
+  "description": "Ulnar deviation with thumb tucked reproducing pain; De Quervain tenosynovitis."
+ },
+ {
+  "term": "Neer test",
+  "subcategory": "sign-or-test",
+  "description": "Passive shoulder elevation reproducing pain; subacromial impingement."
+ },
+ {
+  "term": "Hawkins test",
+  "subcategory": "sign-or-test",
+  "description": "Internal rotation of flexed shoulder reproducing pain; impingement."
+ },
+ {
+  "term": "Cozen test",
+  "subcategory": "sign-or-test",
+  "description": "Resisted wrist extension reproducing lateral elbow pain; lateral epicondylitis."
+ },
+ {
+  "term": "Beevor sign",
+  "subcategory": "sign-or-test",
+  "description": "Umbilical deviation on trunk flexion; selective abdominal muscle weakness."
+ },
+ {
+  "term": "Gower sign",
+  "subcategory": "sign-or-test",
+  "description": "Using hands to walk up the legs when rising; proximal muscle weakness."
+ },
+ {
+  "term": "Kehr sign",
+  "subcategory": "sign-or-test",
+  "description": "Referred left shoulder pain; splenic rupture/diaphragmatic irritation."
+ },
+ {
+  "term": "Rovsing sign",
+  "subcategory": "sign-or-test",
+  "description": "RLQ pain on LLQ palpation; appendicitis."
+ },
+ {
+  "term": "Blumberg sign",
+  "subcategory": "sign-or-test",
+  "description": "Rebound tenderness; peritoneal irritation."
+ },
+ {
+  "term": "Courvoisier sign",
+  "subcategory": "sign-or-test",
+  "description": "Palpable non-tender gallbladder with jaundice; distal biliary obstruction."
+ },
+ {
+  "term": "Prehn sign",
+  "subcategory": "sign-or-test",
+  "description": "Relief of scrotal pain on testicular elevation; favors epididymitis over torsion."
+ },
+ {
+  "term": "Nikolsky sign",
+  "subcategory": "sign-or-test",
+  "description": "Epidermal shearing with lateral pressure; pemphigus/SJS-TEN."
+ },
+ {
+  "term": "Auspitz sign",
+  "subcategory": "sign-or-test",
+  "description": "Pinpoint bleeding on removing scale; psoriasis."
+ },
+ {
+  "term": "Darier sign",
+  "subcategory": "sign-or-test",
+  "description": "Wheal on stroking a lesion; mastocytosis/urticaria pigmentosa."
+ },
+ {
+  "term": "Gottron sign",
+  "subcategory": "sign-or-test",
+  "description": "Violaceous papules over knuckles; dermatomyositis."
+ },
+ {
+  "term": "Hutchinson sign",
+  "subcategory": "sign-or-test",
+  "description": "Nasal-tip vesicles predicting ocular herpes zoster; also nail-fold melanoma pigment."
+ },
+ {
+  "term": "Battle sign",
+  "subcategory": "sign-or-test",
+  "description": "Mastoid ecchymosis; basilar skull fracture."
+ },
+ {
+  "term": "Levine sign",
+  "subcategory": "sign-or-test",
+  "description": "Clenched fist over the chest describing angina; ischemic chest pain."
+ },
+ {
+  "term": "Corrigan pulse",
+  "subcategory": "sign-or-test",
+  "description": "Water-hammer collapsing pulse; aortic regurgitation."
+ },
+ {
+  "term": "Quincke sign",
+  "subcategory": "sign-or-test",
+  "description": "Visible nail-bed capillary pulsation; aortic regurgitation."
+ },
+ {
+  "term": "Duroziez sign",
+  "subcategory": "sign-or-test",
+  "description": "To-and-fro femoral murmur on compression; aortic regurgitation."
+ },
+ {
+  "term": "Kussmaul sign",
+  "subcategory": "sign-or-test",
+  "description": "Rise in JVP on inspiration; constrictive pericarditis/tamponade."
+ },
+ {
+  "term": "Osler sign",
+  "subcategory": "sign-or-test",
+  "description": "Palpable artery despite occlusion (pseudohypertension); also Osler nodes in endocarditis."
+ },
+ {
+  "term": "Argyll Robertson pupil",
+  "subcategory": "sign-or-test",
+  "description": "Pupil accommodates but does not react to light; neurosyphilis."
+ },
+ {
+  "term": "Marcus Gunn pupil",
+  "subcategory": "sign-or-test",
+  "description": "Relative afferent pupillary defect on swinging-flashlight test; optic neuropathy."
+ },
+ {
+  "term": "Uhthoff phenomenon",
+  "subcategory": "sign-or-test",
+  "description": "Transient neurologic worsening with heat; multiple sclerosis."
+ },
+ {
+  "term": "Lhermitte sign",
+  "subcategory": "sign-or-test",
+  "description": "Electric-shock sensation down the spine on neck flexion; cervical cord/MS."
+ },
+ {
+  "term": "Wartenberg sign",
+  "subcategory": "sign-or-test",
+  "description": "Persistent little-finger abduction; ulnar nerve palsy."
+ },
+ {
+  "term": "Thomas test",
+  "subcategory": "sign-or-test",
+  "description": "Detects hip flexion contracture when opposite hip is flexed."
+ },
+ {
+  "term": "Schober test",
+  "subcategory": "sign-or-test",
+  "description": "Measures lumbar flexion; reduced in ankylosing spondylitis."
+ },
+ {
+  "term": "Gaenslen test",
+  "subcategory": "sign-or-test",
+  "description": "Provocative sacroiliac joint stress reproducing pain; sacroiliitis."
+ },
+ {
+  "term": "Patrick test",
+  "subcategory": "sign-or-test",
+  "description": "FABER maneuver stressing the hip/sacroiliac joint reproducing pain."
+ },
+ {
+  "term": "Weber test",
+  "subcategory": "sign-or-test",
+  "description": "Tuning fork on the vertex to lateralize hearing loss."
+ },
+ {
+  "term": "Rinne test",
+  "subcategory": "sign-or-test",
+  "description": "Compares air versus bone conduction with a tuning fork."
+ },
+ {
+  "term": "Dix-Hallpike maneuver",
+  "subcategory": "procedure",
+  "description": "Positional maneuver provoking nystagmus; benign paroxysmal positional vertigo."
+ },
+ {
+  "term": "Epley maneuver",
+  "subcategory": "procedure",
+  "description": "Canalith repositioning treatment for BPPV."
+ },
+ {
+  "term": "Bielschowsky test",
+  "subcategory": "sign-or-test",
+  "description": "Head-tilt test for fourth-nerve (superior oblique) palsy."
+ },
+ {
+  "term": "Simmonds-Thompson test",
+  "subcategory": "sign-or-test",
+  "description": "Calf squeeze producing plantar flexion; absent with Achilles rupture."
+ },
+ {
+  "term": "Whipple procedure",
+  "subcategory": "procedure",
+  "description": "Pancreaticoduodenectomy for pancreatic head and periampullary tumors"
+ },
+ {
+  "term": "Billroth I",
+  "subcategory": "procedure",
+  "description": "Gastroduodenostomy reconstruction after distal gastrectomy"
+ },
+ {
+  "term": "Billroth II",
+  "subcategory": "procedure",
+  "description": "Gastrojejunostomy reconstruction after distal gastrectomy"
+ },
+ {
+  "term": "Nissen fundoplication",
+  "subcategory": "procedure",
+  "description": "360-degree gastric fundal wrap for gastroesophageal reflux disease"
+ },
+ {
+  "term": "Hartmann procedure",
+  "subcategory": "procedure",
+  "description": "Sigmoid/rectal resection with end colostomy and rectal stump closure"
+ },
+ {
+  "term": "Roux-en-Y",
+  "subcategory": "procedure",
+  "description": "Y-shaped bowel reconstruction used in gastric bypass and biliary surgery"
+ },
+ {
+  "term": "Kasai procedure",
+  "subcategory": "procedure",
+  "description": "Hepatoportoenterostomy for biliary atresia in infants"
+ },
+ {
+  "term": "Fontan procedure",
+  "subcategory": "procedure",
+  "description": "Palliative connection of systemic venous return to pulmonary arteries in single-ventricle physiology"
+ },
+ {
+  "term": "Blalock-Taussig shunt",
+  "subcategory": "procedure",
+  "description": "Subclavian-to-pulmonary artery shunt for cyanotic congenital heart disease"
+ },
+ {
+  "term": "Norwood procedure",
+  "subcategory": "procedure",
+  "description": "Staged palliation for hypoplastic left heart syndrome"
+ },
+ {
+  "term": "Ross procedure",
+  "subcategory": "procedure",
+  "description": "Aortic valve replacement using the patient's own pulmonary valve autograft"
+ },
+ {
+  "term": "Bentall procedure",
+  "subcategory": "procedure",
+  "description": "Composite aortic root and valve replacement with coronary reimplantation"
+ },
+ {
+  "term": "Frey procedure",
+  "subcategory": "procedure",
+  "description": "Duodenum-preserving pancreatic head resection with lateral pancreaticojejunostomy"
+ },
+ {
+  "term": "Puestow procedure",
+  "subcategory": "procedure",
+  "description": "Lateral pancreaticojejunostomy for chronic pancreatitis"
+ },
+ {
+  "term": "Sistrunk procedure",
+  "subcategory": "procedure",
+  "description": "Excision of thyroglossal duct cyst with central hyoid bone"
+ },
+ {
+  "term": "Hartmann pouch",
+  "subcategory": "procedure",
+  "description": "Closed rectal stump left after Hartmann resection"
+ },
+ {
+  "term": "Mohs surgery",
+  "subcategory": "procedure",
+  "description": "Margin-controlled staged excision of skin cancer"
+ },
+ {
+  "term": "Whipple triad",
+  "subcategory": "classification",
+  "description": "Diagnostic triad for insulinoma: hypoglycemia symptoms, low glucose, relief with glucose"
+ },
+ {
+  "term": "Ladd procedure",
+  "subcategory": "procedure",
+  "description": "Correction of intestinal malrotation with division of Ladd bands"
+ },
+ {
+  "term": "Heller myotomy",
+  "subcategory": "procedure",
+  "description": "Esophageal myotomy for achalasia"
+ },
+ {
+  "term": "Ivor Lewis esophagectomy",
+  "subcategory": "procedure",
+  "description": "Combined abdominal and right thoracic approach esophagectomy"
+ },
+ {
+  "term": "Miles procedure",
+  "subcategory": "procedure",
+  "description": "Abdominoperineal resection of the rectum with permanent colostomy"
+ },
+ {
+  "term": "Bankart repair",
+  "subcategory": "procedure",
+  "description": "Surgical repair of anterior glenoid labral tear for shoulder instability"
+ },
+ {
+  "term": "Latarjet procedure",
+  "subcategory": "procedure",
+  "description": "Coracoid transfer for recurrent anterior shoulder instability"
+ },
+ {
+  "term": "Tenckhoff catheter",
+  "subcategory": "procedure",
+  "description": "Indwelling catheter for peritoneal dialysis access"
+ },
+ {
+  "term": "Seldinger technique",
+  "subcategory": "procedure",
+  "description": "Guidewire-based method for percutaneous vascular access"
+ },
+ {
+  "term": "Glasgow Coma Scale",
+  "subcategory": "classification",
+  "description": "Score of consciousness based on eye, verbal, and motor responses"
+ },
+ {
+  "term": "Ranson criteria",
+  "subcategory": "classification",
+  "description": "Prognostic scoring for severity of acute pancreatitis"
+ },
+ {
+  "term": "Killip classification",
+  "subcategory": "classification",
+  "description": "Heart failure severity grading in acute myocardial infarction"
+ },
+ {
+  "term": "Ann Arbor staging",
+  "subcategory": "classification",
+  "description": "Anatomic staging system for Hodgkin and non-Hodgkin lymphoma"
+ },
+ {
+  "term": "Bethesda system",
+  "subcategory": "classification",
+  "description": "Reporting system for cervical and thyroid cytology"
+ },
+ {
+  "term": "Gleason score",
+  "subcategory": "classification",
+  "description": "Histologic grading of prostate adenocarcinoma"
+ },
+ {
+  "term": "Child-Pugh score",
+  "subcategory": "classification",
+  "description": "Prognostic grading of chronic liver disease severity"
+ },
+ {
+  "term": "Dukes classification",
+  "subcategory": "classification",
+  "description": "Staging system for colorectal carcinoma spread"
+ },
+ {
+  "term": "Breslow thickness",
+  "subcategory": "classification",
+  "description": "Depth measurement for prognostic staging of melanoma"
+ },
+ {
+  "term": "Clark level",
+  "subcategory": "classification",
+  "description": "Anatomic level of dermal invasion in melanoma"
+ },
+ {
+  "term": "Nyhus classification",
+  "subcategory": "classification",
+  "description": "Classification of groin hernias"
+ },
+ {
+  "term": "Forrest classification",
+  "subcategory": "classification",
+  "description": "Endoscopic grading of peptic ulcer bleeding risk"
+ },
+ {
+  "term": "Rockall score",
+  "subcategory": "classification",
+  "description": "Risk scoring for upper gastrointestinal bleeding"
+ },
+ {
+  "term": "Hunt and Hess scale",
+  "subcategory": "classification",
+  "description": "Grading of subarachnoid hemorrhage severity"
+ },
+ {
+  "term": "Fisher grade",
+  "subcategory": "classification",
+  "description": "CT-based grading of subarachnoid blood for vasospasm risk"
+ },
+ {
+  "term": "Spetzler-Martin grade",
+  "subcategory": "classification",
+  "description": "Surgical risk grading of cerebral arteriovenous malformations"
+ },
+ {
+  "term": "Rankin scale",
+  "subcategory": "classification",
+  "description": "Modified scale measuring disability after stroke"
+ },
+ {
+  "term": "Mallampati classification",
+  "subcategory": "classification",
+  "description": "Airway assessment predicting difficulty of intubation"
+ },
+ {
+  "term": "Cormack-Lehane grade",
+  "subcategory": "classification",
+  "description": "Laryngoscopic view grading during intubation"
+ },
+ {
+  "term": "Salter-Harris classification",
+  "subcategory": "classification",
+  "description": "Grading of pediatric growth plate fractures"
+ },
+ {
+  "term": "Garden classification",
+  "subcategory": "classification",
+  "description": "Grading of femoral neck fractures"
+ },
+ {
+  "term": "Gustilo-Anderson classification",
+  "subcategory": "classification",
+  "description": "Grading of open fracture severity"
+ },
+ {
+  "term": "Weber classification",
+  "subcategory": "classification",
+  "description": "Classification of ankle fractures by fibular level"
+ },
+ {
+  "term": "Tokuhashi score",
+  "subcategory": "classification",
+  "description": "Prognostic scoring for metastatic spinal tumors"
+ },
+ {
+  "term": "Nurick grade",
+  "subcategory": "classification",
+  "description": "Grading of disability in cervical spondylotic myelopathy"
+ },
+ {
+  "term": "Hoehn and Yahr scale",
+  "subcategory": "classification",
+  "description": "Staging of Parkinson disease progression"
+ },
+ {
+  "term": "Modified Fisher scale",
+  "subcategory": "classification",
+  "description": "Refined CT grading of subarachnoid hemorrhage"
+ },
+ {
+  "term": "Banff classification",
+  "subcategory": "classification",
+  "description": "Histologic grading of renal allograft rejection"
+ },
+ {
+  "term": "Marsh classification",
+  "subcategory": "classification",
+  "description": "Histologic grading of celiac disease duodenal changes"
+ },
+ {
+  "term": "Lauren classification",
+  "subcategory": "classification",
+  "description": "Histologic classification of gastric carcinoma (intestinal vs diffuse)"
+ },
+ {
+  "term": "Vaughan Williams classification",
+  "subcategory": "classification",
+  "description": "Classification of antiarrhythmic drugs"
+ },
+ {
+  "term": "Los Angeles classification",
+  "subcategory": "classification",
+  "description": "Endoscopic grading of erosive esophagitis"
+ },
+ {
+  "term": "McDonald criteria",
+  "subcategory": "classification",
+  "description": "Diagnostic criteria for multiple sclerosis"
+ },
+ {
+  "term": "Jones criteria",
+  "subcategory": "classification",
+  "description": "Diagnostic criteria for acute rheumatic fever"
+ },
+ {
+  "term": "Duke criteria",
+  "subcategory": "classification",
+  "description": "Diagnostic criteria for infective endocarditis"
+ },
+ {
+  "term": "Light criteria",
+  "subcategory": "classification",
+  "description": "Criteria distinguishing exudative from transudative pleural effusions"
+ },
+ {
+  "term": "Ottawa ankle rules",
+  "subcategory": "classification",
+  "description": "Clinical decision rules for ankle radiography"
+ },
+ {
+  "term": "Wells score",
+  "subcategory": "classification",
+  "description": "Clinical probability scoring for deep vein thrombosis and pulmonary embolism"
+ },
+ {
+  "term": "Centor criteria",
+  "subcategory": "classification",
+  "description": "Clinical scoring for streptococcal pharyngitis likelihood"
+ },
+ {
+  "term": "Alvarado score",
+  "subcategory": "classification",
+  "description": "Clinical scoring for likelihood of acute appendicitis"
+ },
+ {
+  "term": "Bishop score",
+  "subcategory": "classification",
+  "description": "Assessment of cervical readiness for labor induction"
+ },
+ {
+  "term": "Apgar score",
+  "subcategory": "classification",
+  "description": "Assessment of newborn condition at birth"
+ },
+ {
+  "term": "Tanner staging",
+  "subcategory": "classification",
+  "description": "Staging of pubertal development"
+ },
+ {
+  "term": "Kellgren-Lawrence grade",
+  "subcategory": "classification",
+  "description": "Radiographic grading of osteoarthritis severity"
+ },
+ {
+  "term": "Fitzpatrick scale",
+  "subcategory": "classification",
+  "description": "Classification of skin phototype and UV response"
+ },
+ {
+  "term": "Hinchey classification",
+  "subcategory": "classification",
+  "description": "Staging of complicated diverticulitis"
+ },
+ {
+  "term": "Bosniak classification",
+  "subcategory": "classification",
+  "description": "CT-based grading of renal cystic lesions"
+ },
+ {
+  "term": "Fuhrman grade",
+  "subcategory": "classification",
+  "description": "Nuclear grading of renal cell carcinoma"
+ },
+ {
+  "term": "King classification",
+  "subcategory": "classification",
+  "description": "Classification of adolescent idiopathic scoliosis curves"
+ },
+ {
+  "term": "Sokal score",
+  "subcategory": "classification",
+  "description": "Prognostic scoring for chronic myeloid leukemia"
+ }
+]

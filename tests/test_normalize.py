@@ -1,0 +1,106 @@
+"""Tests for the shared QA/normalization primitives and the dedupe pass."""
+
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT))
+
+from parsers import extraction as ex  # noqa: E402
+from medical_wordbank.schema import CanonicalRecord  # noqa: E402
+from pipeline.normalize import normalize_records  # noqa: E402
+
+
+class RejectTerm(unittest.TestCase):
+    def test_rejects_nonterms(self):
+        for junk in ["5 mcg", "0.8 mL", "21", "W", "DT", "IG", "D614", "W-135",
+                     "H5", "- IM", "IG IM", "waist circumference", "Cluster Analysis",
+                     "Survival Curve", "physical exam", ""]:
+            self.assertTrue(ex.reject_term(junk), f"should reject: {junk!r}")
+
+    def test_keeps_real_terms(self):
+        for good in ["metoprolol", "Staphylococcus aureus", "MMR", "BCG", "T3",
+                     "B12", "HbA1c", "myocardial infarction", "Sjögren", "PCV13",
+                     "Glasgow Coma Scale", "Apgar Score"]:
+            self.assertFalse(ex.reject_term(good), f"should keep: {good!r}")
+
+
+class ParensAndSingular(unittest.TestCase):
+    def test_strip_parens(self):
+        self.assertEqual(ex.strip_parens("Skate (Fish)"), "Skate")
+        self.assertEqual(ex.strip_parens("Biofeedback (Psychology)"), "Biofeedback")
+
+    def test_safe_singularize_maps(self):
+        self.assertEqual(ex.singularize("Meningitides"), "Meningitis")
+        self.assertEqual(ex.singularize("Carcinomata"), "Carcinoma")
+        self.assertEqual(ex.singularize("Colonoscopies"), "Colonoscopy")
+        self.assertEqual(ex.singularize("Atrophies"), "Atrophy")
+        # must NOT corrupt Latin/singular-looking words
+        self.assertEqual(ex.singularize("Meningitis"), "Meningitis")
+        self.assertEqual(ex.singularize("Herpes"), "Herpes")
+
+    def test_singular_candidates(self):
+        self.assertIn("leukemia", ex.singular_candidates("leukemias"))
+        self.assertIn("syndrome", ex.singular_candidates("syndromes"))
+        self.assertIn("abscess", ex.singular_candidates("abscesses"))
+
+
+class NormalizePass(unittest.TestCase):
+    def _rec(self, term, category="diseases", source="MeSH"):
+        return CanonicalRecord(term=term, category=category, source=source)
+
+    def test_drops_plural_when_singular_present(self):
+        recs = [self._rec("Resorption"), self._rec("Resorptions"),
+                self._rec("Leukemia"), self._rec("Leukemias")]
+        kept, stats = normalize_records(recs)
+        terms = {r.term for r in kept}
+        self.assertEqual(terms, {"Resorption", "Leukemia"})
+        self.assertEqual(stats["plural_dupes"], 2)
+
+    def test_keeps_standalone_plural_with_no_singular(self):
+        # "Measles" has no "Measle" in the corpus -> must survive
+        kept, _ = normalize_records([self._rec("Measles"), self._rec("Mumps")])
+        self.assertEqual({r.term for r in kept}, {"Measles", "Mumps"})
+
+    def test_rejects_and_strips(self):
+        recs = [self._rec("Skate (Fish)", category="microbiology"),
+                self._rec("5 mcg", category="medications"),
+                self._rec("metoprolol", category="medications")]
+        kept, stats = normalize_records(recs)
+        terms = {r.term for r in kept}
+        self.assertIn("Skate", terms)          # parens stripped, term kept
+        self.assertIn("metoprolol", terms)
+        self.assertNotIn("5 mcg", terms)        # rejected
+        self.assertGreaterEqual(stats["rejected"], 1)
+
+    def test_dedupe_keeps_first_surface_but_merges_provenance(self):
+        # First record wins the surface form and category; the duplicate's
+        # provenance is absorbed, not discarded.
+        recs = [self._rec("Cholera", source="MeSH"),
+                self._rec("cholera", source="ICD-10-CM")]
+        kept, _ = normalize_records(recs)
+        self.assertEqual(len(kept), 1)
+        self.assertEqual(kept[0].term, "Cholera")
+        self.assertEqual(kept[0].source, "MeSH|ICD-10-CM")
+
+    def test_dedupe_merges_priority_specialty_and_definition(self):
+        # This is the bug that hid 493 Top-250 drugs: the later record carried
+        # priority/specialty that a plain discard would have thrown away.
+        a = self._rec("metoprolol", category="medications", source="Drugs@FDA")
+        a.priority, a.specialty, a.definition = 70, [], ""
+        b = self._rec("Metoprolol", category="medications", source="ClinCalc Top 250")
+        b.priority, b.specialty, b.definition = 95, ["Cardiology"], "beta blocker"
+        kept, _ = normalize_records([a, b])
+        self.assertEqual(len(kept), 1)
+        merged = kept[0]
+        self.assertEqual(merged.term, "metoprolol")            # first surface kept
+        self.assertEqual(merged.priority, 95)                   # best priority wins
+        self.assertEqual(merged.specialty, ["Cardiology"])      # specialties unioned
+        self.assertEqual(merged.definition, "beta blocker")     # definition filled in
+        self.assertIn("ClinCalc Top 250", merged.source)         # provenance retained
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

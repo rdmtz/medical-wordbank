@@ -1,0 +1,25 @@
+[project]
+name = "medical-wordbank"
+version = "0.0.1"
+description = "Open medical vocabulary for speech-to-text / spell-check custom dictionaries (Wispr Flow and friends)"
+readme = "README.md"
+requires-python = ">=3.11"
+# The export engine and pipeline are stdlib-only on purpose. Source parsers
+# (added later) may pull optional deps — declared under [project.optional-dependencies].
+dependencies = []
+
+[project.optional-dependencies]
+# Installed only when running the heavier ingestion parsers.
+parsers = [
+    "polars>=1.0",
+    "requests>=2.31",
+    "pyyaml>=6.0",
+    "lxml>=5.0",       # MeSH XML
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,2637 @@
+[
+ {
+  "name": "pravastatin",
+  "is_brand": false,
+  "num": 24
+ },
+ {
+  "name": "Pravachol",
+  "is_brand": true,
+  "num": 24
+ },
+ {
+  "name": "lisinopril",
+  "is_brand": false,
+  "num": 1
+ },
+ {
+  "name": "Prinivil",
+  "is_brand": true,
+  "num": 1
+ },
+ {
+  "name": "Zestril",
+  "is_brand": true,
+  "num": 1
+ },
+ {
+  "name": "simvastatin",
+  "is_brand": false,
+  "num": 25
+ },
+ {
+  "name": "Zocor",
+  "is_brand": true,
+  "num": 25
+ },
+ {
+  "name": "hydrochlorothiazide",
+  "is_brand": false,
+  "num": 2
+ },
+ {
+  "name": "Prinzide",
+  "is_brand": true,
+  "num": 2
+ },
+ {
+  "name": "Zestoretic",
+  "is_brand": true,
+  "num": 2
+ },
+ {
+  "name": "ezetimibe",
+  "is_brand": false,
+  "num": 26
+ },
+ {
+  "name": "Vytorin",
+  "is_brand": true,
+  "num": 26
+ },
+ {
+  "name": "enalapril",
+  "is_brand": false,
+  "num": 3
+ },
+ {
+  "name": "Vasotec",
+  "is_brand": true,
+  "num": 3
+ },
+ {
+  "name": "atorvastatin",
+  "is_brand": false,
+  "num": 27
+ },
+ {
+  "name": "Lipitor",
+  "is_brand": true,
+  "num": 27
+ },
+ {
+  "name": "ramipril",
+  "is_brand": false,
+  "num": 4
+ },
+ {
+  "name": "Altace",
+  "is_brand": true,
+  "num": 4
+ },
+ {
+  "name": "rosuvastatin",
+  "is_brand": false,
+  "num": 28
+ },
+ {
+  "name": "Crestor",
+  "is_brand": true,
+  "num": 28
+ },
+ {
+  "name": "losartan",
+  "is_brand": false,
+  "num": 5
+ },
+ {
+  "name": "Cozaar",
+  "is_brand": true,
+  "num": 5
+ },
+ {
+  "name": "olmesartan",
+  "is_brand": false,
+  "num": 6
+ },
+ {
+  "name": "Benicar",
+  "is_brand": true,
+  "num": 6
+ },
+ {
+  "name": "fenofibrate",
+  "is_brand": false,
+  "num": 29
+ },
+ {
+  "name": "Tricor",
+  "is_brand": true,
+  "num": 29
+ },
+ {
+  "name": "valsartan",
+  "is_brand": false,
+  "num": 7
+ },
+ {
+  "name": "Diovan",
+  "is_brand": true,
+  "num": 7
+ },
+ {
+  "name": "gemfibrozil",
+  "is_brand": false,
+  "num": 30
+ },
+ {
+  "name": "Lopid",
+  "is_brand": true,
+  "num": 30
+ },
+ {
+  "name": "omega-3 acid ethyl esters",
+  "is_brand": false,
+  "num": 31
+ },
+ {
+  "name": "Lovaza",
+  "is_brand": true,
+  "num": 31
+ },
+ {
+  "name": "atenolol",
+  "is_brand": false,
+  "num": 8
+ },
+ {
+  "name": "Tenormin",
+  "is_brand": true,
+  "num": 8
+ },
+ {
+  "name": "niacin",
+  "is_brand": false,
+  "num": 32
+ },
+ {
+  "name": "Niaspan",
+  "is_brand": true,
+  "num": 32
+ },
+ {
+  "name": "metoprolol tartrate",
+  "is_brand": false,
+  "num": 9
+ },
+ {
+  "name": "Lopressor",
+  "is_brand": true,
+  "num": 9
+ },
+ {
+  "name": "Zetia",
+  "is_brand": true,
+  "num": 33
+ },
+ {
+  "name": "metoprolol succinate",
+  "is_brand": false,
+  "num": 10
+ },
+ {
+  "name": "Toprol XL",
+  "is_brand": true,
+  "num": 10
+ },
+ {
+  "name": "colesevelam",
+  "is_brand": false,
+  "num": 34
+ },
+ {
+  "name": "Welchol",
+  "is_brand": true,
+  "num": 34
+ },
+ {
+  "name": "nebivolol",
+  "is_brand": false,
+  "num": 11
+ },
+ {
+  "name": "Bystolic",
+  "is_brand": true,
+  "num": 11
+ },
+ {
+  "name": "propranolol",
+  "is_brand": false,
+  "num": 12
+ },
+ {
+  "name": "Inderal",
+  "is_brand": true,
+  "num": 12
+ },
+ {
+  "name": "aspirin",
+  "is_brand": false,
+  "num": 35
+ },
+ {
+  "name": "carvedilol",
+  "is_brand": false,
+  "num": 13
+ },
+ {
+  "name": "Coreg",
+  "is_brand": true,
+  "num": 13
+ },
+ {
+  "name": "dipyridamole",
+  "is_brand": false,
+  "num": 36
+ },
+ {
+  "name": "Aggrenox",
+  "is_brand": true,
+  "num": 36
+ },
+ {
+  "name": "clopidogrel",
+  "is_brand": false,
+  "num": 37
+ },
+ {
+  "name": "Plavix",
+  "is_brand": true,
+  "num": 37
+ },
+ {
+  "name": "nifedipine xl",
+  "is_brand": false,
+  "num": 14
+ },
+ {
+  "name": "Procardia XL",
+  "is_brand": true,
+  "num": 14
+ },
+ {
+  "name": "prasugrel",
+  "is_brand": false,
+  "num": 38
+ },
+ {
+  "name": "Effient",
+  "is_brand": true,
+  "num": 38
+ },
+ {
+  "name": "amlodipine",
+  "is_brand": false,
+  "num": 15
+ },
+ {
+  "name": "Norvasc",
+  "is_brand": true,
+  "num": 15
+ },
+ {
+  "name": "ticagrelor",
+  "is_brand": false,
+  "num": 39
+ },
+ {
+  "name": "Brilinta",
+  "is_brand": true,
+  "num": 39
+ },
+ {
+  "name": "benazepril",
+  "is_brand": false,
+  "num": 16
+ },
+ {
+  "name": "Lotrel",
+  "is_brand": true,
+  "num": 16
+ },
+ {
+  "name": "diltiazem",
+  "is_brand": false,
+  "num": 17
+ },
+ {
+  "name": "Cardizem CD",
+  "is_brand": true,
+  "num": 17
+ },
+ {
+  "name": "warfarin",
+  "is_brand": false,
+  "num": 40
+ },
+ {
+  "name": "Coumadin",
+  "is_brand": true,
+  "num": 40
+ },
+ {
+  "name": "enoxaparin",
+  "is_brand": false,
+  "num": 41
+ },
+ {
+  "name": "Lovenox",
+  "is_brand": true,
+  "num": 41
+ },
+ {
+  "name": "Microzide",
+  "is_brand": true,
+  "num": 18
+ },
+ {
+  "name": "metolazone",
+  "is_brand": false,
+  "num": 19
+ },
+ {
+  "name": "Zaroxolyn",
+  "is_brand": true,
+  "num": 19
+ },
+ {
+  "name": "furosemide",
+  "is_brand": false,
+  "num": 20
+ },
+ {
+  "name": "Lasix",
+  "is_brand": true,
+  "num": 20
+ },
+ {
+  "name": "torsemide",
+  "is_brand": false,
+  "num": 21
+ },
+ {
+  "name": "Demadex",
+  "is_brand": true,
+  "num": 21
+ },
+ {
+  "name": "dabigatran",
+  "is_brand": false,
+  "num": 42
+ },
+ {
+  "name": "Pradaxa",
+  "is_brand": true,
+  "num": 42
+ },
+ {
+  "name": "bumetanide",
+  "is_brand": false,
+  "num": 22
+ },
+ {
+  "name": "Bumex",
+  "is_brand": true,
+  "num": 22
+ },
+ {
+  "name": "rivaroxaban",
+  "is_brand": false,
+  "num": 43
+ },
+ {
+  "name": "Xarelto",
+  "is_brand": true,
+  "num": 43
+ },
+ {
+  "name": "spironolactone",
+  "is_brand": false,
+  "num": 23
+ },
+ {
+  "name": "Aldactone",
+  "is_brand": true,
+  "num": 23
+ },
+ {
+  "name": "apixaban",
+  "is_brand": false,
+  "num": 44
+ },
+ {
+  "name": "Eliquis",
+  "is_brand": true,
+  "num": 44
+ },
+ {
+  "name": "nitroglycerin",
+  "is_brand": false,
+  "num": 45
+ },
+ {
+  "name": "Nitrostat",
+  "is_brand": true,
+  "num": 45
+ },
+ {
+  "name": "amiodarone",
+  "is_brand": false,
+  "num": 48
+ },
+ {
+  "name": "Cordarone",
+  "is_brand": true,
+  "num": 48
+ },
+ {
+  "name": "Pacerone",
+  "is_brand": true,
+  "num": 48
+ },
+ {
+  "name": "isosorbide mononitrate",
+  "is_brand": false,
+  "num": 46
+ },
+ {
+  "name": "Imdur",
+  "is_brand": true,
+  "num": 46
+ },
+ {
+  "name": "digoxin",
+  "is_brand": false,
+  "num": 49
+ },
+ {
+  "name": "Lanoxin",
+  "is_brand": true,
+  "num": 49
+ },
+ {
+  "name": "ranolazine",
+  "is_brand": false,
+  "num": 47
+ },
+ {
+  "name": "Ranexa",
+  "is_brand": true,
+  "num": 47
+ },
+ {
+  "name": "fluticasone",
+  "is_brand": false,
+  "num": 50
+ },
+ {
+  "name": "Flovent",
+  "is_brand": true,
+  "num": 50
+ },
+ {
+  "name": "albuterol",
+  "is_brand": false,
+  "num": 56
+ },
+ {
+  "name": "Ventolin",
+  "is_brand": true,
+  "num": 56
+ },
+ {
+  "name": "Proventil",
+  "is_brand": true,
+  "num": 56
+ },
+ {
+  "name": "budesonide",
+  "is_brand": false,
+  "num": 51
+ },
+ {
+  "name": "Pulmicort",
+  "is_brand": true,
+  "num": 51
+ },
+ {
+  "name": "levalbuterol",
+  "is_brand": false,
+  "num": 57
+ },
+ {
+  "name": "Xopenex",
+  "is_brand": true,
+  "num": 57
+ },
+ {
+  "name": "salmeterol",
+  "is_brand": false,
+  "num": 52
+ },
+ {
+  "name": "Serevent",
+  "is_brand": true,
+  "num": 52
+ },
+ {
+  "name": "ipratropium",
+  "is_brand": false,
+  "num": 58
+ },
+ {
+  "name": "Atrovent",
+  "is_brand": true,
+  "num": 58
+ },
+ {
+  "name": "formoterol",
+  "is_brand": false,
+  "num": 53
+ },
+ {
+  "name": "Foradil",
+  "is_brand": true,
+  "num": 53
+ },
+ {
+  "name": "tiotropium",
+  "is_brand": false,
+  "num": 59
+ },
+ {
+  "name": "Spiriva",
+  "is_brand": true,
+  "num": 59
+ },
+ {
+  "name": "Advair",
+  "is_brand": true,
+  "num": 54
+ },
+ {
+  "name": "Combivent",
+  "is_brand": true,
+  "num": 60
+ },
+ {
+  "name": "DuoNeb",
+  "is_brand": true,
+  "num": 60
+ },
+ {
+  "name": "Symbicort",
+  "is_brand": true,
+  "num": 55
+ },
+ {
+  "name": "montelukast",
+  "is_brand": false,
+  "num": 61
+ },
+ {
+  "name": "Singulair",
+  "is_brand": true,
+  "num": 61
+ },
+ {
+  "name": "omeprazole",
+  "is_brand": false,
+  "num": 62
+ },
+ {
+  "name": "Prilosec",
+  "is_brand": true,
+  "num": 62
+ },
+ {
+  "name": "dicyclomine",
+  "is_brand": false,
+  "num": 75
+ },
+ {
+  "name": "Bentyl",
+  "is_brand": true,
+  "num": 75
+ },
+ {
+  "name": "esomeprazole",
+  "is_brand": false,
+  "num": 63
+ },
+ {
+  "name": "Nexium",
+  "is_brand": true,
+  "num": 63
+ },
+ {
+  "name": "loperamide",
+  "is_brand": false,
+  "num": 76
+ },
+ {
+  "name": "Imodium",
+  "is_brand": true,
+  "num": 76
+ },
+ {
+  "name": "pantoprazole",
+  "is_brand": false,
+  "num": 64
+ },
+ {
+  "name": "Protonix",
+  "is_brand": true,
+  "num": 64
+ },
+ {
+  "name": "diphenoxylate",
+  "is_brand": false,
+  "num": 77
+ },
+ {
+  "name": "atropine",
+  "is_brand": false,
+  "num": 77
+ },
+ {
+  "name": "Lomotil",
+  "is_brand": true,
+  "num": 77
+ },
+ {
+  "name": "lansoprazole",
+  "is_brand": false,
+  "num": 65
+ },
+ {
+  "name": "Prevacid",
+  "is_brand": true,
+  "num": 65
+ },
+ {
+  "name": "mesalamine",
+  "is_brand": false,
+  "num": 78
+ },
+ {
+  "name": "Asacol-HD",
+  "is_brand": true,
+  "num": 78
+ },
+ {
+  "name": "Delzicol",
+  "is_brand": true,
+  "num": 78
+ },
+ {
+  "name": "dexlansoprazole",
+  "is_brand": false,
+  "num": 66
+ },
+ {
+  "name": "Dexilant",
+  "is_brand": true,
+  "num": 66
+ },
+ {
+  "name": "ondansetron",
+  "is_brand": false,
+  "num": 79
+ },
+ {
+  "name": "Zofran",
+  "is_brand": true,
+  "num": 79
+ },
+ {
+  "name": "prochlorperazine",
+  "is_brand": false,
+  "num": 80
+ },
+ {
+  "name": "Compazine",
+  "is_brand": true,
+  "num": 80
+ },
+ {
+  "name": "famotidine",
+  "is_brand": false,
+  "num": 67
+ },
+ {
+  "name": "Pepcid",
+  "is_brand": true,
+  "num": 67
+ },
+ {
+  "name": "promethazine",
+  "is_brand": false,
+  "num": 81
+ },
+ {
+  "name": "Phenergan",
+  "is_brand": true,
+  "num": 81
+ },
+ {
+  "name": "ranitidine",
+  "is_brand": false,
+  "num": 68
+ },
+ {
+  "name": "Zantac",
+  "is_brand": true,
+  "num": 68
+ },
+ {
+  "name": "metoclopramide",
+  "is_brand": false,
+  "num": 82
+ },
+ {
+  "name": "Reglan",
+  "is_brand": true,
+  "num": 82
+ },
+ {
+  "name": "senna",
+  "is_brand": false,
+  "num": 69
+ },
+ {
+  "name": "Senokot",
+  "is_brand": true,
+  "num": 69
+ },
+ {
+  "name": "bisacodyl",
+  "is_brand": false,
+  "num": 70
+ },
+ {
+  "name": "Dulcolax",
+  "is_brand": true,
+  "num": 70
+ },
+ {
+  "name": "docusate",
+  "is_brand": false,
+  "num": 71
+ },
+ {
+  "name": "Colace",
+  "is_brand": true,
+  "num": 71
+ },
+ {
+  "name": "Senokot-S",
+  "is_brand": true,
+  "num": 72
+ },
+ {
+  "name": "peg 3350",
+  "is_brand": false,
+  "num": 73
+ },
+ {
+  "name": "MiraLAX",
+  "is_brand": true,
+  "num": 73
+ },
+ {
+  "name": "peg 3350 with electrolytes",
+  "is_brand": false,
+  "num": 74
+ },
+ {
+  "name": "GoLYTELY",
+  "is_brand": true,
+  "num": 74
+ },
+ {
+  "name": "cinacalcet",
+  "is_brand": false,
+  "num": 83
+ },
+ {
+  "name": "Sensipar",
+  "is_brand": true,
+  "num": 83
+ },
+ {
+  "name": "sevelamer carbonate",
+  "is_brand": false,
+  "num": 84
+ },
+ {
+  "name": "Renvela",
+  "is_brand": true,
+  "num": 84
+ },
+ {
+  "name": "epoetin alfa",
+  "is_brand": false,
+  "num": 86
+ },
+ {
+  "name": "Epogen",
+  "is_brand": true,
+  "num": 86
+ },
+ {
+  "name": "Procrit",
+  "is_brand": true,
+  "num": 86
+ },
+ {
+  "name": "potassium chloride",
+  "is_brand": false,
+  "num": 85
+ },
+ {
+  "name": "Klor-Con",
+  "is_brand": true,
+  "num": 85
+ },
+ {
+  "name": "darbepoetin",
+  "is_brand": false,
+  "num": 87
+ },
+ {
+  "name": "Aranesp",
+  "is_brand": true,
+  "num": 87
+ },
+ {
+  "name": "sumatriptan",
+  "is_brand": false,
+  "num": 88
+ },
+ {
+  "name": "Imitrex",
+  "is_brand": true,
+  "num": 88
+ },
+ {
+  "name": "eletriptan",
+  "is_brand": false,
+  "num": 89
+ },
+ {
+  "name": "Relpax",
+  "is_brand": true,
+  "num": 89
+ },
+ {
+  "name": "meloxicam",
+  "is_brand": false,
+  "num": 108
+ },
+ {
+  "name": "Mobic",
+  "is_brand": true,
+  "num": 108
+ },
+ {
+  "name": "rizatriptan",
+  "is_brand": false,
+  "num": 90
+ },
+ {
+  "name": "Maxalt",
+  "is_brand": true,
+  "num": 90
+ },
+ {
+  "name": "naproxen",
+  "is_brand": false,
+  "num": 109
+ },
+ {
+  "name": "Naprosyn",
+  "is_brand": true,
+  "num": 109
+ },
+ {
+  "name": "Aleve",
+  "is_brand": true,
+  "num": 109
+ },
+ {
+  "name": "butalbital",
+  "is_brand": false,
+  "num": 91
+ },
+ {
+  "name": "acetaminophen",
+  "is_brand": false,
+  "num": 91
+ },
+ {
+  "name": "caffeine",
+  "is_brand": false,
+  "num": 91
+ },
+ {
+  "name": "Fioricet",
+  "is_brand": true,
+  "num": 91
+ },
+ {
+  "name": "ibuprofen",
+  "is_brand": false,
+  "num": 110
+ },
+ {
+  "name": "Advil",
+  "is_brand": true,
+  "num": 110
+ },
+ {
+  "name": "Motrin",
+  "is_brand": true,
+  "num": 110
+ },
+ {
+  "name": "Fiorinal",
+  "is_brand": true,
+  "num": 92
+ },
+ {
+  "name": "diclofenac",
+  "is_brand": false,
+  "num": 111
+ },
+ {
+  "name": "Voltaren",
+  "is_brand": true,
+  "num": 111
+ },
+ {
+  "name": "celecoxib",
+  "is_brand": false,
+  "num": 112
+ },
+ {
+  "name": "Celebrex",
+  "is_brand": true,
+  "num": 112
+ },
+ {
+  "name": "phenytoin",
+  "is_brand": false,
+  "num": 93
+ },
+ {
+  "name": "Dilantin",
+  "is_brand": true,
+  "num": 93
+ },
+ {
+  "name": "valproic acid",
+  "is_brand": false,
+  "num": 94
+ },
+ {
+  "name": "Depakote",
+  "is_brand": true,
+  "num": 94
+ },
+ {
+  "name": "Depakene",
+  "is_brand": true,
+  "num": 94
+ },
+ {
+  "name": "carisoprodol",
+  "is_brand": false,
+  "num": 113
+ },
+ {
+  "name": "Soma",
+  "is_brand": true,
+  "num": 113
+ },
+ {
+  "name": "lamotrigine",
+  "is_brand": false,
+  "num": 95
+ },
+ {
+  "name": "Lamictal",
+  "is_brand": true,
+  "num": 95
+ },
+ {
+  "name": "cyclobenzaprine",
+  "is_brand": false,
+  "num": 114
+ },
+ {
+  "name": "Flexeril",
+  "is_brand": true,
+  "num": 114
+ },
+ {
+  "name": "carbamazepine",
+  "is_brand": false,
+  "num": 96
+ },
+ {
+  "name": "Tegretol",
+  "is_brand": true,
+  "num": 96
+ },
+ {
+  "name": "Carbatrol",
+  "is_brand": true,
+  "num": 96
+ },
+ {
+  "name": "oxcarbazepine",
+  "is_brand": false,
+  "num": 97
+ },
+ {
+  "name": "Trileptal",
+  "is_brand": true,
+  "num": 97
+ },
+ {
+  "name": "levetiracetam",
+  "is_brand": false,
+  "num": 98
+ },
+ {
+  "name": "Keppra",
+  "is_brand": true,
+  "num": 98
+ },
+ {
+  "name": "gabapentin",
+  "is_brand": false,
+  "num": 115
+ },
+ {
+  "name": "Neurontin",
+  "is_brand": true,
+  "num": 115
+ },
+ {
+  "name": "pregabalin",
+  "is_brand": false,
+  "num": 116
+ },
+ {
+  "name": "Lyrica",
+  "is_brand": true,
+  "num": 116
+ },
+ {
+  "name": "lidocaine patch",
+  "is_brand": false,
+  "num": 117
+ },
+ {
+  "name": "Lidoderm",
+  "is_brand": true,
+  "num": 117
+ },
+ {
+  "name": "morphine",
+  "is_brand": false,
+  "num": 99
+ },
+ {
+  "name": "MS Contin",
+  "is_brand": true,
+  "num": 99
+ },
+ {
+  "name": "hydromorphone",
+  "is_brand": false,
+  "num": 100
+ },
+ {
+  "name": "Dilaudid",
+  "is_brand": true,
+  "num": 100
+ },
+ {
+  "name": "oxycodone",
+  "is_brand": false,
+  "num": 101
+ },
+ {
+  "name": "Oxycontin",
+  "is_brand": true,
+  "num": 101
+ },
+ {
+  "name": "donepezil",
+  "is_brand": false,
+  "num": 118
+ },
+ {
+  "name": "Aricept",
+  "is_brand": true,
+  "num": 118
+ },
+ {
+  "name": "apap",
+  "is_brand": false,
+  "num": 102
+ },
+ {
+  "name": "Percocet",
+  "is_brand": true,
+  "num": 102
+ },
+ {
+  "name": "Roxicet",
+  "is_brand": true,
+  "num": 102
+ },
+ {
+  "name": "memantine",
+  "is_brand": false,
+  "num": 119
+ },
+ {
+  "name": "Namenda XR",
+  "is_brand": true,
+  "num": 119
+ },
+ {
+  "name": "fentanyl",
+  "is_brand": false,
+  "num": 103
+ },
+ {
+  "name": "Duragesic",
+  "is_brand": true,
+  "num": 103
+ },
+ {
+  "name": "hydrocodone",
+  "is_brand": false,
+  "num": 104
+ },
+ {
+  "name": "Vicodin",
+  "is_brand": true,
+  "num": 104
+ },
+ {
+  "name": "Norco",
+  "is_brand": true,
+  "num": 104
+ },
+ {
+  "name": "buprenorphine",
+  "is_brand": false,
+  "num": 105
+ },
+ {
+  "name": "naloxone",
+  "is_brand": false,
+  "num": 105
+ },
+ {
+  "name": "Suboxone",
+  "is_brand": true,
+  "num": 105
+ },
+ {
+  "name": "nicotine patch",
+  "is_brand": false,
+  "num": 120
+ },
+ {
+  "name": "Nicoderm CQ",
+  "is_brand": true,
+  "num": 120
+ },
+ {
+  "name": "codeine",
+  "is_brand": false,
+  "num": 106
+ },
+ {
+  "name": "Tylenol #3",
+  "is_brand": true,
+  "num": 106
+ },
+ {
+  "name": "Tylenol #4",
+  "is_brand": true,
+  "num": 106
+ },
+ {
+  "name": "varenicline",
+  "is_brand": false,
+  "num": 121
+ },
+ {
+  "name": "Chantix",
+  "is_brand": true,
+  "num": 121
+ },
+ {
+  "name": "tramadol",
+  "is_brand": false,
+  "num": 107
+ },
+ {
+  "name": "Ultram",
+  "is_brand": true,
+  "num": 107
+ },
+ {
+  "name": "olanzapine",
+  "is_brand": false,
+  "num": 122
+ },
+ {
+  "name": "Zyprexa",
+  "is_brand": true,
+  "num": 122
+ },
+ {
+  "name": "zolpidem",
+  "is_brand": false,
+  "num": 139
+ },
+ {
+  "name": "Ambien",
+  "is_brand": true,
+  "num": 139
+ },
+ {
+  "name": "quetiapine",
+  "is_brand": false,
+  "num": 123
+ },
+ {
+  "name": "Seroquel",
+  "is_brand": true,
+  "num": 123
+ },
+ {
+  "name": "eszopiclone",
+  "is_brand": false,
+  "num": 140
+ },
+ {
+  "name": "Lunesta",
+  "is_brand": true,
+  "num": 140
+ },
+ {
+  "name": "risperidone",
+  "is_brand": false,
+  "num": 124
+ },
+ {
+  "name": "Risperdal",
+  "is_brand": true,
+  "num": 124
+ },
+ {
+  "name": "ziprasidone",
+  "is_brand": false,
+  "num": 125
+ },
+ {
+  "name": "Geodon",
+  "is_brand": true,
+  "num": 125
+ },
+ {
+  "name": "aripiprazole",
+  "is_brand": false,
+  "num": 126
+ },
+ {
+  "name": "Abilify",
+  "is_brand": true,
+  "num": 126
+ },
+ {
+  "name": "amitriptyline",
+  "is_brand": false,
+  "num": 141
+ },
+ {
+  "name": "Elavil",
+  "is_brand": true,
+  "num": 141
+ },
+ {
+  "name": "nortriptyline",
+  "is_brand": false,
+  "num": 142
+ },
+ {
+  "name": "Pamelor",
+  "is_brand": true,
+  "num": 142
+ },
+ {
+  "name": "clonazepam",
+  "is_brand": false,
+  "num": 127
+ },
+ {
+  "name": "Klonopin",
+  "is_brand": true,
+  "num": 127
+ },
+ {
+  "name": "trazodone",
+  "is_brand": false,
+  "num": 143
+ },
+ {
+  "name": "Desyrel",
+  "is_brand": true,
+  "num": 143
+ },
+ {
+  "name": "lorazepam",
+  "is_brand": false,
+  "num": 128
+ },
+ {
+  "name": "Ativan",
+  "is_brand": true,
+  "num": 128
+ },
+ {
+  "name": "mirtazapine",
+  "is_brand": false,
+  "num": 144
+ },
+ {
+  "name": "Remeron",
+  "is_brand": true,
+  "num": 144
+ },
+ {
+  "name": "diazepam",
+  "is_brand": false,
+  "num": 129
+ },
+ {
+  "name": "Valium",
+  "is_brand": true,
+  "num": 129
+ },
+ {
+  "name": "bupropion",
+  "is_brand": false,
+  "num": 145
+ },
+ {
+  "name": "Wellbutrin",
+  "is_brand": true,
+  "num": 145
+ },
+ {
+  "name": "alprazolam",
+  "is_brand": false,
+  "num": 130
+ },
+ {
+  "name": "Xanax",
+  "is_brand": true,
+  "num": 130
+ },
+ {
+  "name": "fluoxetine",
+  "is_brand": false,
+  "num": 131
+ },
+ {
+  "name": "Prozac",
+  "is_brand": true,
+  "num": 131
+ },
+ {
+  "name": "methylphenidate",
+  "is_brand": false,
+  "num": 146
+ },
+ {
+  "name": "Ritalin",
+  "is_brand": true,
+  "num": 146
+ },
+ {
+  "name": "Concerta",
+  "is_brand": true,
+  "num": 146
+ },
+ {
+  "name": "sertraline",
+  "is_brand": false,
+  "num": 132
+ },
+ {
+  "name": "Zoloft",
+  "is_brand": true,
+  "num": 132
+ },
+ {
+  "name": "amphetamine",
+  "is_brand": false,
+  "num": 147
+ },
+ {
+  "name": "dextroamphetamine",
+  "is_brand": false,
+  "num": 147
+ },
+ {
+  "name": "Adderall",
+  "is_brand": true,
+  "num": 147
+ },
+ {
+  "name": "paroxetine",
+  "is_brand": false,
+  "num": 133
+ },
+ {
+  "name": "Paxil",
+  "is_brand": true,
+  "num": 133
+ },
+ {
+  "name": "lisdexamfetamine",
+  "is_brand": false,
+  "num": 148
+ },
+ {
+  "name": "Vyvanse",
+  "is_brand": true,
+  "num": 148
+ },
+ {
+  "name": "citalopram",
+  "is_brand": false,
+  "num": 134
+ },
+ {
+  "name": "Celexa",
+  "is_brand": true,
+  "num": 134
+ },
+ {
+  "name": "atomoxetine",
+  "is_brand": false,
+  "num": 149
+ },
+ {
+  "name": "Strattera",
+  "is_brand": true,
+  "num": 149
+ },
+ {
+  "name": "escitalopram",
+  "is_brand": false,
+  "num": 135
+ },
+ {
+  "name": "Lexapro",
+  "is_brand": true,
+  "num": 135
+ },
+ {
+  "name": "modafinil",
+  "is_brand": false,
+  "num": 150
+ },
+ {
+  "name": "Provigil",
+  "is_brand": true,
+  "num": 150
+ },
+ {
+  "name": "venlafaxine",
+  "is_brand": false,
+  "num": 136
+ },
+ {
+  "name": "Effexor",
+  "is_brand": true,
+  "num": 136
+ },
+ {
+  "name": "Effexor XR",
+  "is_brand": true,
+  "num": 136
+ },
+ {
+  "name": "desvenlafaxine",
+  "is_brand": false,
+  "num": 137
+ },
+ {
+  "name": "Pristiq",
+  "is_brand": true,
+  "num": 137
+ },
+ {
+  "name": "duloxetine",
+  "is_brand": false,
+  "num": 138
+ },
+ {
+  "name": "Cymbalta",
+  "is_brand": true,
+  "num": 138
+ },
+ {
+  "name": "pioglitazone",
+  "is_brand": false,
+  "num": 159
+ },
+ {
+  "name": "Actos",
+  "is_brand": true,
+  "num": 159
+ },
+ {
+  "name": "metformin",
+  "is_brand": false,
+  "num": 151
+ },
+ {
+  "name": "Glucophage",
+  "is_brand": true,
+  "num": 151
+ },
+ {
+  "name": "canagliflozin",
+  "is_brand": false,
+  "num": 160
+ },
+ {
+  "name": "Invokana",
+  "is_brand": true,
+  "num": 160
+ },
+ {
+  "name": "sitagliptin",
+  "is_brand": false,
+  "num": 152
+ },
+ {
+  "name": "Januvia",
+  "is_brand": true,
+  "num": 152
+ },
+ {
+  "name": "glyburide",
+  "is_brand": false,
+  "num": 153
+ },
+ {
+  "name": "DiaBeta",
+  "is_brand": true,
+  "num": 153
+ },
+ {
+  "name": "Glynase",
+  "is_brand": true,
+  "num": 153
+ },
+ {
+  "name": "glimepiride",
+  "is_brand": false,
+  "num": 154
+ },
+ {
+  "name": "Amaryl",
+  "is_brand": true,
+  "num": 154
+ },
+ {
+  "name": "insulin aspart",
+  "is_brand": false,
+  "num": 161
+ },
+ {
+  "name": "NovoLOG",
+  "is_brand": true,
+  "num": 161
+ },
+ {
+  "name": "glipizide",
+  "is_brand": false,
+  "num": 155
+ },
+ {
+  "name": "Glucotrol",
+  "is_brand": true,
+  "num": 155
+ },
+ {
+  "name": "insulin lispro",
+  "is_brand": false,
+  "num": 162
+ },
+ {
+  "name": "HumaLOG",
+  "is_brand": true,
+  "num": 162
+ },
+ {
+  "name": "Glucovance",
+  "is_brand": true,
+  "num": 156
+ },
+ {
+  "name": "insulin nph",
+  "is_brand": false,
+  "num": 163
+ },
+ {
+  "name": "HumuLIN N",
+  "is_brand": true,
+  "num": 163
+ },
+ {
+  "name": "NovoLIN N",
+  "is_brand": true,
+  "num": 163
+ },
+ {
+  "name": "Janumet",
+  "is_brand": true,
+  "num": 157
+ },
+ {
+  "name": "insulin glargine",
+  "is_brand": false,
+  "num": 164
+ },
+ {
+  "name": "Lantus",
+  "is_brand": true,
+  "num": 164
+ },
+ {
+  "name": "insulin detemir",
+  "is_brand": false,
+  "num": 165
+ },
+ {
+  "name": "Levemir",
+  "is_brand": true,
+  "num": 165
+ },
+ {
+  "name": "exenatide",
+  "is_brand": false,
+  "num": 166
+ },
+ {
+  "name": "Byetta",
+  "is_brand": true,
+  "num": 166
+ },
+ {
+  "name": "rosiglitazone",
+  "is_brand": false,
+  "num": 158
+ },
+ {
+  "name": "Avandia",
+  "is_brand": true,
+  "num": 158
+ },
+ {
+  "name": "norgestimate",
+  "is_brand": false,
+  "num": 167
+ },
+ {
+  "name": "conjugated estrogens",
+  "is_brand": false,
+  "num": 174
+ },
+ {
+  "name": "Premarin",
+  "is_brand": true,
+  "num": 174
+ },
+ {
+  "name": "Enjuvia",
+  "is_brand": true,
+  "num": 174
+ },
+ {
+  "name": "Tri-Cyclen",
+  "is_brand": true,
+  "num": 174
+ },
+ {
+  "name": "TriNessa",
+  "is_brand": true,
+  "num": 174
+ },
+ {
+  "name": "drospirenone",
+  "is_brand": false,
+  "num": 168
+ },
+ {
+  "name": "yasmin",
+  "is_brand": false,
+  "num": 168
+ },
+ {
+  "name": "testosterone",
+  "is_brand": false,
+  "num": 175
+ },
+ {
+  "name": "AndroGel",
+  "is_brand": true,
+  "num": 175
+ },
+ {
+  "name": "levothyroxine",
+  "is_brand": false,
+  "num": 176
+ },
+ {
+  "name": "Synthroid",
+  "is_brand": true,
+  "num": 176
+ },
+ {
+  "name": "norethindrone",
+  "is_brand": false,
+  "num": 169
+ },
+ {
+  "name": "Micronor",
+  "is_brand": true,
+  "num": 169
+ },
+ {
+  "name": "anastrozole",
+  "is_brand": false,
+  "num": 177
+ },
+ {
+  "name": "Arimidex",
+  "is_brand": true,
+  "num": 177
+ },
+ {
+  "name": "norelgestromin",
+  "is_brand": false,
+  "num": 170
+ },
+ {
+  "name": "ethinyl estradiol",
+  "is_brand": false,
+  "num": 170
+ },
+ {
+  "name": "Ortho Evra",
+  "is_brand": true,
+  "num": 170
+ },
+ {
+  "name": "tamoxifen",
+  "is_brand": false,
+  "num": 178
+ },
+ {
+  "name": "Nolvadex",
+  "is_brand": true,
+  "num": 178
+ },
+ {
+  "name": "etonogestrel",
+  "is_brand": false,
+  "num": 171
+ },
+ {
+  "name": "NuvaRing",
+  "is_brand": true,
+  "num": 171
+ },
+ {
+  "name": "prednisone",
+  "is_brand": false,
+  "num": 172
+ },
+ {
+  "name": "Deltasone",
+  "is_brand": true,
+  "num": 172
+ },
+ {
+  "name": "methylprednisolone",
+  "is_brand": false,
+  "num": 173
+ },
+ {
+  "name": "Medrol",
+  "is_brand": true,
+  "num": 173
+ },
+ {
+  "name": "sildenafil",
+  "is_brand": false,
+  "num": 185
+ },
+ {
+  "name": "Viagra",
+  "is_brand": true,
+  "num": 185
+ },
+ {
+  "name": "terazosin",
+  "is_brand": false,
+  "num": 179
+ },
+ {
+  "name": "Hytrin",
+  "is_brand": true,
+  "num": 179
+ },
+ {
+  "name": "vardenafil",
+  "is_brand": false,
+  "num": 186
+ },
+ {
+  "name": "Levitra",
+  "is_brand": true,
+  "num": 186
+ },
+ {
+  "name": "doxazosin",
+  "is_brand": false,
+  "num": 180
+ },
+ {
+  "name": "Cardura",
+  "is_brand": true,
+  "num": 180
+ },
+ {
+  "name": "tadalafil",
+  "is_brand": false,
+  "num": 187
+ },
+ {
+  "name": "Cialis",
+  "is_brand": true,
+  "num": 187
+ },
+ {
+  "name": "alfuzosin",
+  "is_brand": false,
+  "num": 181
+ },
+ {
+  "name": "Uroxatral",
+  "is_brand": true,
+  "num": 181
+ },
+ {
+  "name": "tamsulosin",
+  "is_brand": false,
+  "num": 182
+ },
+ {
+  "name": "Flomax",
+  "is_brand": true,
+  "num": 182
+ },
+ {
+  "name": "tolterodine",
+  "is_brand": false,
+  "num": 188
+ },
+ {
+  "name": "Detrol",
+  "is_brand": true,
+  "num": 188
+ },
+ {
+  "name": "solifenacin",
+  "is_brand": false,
+  "num": 189
+ },
+ {
+  "name": "VESIcare",
+  "is_brand": true,
+  "num": 189
+ },
+ {
+  "name": "darifenacin",
+  "is_brand": false,
+  "num": 190
+ },
+ {
+  "name": "Enablex",
+  "is_brand": true,
+  "num": 190
+ },
+ {
+  "name": "dutasteride",
+  "is_brand": false,
+  "num": 183
+ },
+ {
+  "name": "Avodart",
+  "is_brand": true,
+  "num": 183
+ },
+ {
+  "name": "finasteride",
+  "is_brand": false,
+  "num": 184
+ },
+ {
+  "name": "Proscar",
+  "is_brand": true,
+  "num": 184
+ },
+ {
+  "name": "Propecia",
+  "is_brand": true,
+  "num": 184
+ },
+ {
+  "name": "risedronate",
+  "is_brand": false,
+  "num": 191
+ },
+ {
+  "name": "Actonel",
+  "is_brand": true,
+  "num": 191
+ },
+ {
+  "name": "allopurinol",
+  "is_brand": false,
+  "num": 200
+ },
+ {
+  "name": "Zyloprim",
+  "is_brand": true,
+  "num": 200
+ },
+ {
+  "name": "alendronate",
+  "is_brand": false,
+  "num": 192
+ },
+ {
+  "name": "Fosamax",
+  "is_brand": true,
+  "num": 192
+ },
+ {
+  "name": "colchicine",
+  "is_brand": false,
+  "num": 201
+ },
+ {
+  "name": "Colcrys",
+  "is_brand": true,
+  "num": 201
+ },
+ {
+  "name": "ibandronate",
+  "is_brand": false,
+  "num": 193
+ },
+ {
+  "name": "Boniva",
+  "is_brand": true,
+  "num": 193
+ },
+ {
+  "name": "raloxifene",
+  "is_brand": false,
+  "num": 194
+ },
+ {
+  "name": "Evista",
+  "is_brand": true,
+  "num": 194
+ },
+ {
+  "name": "infliximab",
+  "is_brand": false,
+  "num": 195
+ },
+ {
+  "name": "Remicade",
+  "is_brand": true,
+  "num": 195
+ },
+ {
+  "name": "adalimumab",
+  "is_brand": false,
+  "num": 196
+ },
+ {
+  "name": "Humira",
+  "is_brand": true,
+  "num": 196
+ },
+ {
+  "name": "etanercept",
+  "is_brand": false,
+  "num": 197
+ },
+ {
+  "name": "Enbrel",
+  "is_brand": true,
+  "num": 197
+ },
+ {
+  "name": "methotrexate",
+  "is_brand": false,
+  "num": 198
+ },
+ {
+  "name": "Rheumatrex",
+  "is_brand": true,
+  "num": 198
+ },
+ {
+  "name": "Trexall",
+  "is_brand": true,
+  "num": 198
+ },
+ {
+  "name": "hydroxychloroquine",
+  "is_brand": false,
+  "num": 199
+ },
+ {
+  "name": "Plaquenil",
+  "is_brand": true,
+  "num": 199
+ },
+ {
+  "name": "diphenhydramine",
+  "is_brand": false,
+  "num": 202
+ },
+ {
+  "name": "Benadryl",
+  "is_brand": true,
+  "num": 202
+ },
+ {
+  "name": "timolol",
+  "is_brand": false,
+  "num": 216
+ },
+ {
+  "name": "Timoptic",
+  "is_brand": true,
+  "num": 216
+ },
+ {
+  "name": "loratadine",
+  "is_brand": false,
+  "num": 203
+ },
+ {
+  "name": "Claritin",
+  "is_brand": true,
+  "num": 203
+ },
+ {
+  "name": "brimonidine",
+  "is_brand": false,
+  "num": 217
+ },
+ {
+  "name": "Alphagan P",
+  "is_brand": true,
+  "num": 217
+ },
+ {
+  "name": "desloratadine",
+  "is_brand": false,
+  "num": 204
+ },
+ {
+  "name": "Clarinex",
+  "is_brand": true,
+  "num": 204
+ },
+ {
+  "name": "Combigan",
+  "is_brand": true,
+  "num": 218
+ },
+ {
+  "name": "fexofenadine",
+  "is_brand": false,
+  "num": 205
+ },
+ {
+  "name": "Allegra",
+  "is_brand": true,
+  "num": 205
+ },
+ {
+  "name": "dorzolamide",
+  "is_brand": false,
+  "num": 219
+ },
+ {
+  "name": "Trusopt",
+  "is_brand": true,
+  "num": 219
+ },
+ {
+  "name": "olopatadine",
+  "is_brand": false,
+  "num": 206
+ },
+ {
+  "name": "Patanase",
+  "is_brand": true,
+  "num": 206
+ },
+ {
+  "name": "Patanol",
+  "is_brand": true,
+  "num": 206
+ },
+ {
+  "name": "Pataday",
+  "is_brand": true,
+  "num": 206
+ },
+ {
+  "name": "bimatoprost",
+  "is_brand": false,
+  "num": 220
+ },
+ {
+  "name": "Lumigan",
+  "is_brand": true,
+  "num": 220
+ },
+ {
+  "name": "azelastine",
+  "is_brand": false,
+  "num": 207
+ },
+ {
+  "name": "Astelin",
+  "is_brand": true,
+  "num": 207
+ },
+ {
+  "name": "Astepro",
+  "is_brand": true,
+  "num": 207
+ },
+ {
+  "name": "Optivar",
+  "is_brand": true,
+  "num": 207
+ },
+ {
+  "name": "latanoprost",
+  "is_brand": false,
+  "num": 221
+ },
+ {
+  "name": "Xalatan",
+  "is_brand": true,
+  "num": 221
+ },
+ {
+  "name": "epinephrine",
+  "is_brand": false,
+  "num": 208
+ },
+ {
+  "name": "EpiPen",
+  "is_brand": true,
+  "num": 208
+ },
+ {
+  "name": "travoprost",
+  "is_brand": false,
+  "num": 222
+ },
+ {
+  "name": "Travatan Z",
+  "is_brand": true,
+  "num": 222
+ },
+ {
+  "name": "mometasone",
+  "is_brand": false,
+  "num": 209
+ },
+ {
+  "name": "Nasonex",
+  "is_brand": true,
+  "num": 209
+ },
+ {
+  "name": "cyclosporine",
+  "is_brand": false,
+  "num": 223
+ },
+ {
+  "name": "Restasis",
+  "is_brand": true,
+  "num": 223
+ },
+ {
+  "name": "Flonase",
+  "is_brand": true,
+  "num": 210
+ },
+ {
+  "name": "chlorpheniramine",
+  "is_brand": false,
+  "num": 211
+ },
+ {
+  "name": "Tussionex Pennkinetic",
+  "is_brand": true,
+  "num": 211
+ },
+ {
+  "name": "benzonatate",
+  "is_brand": false,
+  "num": 212
+ },
+ {
+  "name": "Tessalon Perles",
+  "is_brand": true,
+  "num": 212
+ },
+ {
+  "name": "guaifenesin",
+  "is_brand": false,
+  "num": 213
+ },
+ {
+  "name": "Mucinex",
+  "is_brand": true,
+  "num": 213
+ },
+ {
+  "name": "dextromethorphan",
+  "is_brand": false,
+  "num": 214
+ },
+ {
+  "name": "Robitussin",
+  "is_brand": true,
+  "num": 214
+ },
+ {
+  "name": "pseudoephedrine",
+  "is_brand": false,
+  "num": 215
+ },
+ {
+  "name": "Sudafed",
+  "is_brand": true,
+  "num": 215
+ },
+ {
+  "name": "adapalene",
+  "is_brand": false,
+  "num": 224
+ },
+ {
+  "name": "Differin",
+  "is_brand": true,
+  "num": 224
+ },
+ {
+  "name": "isotretinoin",
+  "is_brand": false,
+  "num": 225
+ },
+ {
+  "name": "Amnesteem",
+  "is_brand": true,
+  "num": 225
+ },
+ {
+  "name": "Claravis",
+  "is_brand": true,
+  "num": 225
+ },
+ {
+  "name": "Absorica",
+  "is_brand": true,
+  "num": 225
+ },
+ {
+  "name": "Accutane",
+  "is_brand": true,
+  "num": 225
+ },
+ {
+  "name": "amoxicillin",
+  "is_brand": false,
+  "num": 226
+ },
+ {
+  "name": "Amoxil",
+  "is_brand": true,
+  "num": 226
+ },
+ {
+  "name": "clarithromycin",
+  "is_brand": false,
+  "num": 234
+ },
+ {
+  "name": "Biaxin",
+  "is_brand": true,
+  "num": 234
+ },
+ {
+  "name": "clavulanate",
+  "is_brand": false,
+  "num": 227
+ },
+ {
+  "name": "Augmentin",
+  "is_brand": true,
+  "num": 227
+ },
+ {
+  "name": "azithromycin",
+  "is_brand": false,
+  "num": 235
+ },
+ {
+  "name": "Zithromax",
+  "is_brand": true,
+  "num": 235
+ },
+ {
+  "name": "Z-Pak",
+  "is_brand": true,
+  "num": 235
+ },
+ {
+  "name": "cephalexin",
+  "is_brand": false,
+  "num": 228
+ },
+ {
+  "name": "Keflex",
+  "is_brand": true,
+  "num": 228
+ },
+ {
+  "name": "cefuroxime",
+  "is_brand": false,
+  "num": 229
+ },
+ {
+  "name": "Ceftin",
+  "is_brand": true,
+  "num": 229
+ },
+ {
+  "name": "cefdinir",
+  "is_brand": false,
+  "num": 230
+ },
+ {
+  "name": "Omnicef",
+  "is_brand": true,
+  "num": 230
+ },
+ {
+  "name": "clindamycin",
+  "is_brand": false,
+  "num": 236
+ },
+ {
+  "name": "Cleocin",
+  "is_brand": true,
+  "num": 236
+ },
+ {
+  "name": "doxycycline",
+  "is_brand": false,
+  "num": 237
+ },
+ {
+  "name": "Vibramycin",
+  "is_brand": true,
+  "num": 237
+ },
+ {
+  "name": "linezolid",
+  "is_brand": false,
+  "num": 238
+ },
+ {
+  "name": "Zyvox",
+  "is_brand": true,
+  "num": 238
+ },
+ {
+  "name": "ciprofloxacin",
+  "is_brand": false,
+  "num": 231
+ },
+ {
+  "name": "Cipro",
+  "is_brand": true,
+  "num": 231
+ },
+ {
+  "name": "levofloxacin",
+  "is_brand": false,
+  "num": 232
+ },
+ {
+  "name": "Levaquin",
+  "is_brand": true,
+  "num": 232
+ },
+ {
+  "name": "moxifloxacin",
+  "is_brand": false,
+  "num": 233
+ },
+ {
+  "name": "Avelox",
+  "is_brand": true,
+  "num": 233
+ },
+ {
+  "name": "nitrofurantoin",
+  "is_brand": false,
+  "num": 239
+ },
+ {
+  "name": "Macrobid",
+  "is_brand": true,
+  "num": 239
+ },
+ {
+  "name": "Macrodantin",
+  "is_brand": true,
+  "num": 239
+ },
+ {
+  "name": "metronidazole",
+  "is_brand": false,
+  "num": 240
+ },
+ {
+  "name": "Flagyl",
+  "is_brand": true,
+  "num": 240
+ },
+ {
+  "name": "emtricitabine",
+  "is_brand": false,
+  "num": 247
+ },
+ {
+  "name": "tenofovir",
+  "is_brand": false,
+  "num": 247
+ },
+ {
+  "name": "Truvada",
+  "is_brand": true,
+  "num": 247
+ },
+ {
+  "name": "sulfamethoxazole",
+  "is_brand": false,
+  "num": 241
+ },
+ {
+  "name": "trimethoprim",
+  "is_brand": false,
+  "num": 241
+ },
+ {
+  "name": "Bactrim",
+  "is_brand": true,
+  "num": 241
+ },
+ {
+  "name": "efavirenz",
+  "is_brand": false,
+  "num": 248
+ },
+ {
+  "name": "Atripla",
+  "is_brand": true,
+  "num": 248
+ },
+ {
+  "name": "rilpivirine",
+  "is_brand": false,
+  "num": 249
+ },
+ {
+  "name": "Complera",
+  "is_brand": true,
+  "num": 249
+ },
+ {
+  "name": "elvitegravir",
+  "is_brand": false,
+  "num": 250
+ },
+ {
+  "name": "cobicistat",
+  "is_brand": false,
+  "num": 250
+ },
+ {
+  "name": "fluconazole",
+  "is_brand": false,
+  "num": 242
+ },
+ {
+  "name": "Diflucan",
+  "is_brand": true,
+  "num": 242
+ },
+ {
+  "name": "itraconazole",
+  "is_brand": false,
+  "num": 243
+ },
+ {
+  "name": "Sporanox",
+  "is_brand": true,
+  "num": 243
+ },
+ {
+  "name": "oseltamivir",
+  "is_brand": false,
+  "num": 244
+ },
+ {
+  "name": "Tamiflu",
+  "is_brand": true,
+  "num": 244
+ },
+ {
+  "name": "acyclovir",
+  "is_brand": false,
+  "num": 245
+ },
+ {
+  "name": "Zovirax",
+  "is_brand": true,
+  "num": 245
+ },
+ {
+  "name": "valacyclovir",
+  "is_brand": false,
+  "num": 246
+ },
+ {
+  "name": "Valtrex",
+  "is_brand": true,
+  "num": 246
+ }
+]

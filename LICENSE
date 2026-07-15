@@ -1,0 +1,36 @@
+Dr. M's Super Duper Medical Wordbank
+====================================
+
+THE COMPILATION (this word list, its categories, specialty mapping, curation,
+and the pipeline code in this repository) is licensed under
+
+    Creative Commons Attribution 4.0 International (CC BY 4.0)
+    https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt it, for any purpose including commercially,
+provided you give appropriate credit:
+
+    "Dr. M's Super Duper Medical Wordbank" by Staghorn — https://staghorn.ai
+    licensed under CC BY 4.0
+
+THE UNDERLYING SOURCE TERMINOLOGIES are works of the U.S. federal government and
+are in the public domain (or dedicated via CC0). They are not owned by us, and
+our CC BY 4.0 license applies to the compilation — not to the underlying facts:
+
+  - MeSH®         — U.S. National Library of Medicine (public domain)
+  - ICD-10-CM     — U.S. CDC / NCHS and CMS (public domain)
+  - Drugs@FDA     — U.S. Food and Drug Administration (public domain)
+  - openFDA       — U.S. FDA (CC0 1.0)
+  - CVX           — U.S. CDC / NCIRD (public domain)
+
+See ACKNOWLEDGEMENTS.md and LICENSES/README.md for the full per-source register
+and redistribution basis.
+
+NO ENDORSEMENT. This product is not endorsed by, and does not imply endorsement
+from, NLM, CDC, CMS, FDA, Wispr Flow, or any other organization.
+
+NOT MEDICAL ADVICE. This is a vocabulary list for speech-recognition software.
+It is not a clinical reference and must not be used to inform patient care.
+
+Brand and trade names appearing in the vocabulary are trademarks of their
+respective owners and are listed only as recognizable dictation terms.
