@@ -37,13 +37,22 @@ def _load_common_english() -> set[str]:
 
 COMMON_ENGLISH = _load_common_english()
 
-# Abbreviations are the ONE exemption, and not as a favour: an abbreviation is a
-# case-carrying token, not a word. Speech-to-text will never emit "BID" or "PRN"
-# from speech no matter how ordinary the lowercase homograph ("bid") is — the
-# capitalised form is genuinely new information, which is the whole test. Every
-# other category earns its place on frequency alone (Latin binomials and rare
-# surnames are rare by construction, so they survive without special pleading).
-_ENGLISH_EXEMPT_CATEGORIES = {"abbreviations"}
+# Two exemptions, both on the SAME principle: the capitalisation is the payload,
+# so the term is new information even when its lowercase homograph is ordinary.
+#
+#   abbreviations — "BID" is not the word "bid". Speech-to-text never emits the
+#     capitalised form from speech.
+#   eponyms       — "Mayo scissors" is not "mayo scissors"; "Chance fracture" is
+#     not "chance fracture"; "Ham test" is not "ham test". Dictation writes the
+#     condiment. Roughly 20 high-yield eponyms (Cooper ligament, Hoover sign,
+#     Winters formula, Osborn wave...) are ordinary word-for-word yet are exactly
+#     what a student needs the recogniser taught.
+#
+# This exemption is deliberately narrow. It is NOT extended to any category by
+# capitalisation alone, because MeSH ships its descriptors in Title Case
+# ("Heart Failure") — a capitalisation-based rule would exempt the entire corpus
+# and gut the filter. Everything else earns its place on frequency.
+_ENGLISH_EXEMPT_CATEGORIES = {"abbreviations", "eponyms"}
 
 
 def is_ordinary_english(record: CanonicalRecord) -> bool:

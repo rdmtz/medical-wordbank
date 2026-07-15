@@ -34,6 +34,11 @@ CURATED = ROOT / "data" / "curated"
 SOURCES = [
     ("parsers.curated", "parse_abbreviations", CURATED / "abbreviations.json"),
     ("parsers.curated", "parse_eponyms", CURATED / "eponyms.json"),
+    # High-yield clinical vocabulary the automated sources structurally miss:
+    # MeSH is concept-level (no "borborygmi"/"tenesmus") and its tree D is
+    # excluded here, which had silently dropped every lab analyte (troponin,
+    # creatinine, bilirubin). Found by pipeline/audit_coverage.py, then verified.
+    ("parsers.clinical_core", "parse", CURATED / "clinical_core.json"),
     ("parsers.drugsatfda", "parse", RAW / "Products.txt"),
     # after Drugs@FDA: existing drugs keep FDA provenance; only the Top-250 drugs
     # missing from FDA's file (bare bases like 'olmesartan', common brands) are added.

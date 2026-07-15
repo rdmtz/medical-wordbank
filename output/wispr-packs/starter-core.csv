@@ -237,6 +237,9 @@ WD/WN
 NaHCO3
 O2 sat
 PERRLA
+SAAG
+FABER test
+FADIR test
 DT
 H5
 IC
@@ -289,63 +292,245 @@ COVIVAC
 KCONVAC
 PRP-OMP
 VLA2001
+Antoni A
+Auer rod
+Ham test
+Gigli saw
+Jobe test
 Kehr sign
-Neer test
+Ober test
+von Kossa
 Adson test
-Betz cells
-Billroth I
-Broca area
 Cozen test
-Gower sign
-Homan sign
-Osler sign
+Ewart sign
+Hegar sign
 Prehn sign
-Rinne test
 Tinel sign
-Apgar score
-Beevor sign
-Billroth II
-Calcar avis
+Wenckebach
+Allis clamp
+Buck fascia
 Darier sign
-Guyon canal
+Gowers sign
+Hirano body
+Homans sign
+Hoover sign
 Kernig sign
-Skene gland
-Sokal score
-Wilms tumor
-Auspitz sign
-Cowper gland
+Lafora body
+Müller sign
+Osborn wave
+Osler nodes
+Terry nails
+Traube sign
+Buerger test
+Carnett sign
+Castell sign
 Froment sign
-Gartner duct
-Gottron sign
+Ghon complex
+Goodell sign
+Hampton hump
+Kocher clamp
+Koplik spots
 Lachman test
 Lasègue sign
-Mohs surgery
-Nurick grade
-Quincke sign
-Rathke pouch
+Mantoux test
+Naegele rule
 Romberg sign
 Rovsing sign
 Schober test
+Traube space
+Tzanck smear
+Verocay body
+Virchow node
+Adson forceps
+Babcock clamp
+Ballard score
+Blumberg sign
+Carvallo sign
+Chaddock sign
+Chadwick sign
+Charcot triad
+Chvostek sign
+Colles fascia
+Duroziez sign
+Gaenslen test
+Hoffmann sign
+Kussmaul sign
+Mayo scissors
+McMurray test
+Morison pouch
+Nikolsky sign
+Penrose drain
+Quincke pulse
+Spurling test
+Troisier sign
+Veress needle
+Waddell triad
+Wright-Giemsa
+Yergason test
+Connell stitch
+Corrigan pulse
+Cushing reflex
+de Musset sign
+Holter monitor
+Kerley B lines
+Lembert suture
+Lhermitte sign
+MacConkey agar
+McBurney point
+Muehrcke lines
+Oppenheim sign
+Satinsky clamp
+Schamroth sign
+Trousseau sign
+Wickham striae
+Anitschkow cell
+Birbeck granule
+Brudzinski sign
+Call-Exner body
+Chance fracture
+Codman triangle
+Cooper ligament
+Cotard delusion
+Councilman body
+DeBakey forceps
+Janeway lesions
+Kocher maneuver
+Lisfranc injury
+Phalen maneuver
+Reynolds pentad
+von Graefe sign
+Westermark sign
+Winters formula
+Adie tonic pupil
+Apley grind test
+Biot respiration
+Brushfield spots
+Capgras delusion
+Courvoisier sign
+Deaver retractor
+Finkelstein test
+Fregoli delusion
+Hounsfield units
+Mallampati score
+Masson trichrome
+Parkland formula
+Pringle maneuver
+Wellens syndrome
+Yankauer suction
+Couvelaire uterus
+Curschmann spiral
+Leopold maneuvers
+Mallory-Denk body
+McBurney incision
+Ortolani maneuver
+Touton giant cell
+Boerhaave syndrome
+foramen of Winslow
+Jefferson fracture
+McRoberts maneuver
+Müllerian agenesis
+Papanicolaou stain
+Sgarbossa criteria
+Thayer-Martin agar
+Trendelenburg gait
+Trendelenburg sign
+Zavanelli maneuver
+Austin Flint murmur
+Bence Jones protein
+Jackson-Pratt drain
+Lichtenstein repair
+Metzenbaum scissors
+Schiller-Duval body
+Weitlaner retractor
+Ziehl-Neelsen stain
+Bartholin gland cyst
+Bookwalter retractor
+Bovie electrocautery
+Graham Steell murmur
+Homer Wright rosette
+Kleihauer-Betke test
+Klüver-Bucy syndrome
+Montgomery tubercles
+Richardson retractor
+Kussmaul respirations
+Neer impingement test
+Pfannenstiel incision
+Brown-Séquard syndrome
+Charcot-Leyden crystal
+Kasai portoenterostomy
+Warthin-Finkeldey cell
+orphan Annie eye nuclei
+Rumack-Matthew nomogram
+Chédiak-Higashi syndrome
+Löwenstein-Jensen medium
+Rokitansky-Aschoff sinus
+Bruton agammaglobulinemia
+Cheyne-Stokes respiration
+de Quervain tenosynovitis
+Fitz-Hugh-Curtis syndrome
+Gomori methenamine silver
+Sister Mary Joseph nodule
+Jarisch-Herxheimer reaction
+Salter-Harris classification
+Flexner-Wintersteiner rosette
+Neer test
+Roux-en-Y
+Allen test
+Bell palsy
+Betz cells
+Billroth I
+Broca area
+Gower sign
+Homan sign
+Osler sign
+Rinne test
+Weber test
+Apgar score
+Battle sign
+Beevor sign
+Billroth II
+Calcar avis
+Clark level
+Cullen sign
+Guyon canal
+Levine sign
+Murphy sign
+Skene gland
+Sokal score
+Thomas test
+Wells score
+Wilms tumor
+Auspitz sign
+Bishop score
+Cowper gland
+Fisher grade
+Gartner duct
+Gottron sign
+Hawkins test
+Merkel cells
+Mohs surgery
+Nurick grade
+Patrick test
+Quincke sign
+Rankin scale
+Rathke pouch
 Stensen duct
+Wharton duct
 Wirsung duct
 Babinski sign
 Batson plexus
-Blumberg sign
+Bundle of His
 Camper fascia
-Chvostek sign
+Conn syndrome
 Cornu Ammonis
 Crohn disease
 Dorello canal
-Duroziez sign
+Down syndrome
+Duke criteria
 Fuhrman grade
-Gaenslen test
 Gerota fascia
 Gleason score
-Hoffmann sign
-Kussmaul sign
 Loop of Henle
-McMurray test
-Nikolsky sign
 Paget disease
 Peyer patches
 Pompe disease
@@ -353,7 +538,6 @@ Rett syndrome
 Rockall score
 Scarpa fascia
 Sella turcica
-Spurling test
 Tenon capsule
 Waldeyer ring
 Wernicke area
@@ -361,30 +545,37 @@ Whipple triad
 Alvarado score
 Bankart repair
 Behçet disease
+Berger disease
+Bowman capsule
 Brodmann areas
 Bruch membrane
 Calot triangle
 Circle of Zinn
-Corrigan pulse
 Epley maneuver
 Fallopian tube
 Fanconi anemia
+Frey procedure
+Graves disease
 Hartmann pouch
 Heller myotomy
+Jones criteria
 Kaposi sarcoma
 Ladd procedure
-Lhermitte sign
-McBurney point
+Light criteria
 Organ of Corti
 Patau syndrome
+Ross procedure
 Santorini duct
 Space of Disse
-Trousseau sign
+Tanner staging
 Volkmann canal
+Wilson disease
+Addison disease
 Annulus of Zinn
 Auerbach plexus
+Barlow maneuver
 Bartholin gland
-Brudzinski sign
+Bethesda system
 Buerger disease
 Centor criteria
 Cushing disease
@@ -392,63 +583,80 @@ Eustachian tube
 Gaucher disease
 Glisson capsule
 Haversian canal
+Hutchinson sign
 Kasai procedure
 Marfan syndrome
 Meibomian gland
 Meissner plexus
+Miles procedure
+Ménière disease
 Node of Ranvier
-Phalen maneuver
 Ranson criteria
 Reiter syndrome
 Ruffini endings
 Sylvian fissure
 Tokuhashi score
+Turner syndrome
 Wartenberg sign
 Whipple disease
 Ampulla of Vater
 Burkitt lymphoma
 Canal of Schlemm
 Child-Pugh score
-Courvoisier sign
+Circle of Willis
 Cushing syndrome
-Finkelstein test
+Edwards syndrome
 Fontan procedure
 Foramen of Monro
+Grey Turner sign
 Hodgkin lymphoma
+Kawasaki disease
+Pouch of Douglas
 Rolandic fissure
+Sheehan syndrome
 Sjögren syndrome
 Alzheimer disease
 Angelman syndrome
+Ann Arbor staging
 Bentall procedure
 Bielschowsky test
 Breslow thickness
 Descemet membrane
 DiGeorge syndrome
-Ortolani maneuver
+Fitzpatrick scale
+Marcus Gunn pupil
+McDonald criteria
+Norwood procedure
+Parkinson disease
 Puestow procedure
 Reissner membrane
 Sphincter of Oddi
+Tay-Sachs disease
 Valsalva maneuver
 Whipple procedure
 Zuckerkandl organ
 Cistern of Pecquet
 Foramen of Luschka
 Gasserian ganglion
+Glasgow Coma Scale
 Hartmann procedure
+Huntington disease
 Kiesselbach plexus
 Korsakoff syndrome
 Latarjet procedure
 Ligament of Treitz
+Ottawa ankle rules
 Pacinian corpuscle
 Raynaud phenomenon
 Sistrunk procedure
 Takayasu arteritis
 Tenckhoff catheter
-Trendelenburg sign
 Uhthoff phenomenon
 Aqueduct of Sylvius
 Foramen of Magendie
 Hesselbach triangle
+Hunt and Hess scale
+King classification
 Meckel diverticulum
 Seldinger technique
 Banff classification
@@ -456,18 +664,24 @@ Budd-Chiari syndrome
 Cormack-Lehane grade
 Crypts of Lieberkühn
 Denonvilliers fascia
+Dukes classification
 Fossa of Rosenmüller
 Goodpasture syndrome
 Hoehn and Yahr scale
 Islets of Langerhans
 Klinefelter syndrome
+Marsh classification
 Niemann-Pick disease
 Nyhus classification
+Weber classification
 Blalock-Taussig shunt
 Dix-Hallpike maneuver
 Dupuytren contracture
+Garden classification
 Hashimoto thyroiditis
 Killip classification
+Lauren classification
+Modified Fisher scale
 Nissen fundoplication
 Prader-Willi syndrome
 Spetzler-Martin grade
@@ -475,6 +689,7 @@ Argyll Robertson pupil
 Bosniak classification
 Churg-Strauss syndrome
 Ehlers-Danlos syndrome
+Forrest classification
 Hinchey classification
 Peutz-Jeghers syndrome
 Simmonds-Thompson test
@@ -493,12 +708,13 @@ Mallampati classification
 Paget-Schroetter syndrome
 Guillain-Mollaret triangle
 Legg-Calvé-Perthes disease
+Los Angeles classification
 Zollinger-Ellison syndrome
 Charcot-Marie-Tooth disease
 Duchenne muscular dystrophy
-Salter-Harris classification
 Guillain-Barré-Strohl syndrome
 Gustilo-Anderson classification
+Vaughan Williams classification
 Fabry Disease
 Reye Syndrome
 Darier Disease
@@ -525,8 +741,10 @@ Sertoli-Leydig Cell Tumor
 Arnold-Chiari Malformation
 Creutzfeldt-Jakob Syndrome
 Sertoli Cell-Only Syndrome
+Lown-Ganong-Levine Syndrome
 Alcoholic Korsakoff Syndrome
 Kaposi Varicelliform Eruption
+Hutchinson's Melanotic Freckle
 Islets of Langerhans Transplantation
 Fabry
 Duchenne
@@ -585,6 +803,7 @@ Leydig Cell
 Broca Region
 Broca's Area
 Charcot Gait
+Conn Adenoma
 Kupffer Cell
 Pott Disease
 Sertoli Cell
@@ -661,6 +880,7 @@ Langerhans Islets
 Marfan's Syndrome
 Meissner's Plexus
 Menetrier Disease
+Oppenheim Disease
 Pott's Paraplegia
 Raynaud's Disease
 Reiter's Syndrome
@@ -678,6 +898,7 @@ Hodgkin's Lymphoma
 Kussmaul's Aphasia
 Langerhans Islands
 Meissner Corpuscle
+Ménière's Vertigos
 Pott's Puffy Tumor
 Reye-Like Syndrome
 Wernicke Dysphasia
@@ -692,6 +913,7 @@ Hodgkin's Granuloma
 Huntington's Chorea
 Korsakoff Psychosis
 Menetrier's Disease
+Oppenheim's Disease
 Osler-Rendu Disease
 Wartenberg Syndrome
 Weber-Osler Disease
@@ -746,6 +968,7 @@ Marfan Syndrome Type 2
 Non-Hodgkin's Lymphoma
 Parry-Romberg Syndrome
 Renal Fanconi Syndrome
+Turner-Kieser Syndrome
 Type 1 Gaucher Disease
 Type 2 Gaucher Disease
 Type 3 Gaucher Disease
@@ -762,238 +985,16 @@ Paget Disease of Breast
 Paget's Disease of Bone
 Peutz-Jegher's Syndrome
 Peutz-Jeghers Polyposis
+Ullrich-Turner Syndrome
 Agrammatic Broca Aphasia
 Bartholin-Patau Syndrome
 Burkitt's Lymphoma Virus
 Churg-Strauss Vasculitis
 Juvenile Gaucher Disease
 Lhermitte-Duclos Disease
+Oppenheim-Ziehen Disease
 Paris-Trousseau Syndrome
 Schilder-Addison Complex
 Sjögren-Larsson Syndrome
 Werdnig-Hoffmann Disease
 Wissler-Fanconi Syndrome
-X-Linked Alport Syndrome
-Charcot-Bouchard Aneurysm
-Fanconi Type Glycogenosis
-Infantile Gaucher Disease
-Islet of Langerhans Tumor
-Osler-Rendu-Weber Disease
-Paget's Disease of Breast
-Pfaundler-Hurler Syndrome
-Pituitary Cushing Disease
-Rendu-Osler-Weber Disease
-Wernicke Hemianopic Pupil
-Wernicke's Fluent Aphasia
-Agrammatic Broca's Aphasia
-Chiari Malformation Type 2
-Chiari Malformation Type I
-Extramammary Paget Disease
-Familial Alzheimer Disease
-Fanconi Hypoplastic Anemia
-Hurler Syndrome Gargoylism
-Kimmelstiel-Wilson Disease
-Marinesco-Sjogren Syndrome
-Marinesco-Sjögren Syndrome
-Osler-Weber-Rendu Syndrome
-Paget Disease Extramammary
-Pituitary Cushing Syndrome
-Romberg Facial Hemiatrophy
-Spielmeyer-Sjogren Disease
-Tay-Sachs Sphingolipidosis
-Adamantiades-Behcet Disease
-Becker Generalized Myotonia
-Becker's Muscular Dystrophy
-Chiari Malformation Type II
-Extra-Mammary Paget Disease
-Kimmelstiel-Wilson Syndrome
-Lewy Body Parkinson Disease
-Niemann-Pick Type C Disease
-Niemann-Pick Type D Disease
-Pseudo-Hurler Polydystrophy
-Romberg Hemi-Facial Atrophy
-Toni-Debre-Fanconi Syndrome
-Type A Niemann-Pick Disease
-Type B Niemann-Pick Disease
-Wernicke's Hemianopic Pupil
-Wernicke-Korsakoff Syndrome
-Charcot-Marie-Tooth Syndrome
-Extramammary Paget's Disease
-Fanconi Renotubular Syndrome
-Idiopathic Parkinson Disease
-Late Onset Alzheimer Disease
-Presenile Alzheimer Dementia
-Behcet Triple Symptom Complex
-Early Onset Alzheimer Disease
-Extra-Mammary Paget's Disease
-Facial Hemiatrophy of Romberg
-Gayet-Wernicke Encephalopathy
-Grande Lobe Limbique of Broca
-Lewy Body Parkinson's Disease
-Neuronopathic Gaucher Disease
-Niemann-Pick's Disease Type A
-Niemann-Pick's Disease Type B
-Niemann-Pick's Disease Type C
-Niemann-Pick's Disease Type D
-Niemann-Pick's Disease Type E
-Paget's Disease of the Breast
-Paget's Disease of the Nipple
-Alzheimer Type Senile Dementia
-Classical Niemann-Pick Disease
-De Toni-Debre-Fanconi Syndrome
-Generalized Myotonia of Becker
-Idiopathic Parkinson's Disease
-Landry-Guillain-Barre Syndrome
-Langerhans Cell Granulomatosis
-Type IV Ehlers-Danlos Syndrome
-Focal Onset Alzheimer's Disease
-Kaposi's Varicelliform Eruption
-Pigmented Mammary Paget Disease
-Familial Guillain-Barre Syndrome
-Hepato-Neurologic Wilson Disease
-Paris-Trousseau Thrombocytopenia
-Non-Langerhans-Cell Histiocytosis
-Non-Neuronopathic Gaucher Disease
-Type I Arnold-Chiari Malformation
-Alcohol-Induced Korsakoff Syndrome
-ASM-Deficient Niemann-Pick Disease
-Duchenne-Becker Muscular Dystrophy
-Familial Creutzfeldt-Jakob Disease
-Marinesco-Sjogren-Garland Syndrome
-Postencephalitic Parkinson Disease
-Type II Arnold-Chiari Malformation
-Type IV Arnold-Chiari Malformation
-Acute Neuronopathic Gaucher Disease
-Fanconi Syndrome without Cystinosis
-Marinesco-Sjogren Syndrome-Myopathy
-Post-Encephalitic Parkinson Disease
-Primary Toni-Debre-Fanconi Syndrome
-Type III Arnold-Chiari Malformation
-Mixed Cellularity Hodgkin's Lymphoma
-Pituitary-Dependant Cushing Syndrome
-Vascular Type Ehlers-Danlos Syndrome
-Activator-Deficient Tay-Sachs Disease
-Alcoholic Wernicke-Korsakoff Syndrome
-Islands of Langerhans Transplantation
-Kaposi Sarcoma-Associated Herpesvirus
-Labhart-Willi-Prader-Fanconi Syndrome
-New Variant Creutzfeldt-Jakob Disease
-Nodular Sclerosing Hodgkin's Lymphoma
-Paris-Trousseau Type Thrombocytopenia
-Wilms Tumor and Pseudohermaphroditism
-Duchenne and Becker Muscular Dystrophy
-Marfan Like Connective Tissue Disorder
-Subacute Neuronopathic Gaucher Disease
-Kaposi's Sarcoma-Associated Herpesvirus
-Lymphocyte Depletion Hodgkin's Lymphoma
-Neonatal De Toni-Debre-Fanconi Syndrome
-Pulmonary Langerhans Cell Granulomatosis
-Charcot-Marie-Tooth Hereditary Neuropathy
-Idiopathic De Toni-Debre-Fanconi Syndrome
-Akinetic-Rigid Variant of Huntington Disease
-Duchenne-Type Progressive Muscular Dystrophy
-Lymphocyte-Rich Classical Hodgkin's Lymphoma
-Autosomal Dominant Juvenile Parkinson Disease
-Hepatic Glycogenosis with Fanconi Nephropathy
-Autosomal Recessive Juvenile Parkinson Disease
-Wernicke Superior Hemorrhagic Polioencephalitis
-Huntington Chronic Progressive Hereditary Chorea
-Nodular Lymphocyte-Predominant Hodgkin's Lymphoma
-Wernicke's Superior Hemorrhagic Polioencephalitis
-Acid Sphingomyelinase-Deficient Niemann-Pick Disease
-Niemann-Pick Disease without Sphingomyelinase Deficiency
-Wilms Tumor-Aniridia-Genitourinary Anomalies-MR Syndrome
-Calcinosis-Raynaud Phenomenon-Sclerodactyly-Telangiectasia
-Marinesco-Sjogren Syndrome-Hypergonadotrophic Hypogonadism
-Wilms Tumor-Aniridia-Genital Anomalies-Retardation Syndrome
-Loa
-Facy
-Kuru
-Loma
-Noma
-Ovum
-Pica
-Pons
-Raby
-Tics
-Ulna
-Uvea
-Yaws
-Aorta
-Cecum
-Chyle
-Cilia
-Colic
-Croup
-Cysts
-Edema
-Enema
-Hymen
-Ileum
-Ileus
-Ilium
-Incus
-Kefir
-Molar
-Mucor
-Mumps
-Myoma
-Nevus
-Ovary
-Ovule
-Phoma
-Pinta
-Reiki
-Rumen
-Scaby
-Sebum
-Spasm
-Talus
-Tibia
-Tinea
-Usnea
-Uvula
-Visna
-Vomer
-Vulva
-Xylem
-Afipia
-Ainhum
-Amnion
-Anomia
-Anuria
-Ataxia
-Axilla
-Brugia
-Bunion
-Capsid
-Cardia
-Catgut
-Chorea
-Cloaca
-Coccyx
-Cornea
-Cowpox
-Cuspid
-Dander
-Dengue
-Dentin
-Dermis
-Fascia
-Favism
-Fibula
-Glioma
-Glugea
-Goiter
-Hafnia
-Hallux
-Hiccup
-Hyalin
-Hyphae
-Iritis
-Keloid
-Larynx
-Lipoma
-Melena
-MINOCA
-Miosis

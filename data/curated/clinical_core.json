@@ -1,0 +1,3866 @@
+[
+ {
+  "term": "odynophagia",
+  "category": "diseases",
+  "definition": "Pain on swallowing",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "borborygmi",
+  "category": "diseases",
+  "definition": "Audible rumbling bowel sounds",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "tenesmus",
+  "category": "diseases",
+  "definition": "Urge to defecate with incomplete evacuation",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "spider angiomata",
+  "category": "diseases",
+  "definition": "Central arteriole skin lesions; seen in liver disease",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "diaphoresis",
+  "category": "diseases",
+  "definition": "Profuse sweating",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "egophony",
+  "category": "diseases",
+  "definition": "E-to-A change on auscultation over consolidation",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "tactile fremitus",
+  "category": "diseases",
+  "definition": "Palpable chest vibration during speech",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "pericardial friction rub",
+  "category": "diseases",
+  "definition": "Scratchy sound of pericarditis",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "tamponade",
+  "category": "diseases",
+  "definition": "Pericardial fluid compressing the heart",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "pulsus paradoxus",
+  "category": "diseases",
+  "definition": "Inspiratory drop in systolic BP >10 mmHg",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "acute tubular necrosis",
+  "category": "diseases",
+  "definition": "Ischemic or toxic injury to renal tubules",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "urosepsis",
+  "category": "diseases",
+  "definition": "Sepsis originating in the urinary tract",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "evisceration",
+  "category": "diseases",
+  "definition": "Protrusion of viscera through a wound",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "erythema toxicum neonatorum",
+  "category": "diseases",
+  "definition": "Benign blotchy newborn rash",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "milia",
+  "category": "diseases",
+  "definition": "Tiny keratin-filled skin cysts",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "villitis",
+  "category": "diseases",
+  "definition": "Inflammation of placental chorionic villi",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "uterine dehiscence",
+  "category": "diseases",
+  "definition": "Partial separation of a uterine scar",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "cholestasis of pregnancy",
+  "category": "diseases",
+  "definition": "Pruritus with raised bile acids in pregnancy",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "theca lutein cysts",
+  "category": "diseases",
+  "definition": "Ovarian cysts from high hCG stimulation",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "dysmenorrhea",
+  "category": "diseases",
+  "definition": "Painful menstruation",
+  "lens": ""
+ },
+ {
+  "term": "menometrorrhagia",
+  "category": "diseases",
+  "definition": "Heavy, irregular uterine bleeding",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "oligomenorrhea",
+  "category": "diseases",
+  "definition": "Infrequent menstrual periods",
+  "lens": ""
+ },
+ {
+  "term": "amenorrhea",
+  "category": "diseases",
+  "definition": "Absence of menstruation",
+  "lens": ""
+ },
+ {
+  "term": "hydrosalpinx",
+  "category": "diseases",
+  "definition": "Fluid-filled dilated fallopian tube",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "tubo-ovarian abscess",
+  "category": "diseases",
+  "definition": "Pus collection involving tube and ovary",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "cervical insufficiency",
+  "category": "diseases",
+  "definition": "Painless cervical dilation causing pregnancy loss",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "procidentia",
+  "category": "diseases",
+  "definition": "Complete uterine prolapse outside the introitus",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "lactational mastitis",
+  "category": "diseases",
+  "definition": "Breast infection during breastfeeding",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "avolition",
+  "category": "diseases",
+  "definition": "Loss of motivation to pursue goals",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "abulia",
+  "category": "diseases",
+  "definition": "Severe lack of will or initiative",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "alexithymia",
+  "category": "diseases",
+  "definition": "Inability to identify or describe emotions",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "echopraxia",
+  "category": "diseases",
+  "definition": "Involuntary mimicking of others' movements",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "circumstantiality",
+  "category": "diseases",
+  "definition": "Overinclusive speech that eventually reaches the point",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "tangentiality",
+  "category": "diseases",
+  "definition": "Speech that wanders and never reaches the point",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "clang association",
+  "category": "diseases",
+  "definition": "Speech linked by rhyme or sound, not meaning",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "perseveration",
+  "category": "diseases",
+  "definition": "Repetition of a response despite a new stimulus",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "derealization",
+  "category": "diseases",
+  "definition": "Sense that surroundings are unreal",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "depersonalization",
+  "category": "diseases",
+  "definition": "Sense of detachment from oneself",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "erotomania",
+  "category": "diseases",
+  "definition": "Delusion that another person is in love with you",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "hypnopompic hallucination",
+  "category": "diseases",
+  "definition": "Hallucination on waking from sleep",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "confabulation",
+  "category": "diseases",
+  "definition": "Fabricated memories filling amnestic gaps",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "euthymia",
+  "category": "diseases",
+  "definition": "Normal, non-depressed, non-elevated mood",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "dysphoria",
+  "category": "diseases",
+  "definition": "State of unease or dissatisfaction",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "coprolalia",
+  "category": "diseases",
+  "definition": "Involuntary obscene utterances; seen in Tourette",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "acute dystonia",
+  "category": "diseases",
+  "definition": "Sudden sustained muscle contractions, often drug-induced",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "oculogyric crisis",
+  "category": "diseases",
+  "definition": "Forced sustained upward gaze deviation",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "opisthotonos",
+  "category": "diseases",
+  "definition": "Severe backward arching of the body",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "extrapyramidal symptoms",
+  "category": "diseases",
+  "definition": "Drug-induced movement disorders",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "anticholinergic toxicity",
+  "category": "diseases",
+  "definition": "Toxidrome: dry, hot, flushed, delirious",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "hemineglect",
+  "category": "diseases",
+  "definition": "Inattention to one side of space after stroke",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "uncal herniation",
+  "category": "diseases",
+  "definition": "Temporal lobe herniation compressing the midbrain",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "syringobulbia",
+  "category": "diseases",
+  "definition": "Fluid-filled cavity within the brainstem",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "epileptogenic",
+  "category": "diseases",
+  "definition": "Tending to provoke seizures",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "postictal",
+  "category": "diseases",
+  "definition": "State following a seizure",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "hemotympanum",
+  "category": "diseases",
+  "definition": "Blood behind the tympanic membrane",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "epidural hematoma",
+  "category": "diseases",
+  "definition": "Arterial blood collection between skull and dura",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "bradyasystole",
+  "category": "diseases",
+  "definition": "Very slow rhythm progressing to asystole",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "fibrillation",
+  "category": "diseases",
+  "definition": "Chaotic uncoordinated cardiac muscle activity",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "neurogenic shock",
+  "category": "diseases",
+  "definition": "Shock from loss of sympathetic tone after cord injury",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "coagulopathy",
+  "category": "diseases",
+  "definition": "Impaired blood clotting",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "tachydysrhythmia",
+  "category": "diseases",
+  "definition": "Abnormally fast heart rhythm",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "bradydysrhythmia",
+  "category": "diseases",
+  "definition": "Abnormally slow heart rhythm",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "crepitus",
+  "category": "diseases",
+  "definition": "Crackling from air in tissue or bone/joint grating",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "eschar",
+  "category": "diseases",
+  "definition": "Dead adherent tissue over a burn or ulcer",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "decerebrate",
+  "category": "diseases",
+  "definition": "Extensor posturing from brainstem injury",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "decorticate posturing",
+  "category": "diseases",
+  "definition": "Flexor posturing from lesion above midbrain",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "envenomation",
+  "category": "diseases",
+  "definition": "Injection of venom by a bite or sting",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "bronchophony",
+  "category": "diseases",
+  "definition": "Louder voice sounds over consolidated lung",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "whispered pectoriloquy",
+  "category": "diseases",
+  "definition": "Clear whispered voice heard over consolidation",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "hyperresonance",
+  "category": "diseases",
+  "definition": "Booming percussion note over hyperinflated lung",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "tympany",
+  "category": "diseases",
+  "definition": "Drum-like percussion note over gas",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "pulsus parvus et tardus",
+  "category": "diseases",
+  "definition": "Weak, late-peaking pulse of aortic stenosis",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "pulsus alternans",
+  "category": "diseases",
+  "definition": "Alternating strong and weak pulse in LV failure",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "pulsus bisferiens",
+  "category": "diseases",
+  "definition": "Double-peaked arterial pulse",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "bruit",
+  "category": "diseases",
+  "definition": "Vascular murmur heard over turbulent flow",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "relative afferent pupillary defect",
+  "category": "diseases",
+  "definition": "Asymmetric pupil response from optic nerve lesion",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "heliotrope rash",
+  "category": "diseases",
+  "definition": "Violaceous eyelid rash of dermatomyositis",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "malar rash",
+  "category": "diseases",
+  "definition": "Butterfly cheek rash, classic for lupus",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "erythema migrans",
+  "category": "diseases",
+  "definition": "Expanding target rash of early Lyme disease",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "koilonychia",
+  "category": "diseases",
+  "definition": "Spoon-shaped nails, seen in iron deficiency",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "leukonychia",
+  "category": "diseases",
+  "definition": "White discoloration of the nails",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "tophus",
+  "category": "diseases",
+  "definition": "Urate crystal deposit in gout",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "coagulative necrosis",
+  "category": "diseases",
+  "definition": "Ischemic necrosis preserving tissue outline",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "liquefactive necrosis",
+  "category": "diseases",
+  "definition": "Necrosis digesting tissue to liquid, as in brain",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "caseous necrosis",
+  "category": "diseases",
+  "definition": "Cheese-like necrosis typical of tuberculosis",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "fibrinoid necrosis",
+  "category": "diseases",
+  "definition": "Vessel wall necrosis with fibrin deposits",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "gangrenous necrosis",
+  "category": "diseases",
+  "definition": "Ischemic limb/bowel necrosis, dry or wet",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "pseudopalisading necrosis",
+  "category": "diseases",
+  "definition": "Tumor cells rimming necrosis in glioblastoma",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "dystrophic calcification",
+  "category": "diseases",
+  "definition": "Calcium deposits in damaged tissue, normal serum Ca",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "metastatic calcification",
+  "category": "diseases",
+  "definition": "Calcium deposits in normal tissue from hypercalcemia",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "desmoplasia",
+  "category": "diseases",
+  "definition": "Dense fibrous stroma reaction around tumor",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "steatosis",
+  "category": "diseases",
+  "definition": "Abnormal fat accumulation in cells, esp. liver",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "amyloid",
+  "category": "diseases",
+  "definition": "Misfolded protein deposited in tissue",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "orphan Annie eye nuclei",
+  "category": "eponyms",
+  "definition": "Clear empty nuclei of papillary thyroid carcinoma",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "ground-glass hepatocyte",
+  "category": "diseases",
+  "definition": "Hazy hepatocyte cytoplasm in hepatitis B",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "storiform pattern",
+  "category": "diseases",
+  "definition": "Cartwheel spindle-cell pattern, as in DFSP",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "caseating granuloma",
+  "category": "diseases",
+  "definition": "Granuloma with central caseous necrosis",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "aspergilloma",
+  "category": "diseases",
+  "definition": "Fungus ball of Aspergillus in a lung cavity",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "condyloma acuminatum",
+  "category": "diseases",
+  "definition": "Anogenital wart caused by HPV",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "cinchonism",
+  "category": "diseases",
+  "definition": "Quinine toxicity: tinnitus, headache, vertigo",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "hepatotoxicity",
+  "category": "diseases",
+  "definition": "Drug- or toxin-induced liver injury",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "nephrotoxicity",
+  "category": "diseases",
+  "definition": "Drug- or toxin-induced kidney injury",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "electrical alternans",
+  "category": "diseases",
+  "definition": "Beat-to-beat QRS amplitude swing in tamponade",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "pneumatosis intestinalis",
+  "category": "diseases",
+  "definition": "Gas within the bowel wall",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "lytic lesion",
+  "category": "diseases",
+  "definition": "Bone-destroying focus seen on imaging",
+  "lens": ""
+ },
+ {
+  "term": "leptomeningeal enhancement",
+  "category": "diseases",
+  "definition": "Contrast uptake in pia-arachnoid on MRI",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "lichenification",
+  "category": "diseases",
+  "definition": "Thickened leathery skin from chronic rubbing",
+  "lens": "Derm, ophtho, ENT and MSK — the \"minor\" rotations: skin lesion morphology, eye/ear structures and disease, orthopaedic terms"
+ },
+ {
+  "term": "verruca vulgaris",
+  "category": "diseases",
+  "definition": "Common wart, caused by HPV",
+  "lens": "Derm, ophtho, ENT and MSK — the \"minor\" rotations: skin lesion morphology, eye/ear structures and disease, orthopaedic terms"
+ },
+ {
+  "term": "avascular necrosis",
+  "category": "diseases",
+  "definition": "Bone death from interrupted blood supply",
+  "lens": "Derm, ophtho, ENT and MSK — the \"minor\" rotations: skin lesion morphology, eye/ear structures and disease, orthopaedic terms"
+ },
+ {
+  "term": "podagra",
+  "category": "diseases",
+  "definition": "Acute gout of the first MTP joint",
+  "lens": "Derm, ophtho, ENT and MSK — the \"minor\" rotations: skin lesion morphology, eye/ear structures and disease, orthopaedic terms"
+ },
+ {
+  "term": "caput medusae",
+  "category": "diseases",
+  "definition": "Dilated periumbilical veins in portal hypertension",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "scleral icterus",
+  "category": "diseases",
+  "definition": "Yellowing of the sclera from hyperbilirubinemia",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "jugular venous distention",
+  "category": "diseases",
+  "definition": "Raised neck vein column; elevated right atrial pressure",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "hepatojugular reflux",
+  "category": "diseases",
+  "definition": "Sustained JVP rise on abdominal pressure",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "hepatosplenomegaly",
+  "category": "diseases",
+  "definition": "Enlargement of both liver and spleen",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "costovertebral angle tenderness",
+  "category": "diseases",
+  "definition": "Flank tenderness suggesting pyelonephritis",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "epigastric",
+  "category": "anatomy",
+  "definition": "Upper central abdominal region below the sternum",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "periumbilical",
+  "category": "anatomy",
+  "definition": "Region surrounding the umbilicus",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "retroperitoneal",
+  "category": "anatomy",
+  "definition": "Behind the peritoneum",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "sternocleidomastoid",
+  "category": "anatomy",
+  "definition": "Neck muscle from sternum/clavicle to mastoid",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "xiphoid",
+  "category": "anatomy",
+  "definition": "Cartilaginous distal tip of the sternum",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "foramen of Winslow",
+  "category": "eponyms",
+  "definition": "Omental foramen into the lesser sac",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "porta hepatis",
+  "category": "anatomy",
+  "definition": "Hilum of the liver; portal triad entry",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "falciform ligament",
+  "category": "anatomy",
+  "definition": "Peritoneal fold attaching liver to anterior wall",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "gastrocolic ligament",
+  "category": "anatomy",
+  "definition": "Omental fold from stomach to transverse colon",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "linea alba",
+  "category": "anatomy",
+  "definition": "Midline fibrous raphe of the abdominal wall",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "transversalis fascia",
+  "category": "anatomy",
+  "definition": "Fascia lining the deep abdominal wall",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "mesoappendix",
+  "category": "anatomy",
+  "definition": "Mesentery carrying the appendicular artery",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Cooper ligament",
+  "category": "eponyms",
+  "definition": "Pectineal ligament; also breast suspensory ligament",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "ductus venosus",
+  "category": "anatomy",
+  "definition": "Fetal shunt from umbilical vein to IVC",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "fontanelle",
+  "category": "anatomy",
+  "definition": "Soft membranous gap between infant skull bones",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "cephalohematoma",
+  "category": "diseases",
+  "definition": "Subperiosteal blood collection in a newborn skull",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "leukocoria",
+  "category": "diseases",
+  "definition": "White pupillary reflex; red flag for retinoblastoma",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "epicanthal folds",
+  "category": "anatomy",
+  "definition": "Skin folds covering the medial canthus",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "clinodactyly",
+  "category": "diseases",
+  "definition": "Curved finger, usually the fifth digit",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "acrocyanosis",
+  "category": "diseases",
+  "definition": "Blue discoloration of hands and feet",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "velamentous cord insertion",
+  "category": "diseases",
+  "definition": "Cord vessels insert into membranes, not placenta",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "succenturiate lobe",
+  "category": "anatomy",
+  "definition": "Accessory placental lobe separate from the main disc",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Bartholin gland cyst",
+  "category": "eponyms",
+  "definition": "Obstructed vulvar vestibular gland cyst",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Müllerian agenesis",
+  "category": "eponyms",
+  "definition": "Congenital absence of uterus/vagina (MRKH)",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "introitus",
+  "category": "anatomy",
+  "definition": "Vaginal opening",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "occiput anterior",
+  "category": "anatomy",
+  "definition": "Fetal position with occiput toward maternal front",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "frank breech",
+  "category": "diseases",
+  "definition": "Breech with hips flexed and knees extended",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "footling breech",
+  "category": "diseases",
+  "definition": "Breech with one or both feet presenting",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "lochia",
+  "category": "diseases",
+  "definition": "Postpartum uterine discharge",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "linea nigra",
+  "category": "anatomy",
+  "definition": "Pigmented midline abdominal line in pregnancy",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "striae gravidarum",
+  "category": "diseases",
+  "definition": "Stretch marks of pregnancy",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "mesolimbic pathway",
+  "category": "anatomy",
+  "definition": "Dopamine tract from VTA to nucleus accumbens",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "tuberoinfundibular pathway",
+  "category": "anatomy",
+  "definition": "Hypothalamic dopamine tract inhibiting prolactin",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "nigrostriatal pathway",
+  "category": "anatomy",
+  "definition": "Dopamine tract from substantia nigra to striatum",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "fasciculus gracilis",
+  "category": "anatomy",
+  "definition": "Medial dorsal column tract for the lower body",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "fasciculus cuneatus",
+  "category": "anatomy",
+  "definition": "Lateral dorsal column tract for the upper body",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "medial lemniscus",
+  "category": "anatomy",
+  "definition": "Brainstem tract carrying dorsal column fibers",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "medial longitudinal fasciculus",
+  "category": "anatomy",
+  "definition": "Brainstem tract coordinating conjugate gaze",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "vermis",
+  "category": "anatomy",
+  "definition": "Midline cerebellar structure",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "Morison pouch",
+  "category": "eponyms",
+  "definition": "Hepatorenal recess; FAST exam window",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "hepatorenal recess",
+  "category": "anatomy",
+  "definition": "Peritoneal space between liver and right kidney",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "cricothyroid membrane",
+  "category": "anatomy",
+  "definition": "Airway membrane incised for cricothyrotomy",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "scaphoid",
+  "category": "anatomy",
+  "definition": "Carpal bone in the anatomical snuffbox",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Traube space",
+  "category": "eponyms",
+  "definition": "Left lower chest tympanic area over gastric bubble",
+  "lens": ""
+ },
+ {
+  "term": "karyorrhexis",
+  "category": "anatomy",
+  "definition": "Fragmentation of the nucleus in cell death",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "karyolysis",
+  "category": "anatomy",
+  "definition": "Dissolution of the nucleus in cell death",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "pyknosis",
+  "category": "anatomy",
+  "definition": "Nuclear shrinkage and condensation in cell death",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "apoptosis",
+  "category": "anatomy",
+  "definition": "Programmed cell death",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "lipofuscin",
+  "category": "anatomy",
+  "definition": "Brown wear-and-tear pigment in aging cells",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "hemosiderin",
+  "category": "anatomy",
+  "definition": "Iron storage pigment seen in tissue",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "epithelioid histiocyte",
+  "category": "anatomy",
+  "definition": "Activated macrophage forming granulomas",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "hyperintensity",
+  "category": "diseases",
+  "definition": "Bright signal area on MRI",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "radiopaque",
+  "category": "diseases",
+  "definition": "Blocks X-rays; appears white on imaging",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "radiolucent",
+  "category": "diseases",
+  "definition": "Permits X-rays; appears dark on imaging",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "foramen spinosum",
+  "category": "anatomy",
+  "definition": "Sphenoid opening for middle meningeal artery",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "foramen rotundum",
+  "category": "anatomy",
+  "definition": "Sphenoid opening for maxillary nerve (V2)",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "foramen lacerum",
+  "category": "anatomy",
+  "definition": "Cartilage-filled skull base gap near carotid canal",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "crista galli",
+  "category": "anatomy",
+  "definition": "Ethmoid ridge anchoring the falx cerebri",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "pterion",
+  "category": "anatomy",
+  "definition": "Thin skull junction over middle meningeal artery",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "styloid process",
+  "category": "anatomy",
+  "definition": "Slender bony projection (temporal, radius, ulna)",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "galea aponeurotica",
+  "category": "anatomy",
+  "definition": "Scalp aponeurosis joining occipitofrontalis",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "buccinator",
+  "category": "anatomy",
+  "definition": "Cheek muscle compressing the oral vestibule",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "masseter",
+  "category": "anatomy",
+  "definition": "Powerful jaw-closing muscle of mastication",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "pterygoid",
+  "category": "anatomy",
+  "definition": "Medial/lateral jaw muscles; sphenoid plates",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "digastric",
+  "category": "anatomy",
+  "definition": "Two-bellied suprahyoid muscle of the neck",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "mylohyoid",
+  "category": "anatomy",
+  "definition": "Muscular floor of the mouth",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "omohyoid",
+  "category": "anatomy",
+  "definition": "Infrahyoid strap muscle with two bellies",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "pharyngeal pouch",
+  "category": "anatomy",
+  "definition": "Embryonic endodermal outpouching of foregut",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "foramen cecum",
+  "category": "anatomy",
+  "definition": "Midline pit at tongue base; thyroid origin",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "paramesonephric duct",
+  "category": "anatomy",
+  "definition": "Mullerian duct; forms uterus and tubes",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "processus vaginalis",
+  "category": "anatomy",
+  "definition": "Peritoneal outpouching preceding testis descent",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "tunica vaginalis",
+  "category": "anatomy",
+  "definition": "Serous sac covering the testis",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "ligamentum arteriosum",
+  "category": "anatomy",
+  "definition": "Remnant of the ductus arteriosus",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "urogenital sinus",
+  "category": "anatomy",
+  "definition": "Embryonic precursor of bladder and urethra",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "sclerotome",
+  "category": "anatomy",
+  "definition": "Somite portion forming vertebrae and ribs",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "myotome",
+  "category": "anatomy",
+  "definition": "Somite muscle precursor; muscles of one root",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "neurulation",
+  "category": "anatomy",
+  "definition": "Formation of the neural tube in the embryo",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "gastrulation",
+  "category": "anatomy",
+  "definition": "Formation of the three embryonic germ layers",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "metanephros",
+  "category": "anatomy",
+  "definition": "Embryonic precursor of the definitive kidney",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "ureteric bud",
+  "category": "anatomy",
+  "definition": "Outgrowth forming ureter and collecting ducts",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "septum transversum",
+  "category": "anatomy",
+  "definition": "Embryonic tissue forming central diaphragm",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "linea semilunaris",
+  "category": "anatomy",
+  "definition": "Curved lateral border of rectus abdominis",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "arcuate line",
+  "category": "anatomy",
+  "definition": "Lower limit of posterior rectus sheath",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "ischioanal fossa",
+  "category": "anatomy",
+  "definition": "Fat-filled space lateral to the anal canal",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "levator ani",
+  "category": "anatomy",
+  "definition": "Main muscle group of the pelvic floor",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "mesosalpinx",
+  "category": "anatomy",
+  "definition": "Peritoneal fold suspending the fallopian tube",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "epiploic foramen",
+  "category": "anatomy",
+  "definition": "Opening into the lesser sac (foramen of Winslow)",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "celiac trunk",
+  "category": "anatomy",
+  "definition": "First major branch of the abdominal aorta",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "carotid sheath",
+  "category": "anatomy",
+  "definition": "Fascia enclosing carotid, jugular, vagus",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "scalene",
+  "category": "anatomy",
+  "definition": "Lateral neck muscles elevating the upper ribs",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "cubital fossa",
+  "category": "anatomy",
+  "definition": "Triangular hollow at the front of the elbow",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "popliteal fossa",
+  "category": "anatomy",
+  "definition": "Diamond-shaped hollow behind the knee",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "femoral triangle",
+  "category": "anatomy",
+  "definition": "Upper thigh region holding femoral vessels",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "adductor canal",
+  "category": "anatomy",
+  "definition": "Thigh passage for femoral vessels, saphenous n.",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "anatomical snuffbox",
+  "category": "anatomy",
+  "definition": "Wrist hollow overlying the scaphoid",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "flexor retinaculum",
+  "category": "anatomy",
+  "definition": "Fibrous band roofing the carpal tunnel",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "plantar fascia",
+  "category": "anatomy",
+  "definition": "Fibrous band supporting the sole arch",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "serratus anterior",
+  "category": "anatomy",
+  "definition": "Muscle protracting scapula against chest wall",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "rhomboid",
+  "category": "anatomy",
+  "definition": "Back muscles retracting the scapula",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "iliopsoas",
+  "category": "anatomy",
+  "definition": "Chief hip flexor; iliacus plus psoas major",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "piriformis",
+  "category": "anatomy",
+  "definition": "Gluteal muscle overlying the sciatic nerve",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "gluteus medius",
+  "category": "anatomy",
+  "definition": "Hip abductor stabilizing the pelvis in gait",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "gastrocnemius",
+  "category": "anatomy",
+  "definition": "Two-headed superficial calf muscle",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "soleus",
+  "category": "anatomy",
+  "definition": "Deep calf muscle; plantarflexes the ankle",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "fibularis longus",
+  "category": "anatomy",
+  "definition": "Lateral leg muscle everting the foot",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "tibialis anterior",
+  "category": "anatomy",
+  "definition": "Anterior leg muscle dorsiflexing the foot",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "quadratus lumborum",
+  "category": "anatomy",
+  "definition": "Deep posterior abdominal wall muscle",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "hilum",
+  "category": "anatomy",
+  "definition": "Organ entry point for vessels and nerves",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "costodiaphragmatic recess",
+  "category": "anatomy",
+  "definition": "Lowest pleural space; where effusions collect",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "glenohumeral",
+  "category": "anatomy",
+  "definition": "Of the shoulder ball-and-socket joint",
+  "lens": "Derm, ophtho, ENT and MSK — the \"minor\" rotations: skin lesion morphology, eye/ear structures and disease, orthopaedic terms"
+ },
+ {
+  "term": "Charcot triad",
+  "category": "eponyms",
+  "definition": "Fever, jaundice, RUQ pain in cholangitis",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "Osler nodes",
+  "category": "eponyms",
+  "definition": "Painful digital nodules in endocarditis",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "Janeway lesions",
+  "category": "eponyms",
+  "definition": "Painless palmar macules in endocarditis",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "Kussmaul respirations",
+  "category": "eponyms",
+  "definition": "Deep labored breathing in metabolic acidosis",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "Kocher maneuver",
+  "category": "eponyms",
+  "definition": "Duodenal mobilization to expose retroperitoneum",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Pringle maneuver",
+  "category": "eponyms",
+  "definition": "Clamping hepatoduodenal ligament for bleeding",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Lichtenstein repair",
+  "category": "eponyms",
+  "definition": "Tension-free mesh inguinal hernia repair",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Pfannenstiel incision",
+  "category": "eponyms",
+  "definition": "Low transverse suprapubic incision",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "McBurney incision",
+  "category": "eponyms",
+  "definition": "Oblique RLQ incision for appendectomy",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Metzenbaum scissors",
+  "category": "eponyms",
+  "definition": "Fine scissors for delicate tissue dissection",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Mayo scissors",
+  "category": "eponyms",
+  "definition": "Heavy scissors for cutting fascia or suture",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "DeBakey forceps",
+  "category": "eponyms",
+  "definition": "Atraumatic forceps for vascular tissue",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Adson forceps",
+  "category": "eponyms",
+  "definition": "Fine-toothed forceps for skin closure",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Kocher clamp",
+  "category": "eponyms",
+  "definition": "Heavy toothed clamp for tough tissue",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Allis clamp",
+  "category": "eponyms",
+  "definition": "Toothed grasping clamp for tissue",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Babcock clamp",
+  "category": "eponyms",
+  "definition": "Atraumatic clamp for bowel and tubes",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Satinsky clamp",
+  "category": "eponyms",
+  "definition": "Curved side-biting vascular clamp",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Deaver retractor",
+  "category": "eponyms",
+  "definition": "Long curved handheld abdominal retractor",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Richardson retractor",
+  "category": "eponyms",
+  "definition": "Right-angled handheld abdominal retractor",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Bookwalter retractor",
+  "category": "eponyms",
+  "definition": "Table-mounted self-retaining ring retractor",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Weitlaner retractor",
+  "category": "eponyms",
+  "definition": "Self-retaining ratcheted wound retractor",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Yankauer suction",
+  "category": "eponyms",
+  "definition": "Rigid oral suction tip",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Bovie electrocautery",
+  "category": "eponyms",
+  "definition": "Electrosurgical cutting and coagulation device",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Veress needle",
+  "category": "eponyms",
+  "definition": "Spring-loaded needle for pneumoperitoneum",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Penrose drain",
+  "category": "eponyms",
+  "definition": "Soft passive latex drain",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Jackson-Pratt drain",
+  "category": "eponyms",
+  "definition": "Closed-suction bulb drain",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Gigli saw",
+  "category": "eponyms",
+  "definition": "Flexible wire saw for bone",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Connell stitch",
+  "category": "eponyms",
+  "definition": "Inverting continuous stitch for bowel anastomosis",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Reynolds pentad",
+  "category": "eponyms",
+  "definition": "Charcot triad plus shock and confusion",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Virchow node",
+  "category": "eponyms",
+  "definition": "Left supraclavicular node from GI malignancy",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Sister Mary Joseph nodule",
+  "category": "eponyms",
+  "definition": "Umbilical metastatic nodule",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Koplik spots",
+  "category": "eponyms",
+  "definition": "Buccal mucosal spots preceding measles rash",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "Brushfield spots",
+  "category": "eponyms",
+  "definition": "Iris speckling seen in Down syndrome",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "Gowers sign",
+  "category": "eponyms",
+  "definition": "Using hands to climb up from floor",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "Bruton agammaglobulinemia",
+  "category": "eponyms",
+  "definition": "X-linked B-cell deficiency, absent immunoglobulins",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "Chédiak-Higashi syndrome",
+  "category": "eponyms",
+  "definition": "LYST defect: albinism, infections, giant granules",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "Couvelaire uterus",
+  "category": "eponyms",
+  "definition": "Uteroplacental apoplexy from abruption",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Fitz-Hugh-Curtis syndrome",
+  "category": "eponyms",
+  "definition": "Perihepatic adhesions after pelvic infection",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Call-Exner bodies",
+  "category": "eponyms",
+  "definition": "Follicle-like spaces in granulosa cell tumor",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Leopold maneuvers",
+  "category": "eponyms",
+  "definition": "Abdominal palpation of fetal lie and position",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "McRoberts maneuver",
+  "category": "eponyms",
+  "definition": "Hip hyperflexion for shoulder dystocia",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Zavanelli maneuver",
+  "category": "eponyms",
+  "definition": "Cephalic replacement before cesarean delivery",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Montgomery tubercles",
+  "category": "eponyms",
+  "definition": "Areolar glands prominent in pregnancy",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Chadwick sign",
+  "category": "eponyms",
+  "definition": "Bluish cervix and vagina in early pregnancy",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Hegar sign",
+  "category": "eponyms",
+  "definition": "Softening of uterine isthmus in pregnancy",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Naegele rule",
+  "category": "eponyms",
+  "definition": "Estimating due date from last menstrual period",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Capgras delusion",
+  "category": "eponyms",
+  "definition": "Belief a familiar person is an impostor",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "Cotard delusion",
+  "category": "eponyms",
+  "definition": "Belief that one is dead or nonexistent",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "Fregoli delusion",
+  "category": "eponyms",
+  "definition": "Belief strangers are one person in disguise",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "folie à deux",
+  "category": "diseases",
+  "definition": "Shared delusion between two close people",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "la belle indifférence",
+  "category": "diseases",
+  "definition": "Lack of concern for deficit in conversion disorder",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "Klüver-Bucy syndrome",
+  "category": "eponyms",
+  "definition": "Bilateral amygdala injury: hyperorality, hypersexuality",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "Trendelenburg gait",
+  "category": "eponyms",
+  "definition": "Pelvic drop from hip abductor weakness",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "Brown-Séquard syndrome",
+  "category": "eponyms",
+  "definition": "Cord hemisection with crossed sensory loss",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "Jefferson fracture",
+  "category": "eponyms",
+  "definition": "Burst fracture of the C1 atlas ring",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Salter-Harris classification",
+  "category": "eponyms",
+  "definition": "Grading of pediatric growth plate fractures",
+  "lens": ""
+ },
+ {
+  "term": "Cushing reflex",
+  "category": "eponyms",
+  "definition": "Hypertension, bradycardia, irregular breathing in raised ICP",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Rumack-Matthew nomogram",
+  "category": "eponyms",
+  "definition": "Acetaminophen level plot guiding antidote use",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Parkland formula",
+  "category": "eponyms",
+  "definition": "Fluid resuscitation volume for burns",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Wellens syndrome",
+  "category": "eponyms",
+  "definition": "T-wave pattern signaling critical LAD stenosis",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Sgarbossa criteria",
+  "category": "eponyms",
+  "definition": "ECG criteria for MI in left bundle branch block",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Boerhaave syndrome",
+  "category": "eponyms",
+  "definition": "Spontaneous transmural esophageal rupture",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Lisfranc injury",
+  "category": "eponyms",
+  "definition": "Tarsometatarsal joint fracture-dislocation",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Chance fracture",
+  "category": "eponyms",
+  "definition": "Flexion-distraction vertebral fracture",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Waddell triad",
+  "category": "eponyms",
+  "definition": "Pedestrian-vs-car injuries in children",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Hampton hump",
+  "category": "eponyms",
+  "definition": "Wedge opacity of pulmonary infarct on CXR",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Westermark sign",
+  "category": "eponyms",
+  "definition": "Focal oligemia on CXR in pulmonary embolism",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Cheyne-Stokes respiration",
+  "category": "eponyms",
+  "definition": "Crescendo-decrescendo breathing with apnea",
+  "lens": ""
+ },
+ {
+  "term": "McBurney point",
+  "category": "eponyms",
+  "definition": "Appendiceal tenderness point in right lower quadrant",
+  "lens": ""
+ },
+ {
+  "term": "Rovsing sign",
+  "category": "eponyms",
+  "definition": "Left lower quadrant palpation causes RLQ pain",
+  "lens": ""
+ },
+ {
+  "term": "Carnett sign",
+  "category": "eponyms",
+  "definition": "Distinguishes abdominal wall from visceral pain",
+  "lens": ""
+ },
+ {
+  "term": "Courvoisier sign",
+  "category": "eponyms",
+  "definition": "Painless palpable gallbladder with jaundice",
+  "lens": ""
+ },
+ {
+  "term": "Blumberg sign",
+  "category": "eponyms",
+  "definition": "Rebound tenderness of peritoneal irritation",
+  "lens": ""
+ },
+ {
+  "term": "Kehr sign",
+  "category": "eponyms",
+  "definition": "Left shoulder pain from splenic/diaphragm irritation",
+  "lens": ""
+ },
+ {
+  "term": "Castell sign",
+  "category": "eponyms",
+  "definition": "Percussion sign of splenomegaly",
+  "lens": ""
+ },
+ {
+  "term": "Troisier sign",
+  "category": "eponyms",
+  "definition": "Enlarged left supraclavicular node on exam",
+  "lens": ""
+ },
+ {
+  "term": "Prehn sign",
+  "category": "eponyms",
+  "definition": "Scrotal elevation relieves epididymitis pain",
+  "lens": ""
+ },
+ {
+  "term": "Goodell sign",
+  "category": "eponyms",
+  "definition": "Cervical softening in early pregnancy",
+  "lens": ""
+ },
+ {
+  "term": "Biot respiration",
+  "category": "eponyms",
+  "definition": "Irregular breathing with abrupt apneic pauses",
+  "lens": ""
+ },
+ {
+  "term": "Corrigan pulse",
+  "category": "eponyms",
+  "definition": "Water-hammer pulse of aortic regurgitation",
+  "lens": ""
+ },
+ {
+  "term": "Quincke pulse",
+  "category": "eponyms",
+  "definition": "Nail-bed capillary pulsation in aortic regurgitation",
+  "lens": ""
+ },
+ {
+  "term": "de Musset sign",
+  "category": "eponyms",
+  "definition": "Head bobbing with aortic regurgitation",
+  "lens": ""
+ },
+ {
+  "term": "Duroziez sign",
+  "category": "eponyms",
+  "definition": "Femoral to-and-fro bruit in aortic regurgitation",
+  "lens": ""
+ },
+ {
+  "term": "Traube sign",
+  "category": "eponyms",
+  "definition": "Pistol-shot femoral sound in aortic regurgitation",
+  "lens": ""
+ },
+ {
+  "term": "Müller sign",
+  "category": "eponyms",
+  "definition": "Uvular pulsation in aortic regurgitation",
+  "lens": ""
+ },
+ {
+  "term": "Austin Flint murmur",
+  "category": "eponyms",
+  "definition": "Diastolic rumble in severe aortic regurgitation",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "Graham Steell murmur",
+  "category": "eponyms",
+  "definition": "Pulmonic regurgitation murmur of pulmonary hypertension",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "Carvallo sign",
+  "category": "eponyms",
+  "definition": "Tricuspid murmur louder on inspiration",
+  "lens": ""
+ },
+ {
+  "term": "Kussmaul sign",
+  "category": "eponyms",
+  "definition": "Rise in JVP on inspiration",
+  "lens": ""
+ },
+ {
+  "term": "Ewart sign",
+  "category": "eponyms",
+  "definition": "Left basal dullness from large pericardial effusion",
+  "lens": ""
+ },
+ {
+  "term": "Buerger test",
+  "category": "eponyms",
+  "definition": "Leg elevation pallor test for arterial insufficiency",
+  "lens": ""
+ },
+ {
+  "term": "Homans sign",
+  "category": "eponyms",
+  "definition": "Calf pain on dorsiflexion, unreliable DVT sign",
+  "lens": ""
+ },
+ {
+  "term": "Hoffmann sign",
+  "category": "eponyms",
+  "definition": "Finger flick reflex of upper motor neuron lesion",
+  "lens": ""
+ },
+ {
+  "term": "Chaddock sign",
+  "category": "eponyms",
+  "definition": "Lateral malleolus stroke causing extensor response",
+  "lens": ""
+ },
+ {
+  "term": "Oppenheim sign",
+  "category": "eponyms",
+  "definition": "Shin stroke eliciting extensor plantar response",
+  "lens": ""
+ },
+ {
+  "term": "Romberg sign",
+  "category": "eponyms",
+  "definition": "Sway with eyes closed, proprioceptive loss",
+  "lens": ""
+ },
+ {
+  "term": "Lhermitte sign",
+  "category": "eponyms",
+  "definition": "Electric shock down spine on neck flexion",
+  "lens": ""
+ },
+ {
+  "term": "Brudzinski sign",
+  "category": "eponyms",
+  "definition": "Neck flexion causes hip/knee flexion in meningitis",
+  "lens": ""
+ },
+ {
+  "term": "Kernig sign",
+  "category": "eponyms",
+  "definition": "Knee extension resistance in meningeal irritation",
+  "lens": ""
+ },
+ {
+  "term": "Chvostek sign",
+  "category": "eponyms",
+  "definition": "Facial twitch on tapping, sign of hypocalcemia",
+  "lens": ""
+ },
+ {
+  "term": "Trousseau sign",
+  "category": "eponyms",
+  "definition": "Carpal spasm with cuff inflation in hypocalcemia",
+  "lens": ""
+ },
+ {
+  "term": "Trendelenburg sign",
+  "category": "eponyms",
+  "definition": "Pelvic drop from hip abductor weakness",
+  "lens": ""
+ },
+ {
+  "term": "Hoover sign",
+  "category": "eponyms",
+  "definition": "Hip extension test for functional leg weakness",
+  "lens": ""
+ },
+ {
+  "term": "Froment sign",
+  "category": "eponyms",
+  "definition": "Thumb flexion on pinch, ulnar nerve palsy",
+  "lens": ""
+ },
+ {
+  "term": "Tinel sign",
+  "category": "eponyms",
+  "definition": "Tingling on percussing a compressed nerve",
+  "lens": ""
+ },
+ {
+  "term": "Phalen maneuver",
+  "category": "eponyms",
+  "definition": "Wrist flexion test for carpal tunnel syndrome",
+  "lens": ""
+ },
+ {
+  "term": "Finkelstein test",
+  "category": "eponyms",
+  "definition": "Test for de Quervain tenosynovitis",
+  "lens": ""
+ },
+ {
+  "term": "Spurling test",
+  "category": "eponyms",
+  "definition": "Neck extension-rotation test for cervical radiculopathy",
+  "lens": ""
+ },
+ {
+  "term": "Adson test",
+  "category": "eponyms",
+  "definition": "Test for thoracic outlet syndrome",
+  "lens": ""
+ },
+ {
+  "term": "Neer impingement test",
+  "category": "eponyms",
+  "definition": "Shoulder forward flexion impingement test",
+  "lens": ""
+ },
+ {
+  "term": "Yergason test",
+  "category": "eponyms",
+  "definition": "Resisted supination test for biceps tendon",
+  "lens": ""
+ },
+ {
+  "term": "Jobe test",
+  "category": "eponyms",
+  "definition": "Empty can test for supraspinatus",
+  "lens": ""
+ },
+ {
+  "term": "Lachman test",
+  "category": "eponyms",
+  "definition": "Anterior tibial translation test for ACL tear",
+  "lens": ""
+ },
+ {
+  "term": "McMurray test",
+  "category": "eponyms",
+  "definition": "Rotational knee test for meniscal tear",
+  "lens": ""
+ },
+ {
+  "term": "Apley grind test",
+  "category": "eponyms",
+  "definition": "Prone compression-rotation test for meniscal tear",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "Ober test",
+  "category": "eponyms",
+  "definition": "Test for iliotibial band tightness",
+  "lens": ""
+ },
+ {
+  "term": "Gaenslen test",
+  "category": "eponyms",
+  "definition": "Sacroiliac joint provocation test",
+  "lens": ""
+ },
+ {
+  "term": "Schober test",
+  "category": "eponyms",
+  "definition": "Measures lumbar flexion, used in spondylitis",
+  "lens": ""
+ },
+ {
+  "term": "Lasègue sign",
+  "category": "eponyms",
+  "definition": "Pain on straight leg raise; sciatic root irritation",
+  "lens": ""
+ },
+ {
+  "term": "Ortolani maneuver",
+  "category": "eponyms",
+  "definition": "Relocates dislocated infant hip; DDH screening",
+  "lens": ""
+ },
+ {
+  "term": "Cozen test",
+  "category": "eponyms",
+  "definition": "Resisted wrist extension for lateral epicondylitis",
+  "lens": ""
+ },
+ {
+  "term": "Adie tonic pupil",
+  "category": "eponyms",
+  "definition": "Large pupil, poor light reaction, slow near response",
+  "lens": ""
+ },
+ {
+  "term": "von Graefe sign",
+  "category": "eponyms",
+  "definition": "Lid lag on downgaze in Graves disease",
+  "lens": ""
+ },
+ {
+  "term": "Nikolsky sign",
+  "category": "eponyms",
+  "definition": "Skin shears off with lateral pressure",
+  "lens": ""
+ },
+ {
+  "term": "Darier sign",
+  "category": "eponyms",
+  "definition": "Wheal after rubbing lesion; mastocytosis",
+  "lens": ""
+ },
+ {
+  "term": "Schamroth sign",
+  "category": "eponyms",
+  "definition": "Loss of nail-bed window in digital clubbing",
+  "lens": ""
+ },
+ {
+  "term": "Muehrcke lines",
+  "category": "eponyms",
+  "definition": "Paired white nail bands in hypoalbuminemia",
+  "lens": ""
+ },
+ {
+  "term": "Terry nails",
+  "category": "eponyms",
+  "definition": "White nails with distal band; cirrhosis",
+  "lens": ""
+ },
+ {
+  "term": "Mallampati score",
+  "category": "eponyms",
+  "definition": "Oropharyngeal view grade predicting difficult airway",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "Anitschkow cell",
+  "category": "eponyms",
+  "definition": "Caterpillar-nucleus macrophage in rheumatic fever",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Councilman body",
+  "category": "eponyms",
+  "definition": "Apoptotic hepatocyte in viral hepatitis",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Mallory-Denk body",
+  "category": "eponyms",
+  "definition": "Keratin inclusion in alcoholic hepatitis",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Verocay body",
+  "category": "eponyms",
+  "definition": "Palisading nuclei around fibrils in schwannoma",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Homer Wright rosette",
+  "category": "eponyms",
+  "definition": "Cells around neuropil; neuroblastoma, medulloblastoma",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Flexner-Wintersteiner rosette",
+  "category": "eponyms",
+  "definition": "Cells around empty lumen; retinoblastoma",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Schiller-Duval body",
+  "category": "eponyms",
+  "definition": "Glomeruloid structure in yolk sac tumor",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Touton giant cell",
+  "category": "eponyms",
+  "definition": "Ring-of-nuclei giant cell in xanthomas",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Warthin-Finkeldey cell",
+  "category": "eponyms",
+  "definition": "Multinucleate giant cell seen in measles",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Auer rod",
+  "category": "eponyms",
+  "definition": "Azurophilic needle inclusion in AML blasts",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Birbeck granule",
+  "category": "eponyms",
+  "definition": "Tennis-racket organelle of Langerhans cells",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Charcot-Leyden crystal",
+  "category": "eponyms",
+  "definition": "Eosinophil-derived crystal in asthma sputum",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Curschmann spiral",
+  "category": "eponyms",
+  "definition": "Mucus cast of bronchiole in asthma sputum",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Hirano body",
+  "category": "eponyms",
+  "definition": "Actin-rich inclusion in Alzheimer neurons",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Lafora body",
+  "category": "eponyms",
+  "definition": "Polyglucosan inclusion in progressive myoclonic epilepsy",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Rokitansky-Aschoff sinus",
+  "category": "eponyms",
+  "definition": "Mucosal outpouching in chronic cholecystitis",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Zellballen",
+  "category": "laboratory",
+  "definition": "Nested cell-ball pattern of paraganglioma",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Antoni A",
+  "category": "eponyms",
+  "definition": "Dense cellular area in schwannoma (vs Antoni B)",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Codman triangle",
+  "category": "eponyms",
+  "definition": "Periosteal elevation on x-ray; aggressive bone tumor",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Bence Jones protein",
+  "category": "eponyms",
+  "definition": "Urinary free light chains in myeloma",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Ghon complex",
+  "category": "eponyms",
+  "definition": "Lung focus plus hilar node in primary TB",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Jarisch-Herxheimer reaction",
+  "category": "eponyms",
+  "definition": "Fever/chills after treating spirochetal infection",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "disulfiram-like reaction",
+  "category": "medications",
+  "definition": "Flushing and vomiting from alcohol with certain drugs",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "Wenckebach",
+  "category": "eponyms",
+  "definition": "Mobitz I second-degree AV block",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Osborn wave",
+  "category": "eponyms",
+  "definition": "J-point hump on ECG in hypothermia",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Kerley B lines",
+  "category": "eponyms",
+  "definition": "Short peripheral septal lines; pulmonary edema",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Hounsfield units",
+  "category": "eponyms",
+  "definition": "CT radiodensity scale",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Colles fascia",
+  "category": "eponyms",
+  "definition": "Superficial perineal fascia",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "Buck fascia",
+  "category": "eponyms",
+  "definition": "Deep fascia of the penis",
+  "lens": "Gross anatomy and embryology"
+ },
+ {
+  "term": "Wickham striae",
+  "category": "eponyms",
+  "definition": "White lacy lines on lichen planus lesions",
+  "lens": "Derm, ophtho, ENT and MSK — the \"minor\" rotations: skin lesion morphology, eye/ear structures and disease, orthopaedic terms"
+ },
+ {
+  "term": "de Quervain tenosynovitis",
+  "category": "eponyms",
+  "definition": "First dorsal wrist compartment tendon inflammation",
+  "lens": "Derm, ophtho, ENT and MSK — the \"minor\" rotations: skin lesion morphology, eye/ear structures and disease, orthopaedic terms"
+ },
+ {
+  "term": "SAAG",
+  "category": "abbreviations",
+  "definition": "Serum-ascites albumin gradient",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "EVAR",
+  "category": "abbreviations",
+  "definition": "Endovascular aneurysm repair",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "PCV13",
+  "category": "abbreviations",
+  "definition": "13-valent pneumococcal conjugate vaccine",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "VACTERL",
+  "category": "abbreviations",
+  "definition": "Congenital anomaly association mnemonic",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "TORCH",
+  "category": "abbreviations",
+  "definition": "Congenital infection mnemonic",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "nulliparous",
+  "category": "diseases",
+  "definition": "Having never given birth",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "multiparous",
+  "category": "diseases",
+  "definition": "Having given birth two or more times",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "primigravida",
+  "category": "diseases",
+  "definition": "Woman pregnant for the first time",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "grand multipara",
+  "category": "diseases",
+  "definition": "Woman with five or more prior births",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "gravidity",
+  "category": "diseases",
+  "definition": "Number of times a woman has been pregnant",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "CIWA-Ar",
+  "category": "abbreviations",
+  "definition": "Alcohol withdrawal severity scale",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "Y-BOCS",
+  "category": "abbreviations",
+  "definition": "Yale-Brown Obsessive Compulsive Scale",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "PANSS",
+  "category": "abbreviations",
+  "definition": "Positive and Negative Syndrome Scale",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "PML",
+  "category": "abbreviations",
+  "definition": "Progressive multifocal leukoencephalopathy",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "RAPD",
+  "category": "abbreviations",
+  "definition": "Relative afferent pupillary defect",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "toxidrome",
+  "category": "diseases",
+  "definition": "Symptom pattern of a toxin class",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "REBOA",
+  "category": "abbreviations",
+  "definition": "Resuscitative endovascular balloon aortic occlusion",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "ROSC",
+  "category": "abbreviations",
+  "definition": "Return of spontaneous circulation",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "ATLS",
+  "category": "abbreviations",
+  "definition": "Advanced Trauma Life Support",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "MUDPILES",
+  "category": "abbreviations",
+  "definition": "Anion gap metabolic acidosis mnemonic",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "qSOFA",
+  "category": "abbreviations",
+  "definition": "Quick sepsis-related organ failure score",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "PERC rule",
+  "category": "abbreviations",
+  "definition": "Pulmonary embolism rule-out criteria",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "CURB-65",
+  "category": "abbreviations",
+  "definition": "Pneumonia severity score",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "NEXUS criteria",
+  "category": "abbreviations",
+  "definition": "Cervical spine imaging decision rule",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "PECARN",
+  "category": "abbreviations",
+  "definition": "Pediatric head injury decision rule",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "RSI",
+  "category": "abbreviations",
+  "definition": "Rapid sequence intubation",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "FABER test",
+  "category": "abbreviations",
+  "definition": "Hip/SI joint provocation test",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "FADIR test",
+  "category": "abbreviations",
+  "definition": "Hip impingement provocation test",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "VRE",
+  "category": "abbreviations",
+  "definition": "Vancomycin-resistant Enterococcus",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "ESBL",
+  "category": "abbreviations",
+  "definition": "Extended-spectrum beta-lactamase",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "PJP",
+  "category": "abbreviations",
+  "definition": "Pneumocystis jirovecii pneumonia",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "echocardiogram",
+  "category": "procedures",
+  "definition": "Ultrasound imaging of the heart",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "nasogastric",
+  "category": "procedures",
+  "definition": "Via the nose into the stomach, as of a tube",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "cricothyrotomy",
+  "category": "procedures",
+  "definition": "Emergency airway incision through cricothyroid membrane",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "escharotomy",
+  "category": "procedures",
+  "definition": "Incision of burn eschar to relieve constriction",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "anastomosis",
+  "category": "procedures",
+  "definition": "Surgical connection of two tubular structures",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "rongeur",
+  "category": "procedures",
+  "definition": "Forceps-like instrument for biting away bone",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Vicryl",
+  "category": "procedures",
+  "definition": "Braided absorbable polyglactin suture",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Prolene",
+  "category": "procedures",
+  "definition": "Monofilament nonabsorbable polypropylene suture",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Monocryl",
+  "category": "procedures",
+  "definition": "Monofilament absorbable poliglecaprone suture",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "chromic gut",
+  "category": "procedures",
+  "definition": "Chromium-treated absorbable surgical gut suture",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Ethibond",
+  "category": "procedures",
+  "definition": "Braided nonabsorbable polyester suture",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "subcuticular",
+  "category": "procedures",
+  "definition": "Suture placed beneath the skin surface",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Lembert suture",
+  "category": "eponyms",
+  "definition": "Inverting seromuscular bowel suture",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Surgicel",
+  "category": "procedures",
+  "definition": "Oxidized cellulose topical hemostatic agent",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "Kasai portoenterostomy",
+  "category": "eponyms",
+  "definition": "Bile drainage operation for biliary atresia",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "myringotomy",
+  "category": "procedures",
+  "definition": "Incision of the tympanic membrane",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "pneumatic otoscopy",
+  "category": "procedures",
+  "definition": "Otoscopy assessing eardrum mobility with air puff",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "voiding cystourethrogram",
+  "category": "procedures",
+  "definition": "Contrast X-ray of bladder and urethra during voiding",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "cervical conization",
+  "category": "procedures",
+  "definition": "Cone-shaped excision of cervical tissue",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "loop electrosurgical excision procedure",
+  "category": "procedures",
+  "definition": "Cervical lesion excision with electrified wire loop",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "cerclage",
+  "category": "procedures",
+  "definition": "Suture placed to hold the cervix closed",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "colporrhaphy",
+  "category": "procedures",
+  "definition": "Surgical repair of the vaginal wall",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "amnioinfusion",
+  "category": "procedures",
+  "definition": "Instillation of fluid into the amniotic cavity",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "nonstress test",
+  "category": "procedures",
+  "definition": "Fetal heart rate monitoring without contractions",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "biparietal diameter",
+  "category": "anatomy",
+  "definition": "Fetal skull width measured on ultrasound",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "electroconvulsive therapy",
+  "category": "procedures",
+  "definition": "Induced seizure therapy for severe depression",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "countertransference",
+  "category": "procedures",
+  "definition": "Therapist's emotional reaction to the patient",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "abreaction",
+  "category": "procedures",
+  "definition": "Emotional release on reliving a repressed event",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "psychoeducation",
+  "category": "procedures",
+  "definition": "Teaching patients about their illness and treatment",
+  "lens": "Psychiatry"
+ },
+ {
+  "term": "dysdiadochokinesia",
+  "category": "diseases",
+  "definition": "Impaired rapid alternating movements",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "nystagmus",
+  "category": "diseases",
+  "definition": "Involuntary rhythmic eye oscillation",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "titubation",
+  "category": "diseases",
+  "definition": "Rhythmic head or trunk tremor in cerebellar disease",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "steppage gait",
+  "category": "diseases",
+  "definition": "High-stepping gait from foot drop",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "spasticity",
+  "category": "diseases",
+  "definition": "Velocity-dependent increase in muscle tone",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "clonus",
+  "category": "diseases",
+  "definition": "Rhythmic involuntary muscle contractions on stretch",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "areflexia",
+  "category": "diseases",
+  "definition": "Absence of deep tendon reflexes",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "astereognosis",
+  "category": "diseases",
+  "definition": "Inability to identify objects by touch",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "agraphesthesia",
+  "category": "diseases",
+  "definition": "Inability to recognize figures traced on the skin",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "electrodiagnostic",
+  "category": "procedures",
+  "definition": "Relating to nerve/muscle electrical testing (EMG, NCS)",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "tenaculum",
+  "category": "procedures",
+  "definition": "Hooked clamp for grasping tissue, e.g. cervix",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "intraosseous",
+  "category": "procedures",
+  "definition": "Vascular access placed into bone marrow",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "bougie",
+  "category": "procedures",
+  "definition": "Flexible introducer to aid tracheal intubation",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "videolaryngoscope",
+  "category": "procedures",
+  "definition": "Camera-equipped laryngoscope for intubation",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "defibrillation",
+  "category": "procedures",
+  "definition": "Shock delivery to terminate ventricular fibrillation",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "eFAST",
+  "category": "abbreviations",
+  "definition": "Extended focused assessment with sonography in trauma",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "canthotomy",
+  "category": "procedures",
+  "definition": "Incision of the lateral canthus for orbital pressure",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "psoas sign",
+  "category": "procedures",
+  "definition": "Pain on hip extension suggesting appendicitis",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "obturator sign",
+  "category": "procedures",
+  "definition": "Pain on internal hip rotation in pelvic appendicitis",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "succussion splash",
+  "category": "procedures",
+  "definition": "Splash heard on shaking with gastric outlet obstruction",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "shifting dullness",
+  "category": "procedures",
+  "definition": "Percussion finding indicating ascites",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "cremasteric reflex",
+  "category": "procedures",
+  "definition": "Thigh stroke elevates testis; tests L1-L2",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "parasternal heave",
+  "category": "procedures",
+  "definition": "Palpable lift at sternal edge; RV hypertrophy",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "Thessaly test",
+  "category": "procedures",
+  "definition": "Weight-bearing rotation test for meniscal tear",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "pivot shift test",
+  "category": "procedures",
+  "definition": "Knee maneuver for ACL insufficiency",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "ballottement",
+  "category": "procedures",
+  "definition": "Bouncing palpation for effusion or fetal part",
+  "lens": "Physical exam signs and bedside maneuvers"
+ },
+ {
+  "term": "transesophageal echocardiogram",
+  "category": "procedures",
+  "definition": "Cardiac ultrasound via probe in the esophagus",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Holter monitor",
+  "category": "eponyms",
+  "definition": "Ambulatory 24-hour continuous ECG recorder",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "technetium-99m",
+  "category": "medications",
+  "definition": "Radiotracer used in nuclear medicine imaging",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "fluorodeoxyglucose",
+  "category": "medications",
+  "definition": "FDG; glucose analog radiotracer for PET",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "cholangiopancreatography",
+  "category": "procedures",
+  "definition": "Imaging of bile and pancreatic ducts",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "methacholine challenge test",
+  "category": "procedures",
+  "definition": "Inhalation test for bronchial hyperreactivity",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "gadolinium",
+  "category": "medications",
+  "definition": "Paramagnetic MRI contrast agent",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Focused Assessment with Sonography for Trauma",
+  "category": "procedures",
+  "definition": "FAST; bedside ultrasound for free fluid",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "troponin",
+  "category": "laboratory",
+  "definition": "Cardiac injury marker in blood",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "acidemia",
+  "category": "diseases",
+  "definition": "Blood pH below normal range",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "anion gap",
+  "category": "laboratory",
+  "definition": "Calculated gap of measured serum ions",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "creatinine",
+  "category": "laboratory",
+  "definition": "Renal function marker in blood",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "hemoglobin A1c",
+  "category": "laboratory",
+  "definition": "Glycated hemoglobin, 3-month glucose average",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "procalcitonin",
+  "category": "laboratory",
+  "definition": "Marker suggesting bacterial infection",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "bilirubin",
+  "category": "laboratory",
+  "definition": "Heme breakdown pigment measured in blood",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "Ballard score",
+  "category": "eponyms",
+  "definition": "Estimates newborn gestational age",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "Denver Developmental Screening Test",
+  "category": "procedures",
+  "definition": "Screens child developmental milestones",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "Kleihauer-Betke test",
+  "category": "eponyms",
+  "definition": "Quantifies fetal red cells in maternal blood",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "17-hydroxyprogesterone",
+  "category": "laboratory",
+  "definition": "Raised in congenital adrenal hyperplasia",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "alpha-fetoprotein",
+  "category": "laboratory",
+  "definition": "Tumor and prenatal screening marker",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "immunoreactive trypsinogen",
+  "category": "laboratory",
+  "definition": "Newborn screening marker for cystic fibrosis",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "clue cells",
+  "category": "laboratory",
+  "definition": "Coated epithelial cells in bacterial vaginosis",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "koilocytes",
+  "category": "laboratory",
+  "definition": "HPV-infected cells with perinuclear halo",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "psammoma bodies",
+  "category": "laboratory",
+  "definition": "Laminated calcifications in certain tumors",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "nitrazine test",
+  "category": "laboratory",
+  "definition": "pH test for rupture of membranes",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "ferning",
+  "category": "laboratory",
+  "definition": "Fern-like crystal pattern of dried amniotic fluid",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "fetal fibronectin",
+  "category": "laboratory",
+  "definition": "Preterm labor risk marker",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "lecithin-sphingomyelin ratio",
+  "category": "laboratory",
+  "definition": "Amniotic index of fetal lung maturity",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "inhibin A",
+  "category": "laboratory",
+  "definition": "Gonadal hormone used in prenatal screening",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "beta-hCG",
+  "category": "laboratory",
+  "definition": "Pregnancy and germ cell tumor marker",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "anti-Müllerian hormone",
+  "category": "laboratory",
+  "definition": "Marker of ovarian reserve",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "albuminocytologic dissociation",
+  "category": "laboratory",
+  "definition": "High CSF protein with normal cell count",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "xanthochromia",
+  "category": "laboratory",
+  "definition": "Yellow CSF from prior subarachnoid bleed",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "oligoclonal bands",
+  "category": "laboratory",
+  "definition": "CSF immunoglobulin bands seen in MS",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "acetylcholine receptor antibody",
+  "category": "laboratory",
+  "definition": "Diagnostic antibody in myasthenia gravis",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "aquaporin-4 antibody",
+  "category": "laboratory",
+  "definition": "Antibody in neuromyelitis optica",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "osmolar gap",
+  "category": "laboratory",
+  "definition": "Measured minus calculated serum osmolality",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "creatine kinase",
+  "category": "laboratory",
+  "definition": "Enzyme marker of muscle injury",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "salicylate level",
+  "category": "laboratory",
+  "definition": "Blood aspirin concentration in overdose",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "acetaminophen level",
+  "category": "laboratory",
+  "definition": "Blood paracetamol concentration in overdose",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "carboxyhemoglobin",
+  "category": "laboratory",
+  "definition": "Hemoglobin bound to carbon monoxide",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "methemoglobin",
+  "category": "laboratory",
+  "definition": "Oxidized hemoglobin unable to carry oxygen",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Ziehl-Neelsen stain",
+  "category": "eponyms",
+  "definition": "Acid-fast stain for mycobacteria",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Gomori methenamine silver",
+  "category": "eponyms",
+  "definition": "Silver stain for fungi and Pneumocystis",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Masson trichrome",
+  "category": "eponyms",
+  "definition": "Stain highlighting collagen and fibrosis",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "hematoxylin and eosin",
+  "category": "laboratory",
+  "definition": "Routine histology stain",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Wright-Giemsa",
+  "category": "eponyms",
+  "definition": "Stain for blood and marrow smears",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Papanicolaou stain",
+  "category": "eponyms",
+  "definition": "Cytology stain used for cervical smears",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "mucicarmine",
+  "category": "laboratory",
+  "definition": "Stain for epithelial mucin and cryptococcal capsule",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Alcian blue",
+  "category": "laboratory",
+  "definition": "Stain for acidic mucopolysaccharides",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "von Kossa",
+  "category": "eponyms",
+  "definition": "Stain demonstrating calcium deposits",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "reticulin stain",
+  "category": "laboratory",
+  "definition": "Silver stain for reticular fibers in marrow",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "cytokeratin",
+  "category": "laboratory",
+  "definition": "Immunostain marker of epithelial cells",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "vimentin",
+  "category": "laboratory",
+  "definition": "Immunostain marker of mesenchymal cells",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "desmin",
+  "category": "laboratory",
+  "definition": "Immunostain marker of muscle differentiation",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "synaptophysin",
+  "category": "laboratory",
+  "definition": "Immunostain marker of neuroendocrine cells",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "chromogranin",
+  "category": "laboratory",
+  "definition": "Neuroendocrine immunostain and serum marker",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "myeloperoxidase",
+  "category": "laboratory",
+  "definition": "Granulocyte enzyme; ANCA target",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "tartrate-resistant acid phosphatase",
+  "category": "laboratory",
+  "definition": "Stain positive in hairy cell leukemia",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "terminal deoxynucleotidyl transferase",
+  "category": "laboratory",
+  "definition": "Marker of lymphoblasts (TdT)",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "birefringence",
+  "category": "laboratory",
+  "definition": "Splitting of polarized light by crystals",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Löwenstein-Jensen medium",
+  "category": "eponyms",
+  "definition": "Culture medium for Mycobacterium tuberculosis",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Thayer-Martin agar",
+  "category": "eponyms",
+  "definition": "Selective medium for Neisseria gonorrhoeae",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "MacConkey agar",
+  "category": "eponyms",
+  "definition": "Selective medium for gram-negative bacilli",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "cytochrome P450",
+  "category": "laboratory",
+  "definition": "Enzyme system for drug metabolism",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "pharmacokinetics",
+  "category": "medications",
+  "definition": "How the body absorbs, distributes, and clears a drug",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "pharmacodynamics",
+  "category": "medications",
+  "definition": "How a drug acts on the body",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "bioavailability",
+  "category": "medications",
+  "definition": "Fraction of drug dose reaching systemic circulation",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "tachyphylaxis",
+  "category": "medications",
+  "definition": "Rapid loss of drug response with repeated dosing",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "teratogenicity",
+  "category": "medications",
+  "definition": "Capacity of an agent to cause fetal malformation",
+  "lens": "Pharmacology"
+ },
+ {
+  "term": "creatine kinase-MB",
+  "category": "laboratory",
+  "definition": "Cardiac isoenzyme marker of myocardial injury",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "brain natriuretic peptide",
+  "category": "laboratory",
+  "definition": "Cardiac peptide raised in heart failure",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "transferrin saturation",
+  "category": "laboratory",
+  "definition": "Iron divided by TIBC; iron status marker",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "haptoglobin",
+  "category": "laboratory",
+  "definition": "Hemoglobin-binding protein; low in hemolysis",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "schistocytes",
+  "category": "laboratory",
+  "definition": "Fragmented red cells seen in microangiopathy",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "poikilocytosis",
+  "category": "laboratory",
+  "definition": "Variation in red blood cell shape",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "anisocytosis",
+  "category": "laboratory",
+  "definition": "Variation in red blood cell size",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Auer rods",
+  "category": "eponyms",
+  "definition": "Azurophilic needle inclusions in myeloblasts (AML)",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Bence Jones proteins",
+  "category": "eponyms",
+  "definition": "Urinary free light chains in myeloma",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "serum protein electrophoresis",
+  "category": "laboratory",
+  "definition": "Separates serum proteins; detects M spike",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "immunofixation",
+  "category": "laboratory",
+  "definition": "Identifies monoclonal immunoglobulin type",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "osmolal gap",
+  "category": "laboratory",
+  "definition": "Measured minus calculated serum osmolality",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "lactate dehydrogenase",
+  "category": "laboratory",
+  "definition": "Enzyme marker of cell turnover or hemolysis",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "alkaline phosphatase",
+  "category": "laboratory",
+  "definition": "Enzyme raised in cholestasis and bone disease",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "gamma-glutamyl transferase",
+  "category": "laboratory",
+  "definition": "Enzyme marker of cholestasis and alcohol use",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "aspartate aminotransferase",
+  "category": "laboratory",
+  "definition": "Liver enzyme (AST) marker of hepatocyte injury",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "alanine aminotransferase",
+  "category": "laboratory",
+  "definition": "Liver-specific enzyme (ALT) of hepatocyte injury",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "creatinine clearance",
+  "category": "laboratory",
+  "definition": "Estimate of glomerular filtration rate",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "microalbuminuria",
+  "category": "laboratory",
+  "definition": "Small urinary albumin; early diabetic nephropathy",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "thyroid peroxidase antibody",
+  "category": "laboratory",
+  "definition": "Autoantibody in Hashimoto thyroiditis",
+  "lens": ""
+ },
+ {
+  "term": "thyroglobulin",
+  "category": "laboratory",
+  "definition": "Thyroid protein; tumour marker after thyroidectomy",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "aldosterone-renin ratio",
+  "category": "laboratory",
+  "definition": "Screening test for primary hyperaldosteronism",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "metanephrines",
+  "category": "laboratory",
+  "definition": "Catecholamine metabolites; pheochromocytoma test",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "chromogranin A",
+  "category": "laboratory",
+  "definition": "Neuroendocrine tumour marker",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "5-hydroxyindoleacetic acid",
+  "category": "laboratory",
+  "definition": "Urinary serotonin metabolite; carcinoid marker",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "dexamethasone suppression test",
+  "category": "laboratory",
+  "definition": "Test for Cushing syndrome",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "cosyntropin stimulation test",
+  "category": "laboratory",
+  "definition": "ACTH analogue test of adrenal reserve",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "antinuclear antibody",
+  "category": "laboratory",
+  "definition": "Screening autoantibody for lupus and other CTD",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "anti-citrullinated peptide antibody",
+  "category": "laboratory",
+  "definition": "Specific autoantibody in rheumatoid arthritis",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "antineutrophil cytoplasmic antibody",
+  "category": "laboratory",
+  "definition": "Autoantibody in small-vessel vasculitis",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "myeloperoxidase antibody",
+  "category": "laboratory",
+  "definition": "p-ANCA target antigen antibody",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "anti-glomerular basement membrane antibody",
+  "category": "laboratory",
+  "definition": "Autoantibody in Goodpasture disease",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "cryoglobulins",
+  "category": "laboratory",
+  "definition": "Immunoglobulins precipitating in the cold",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "anti-tissue transglutaminase",
+  "category": "laboratory",
+  "definition": "Serologic screening antibody for celiac disease",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Ham test",
+  "category": "eponyms",
+  "definition": "Acid haemolysis test for PNH",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "karyotype",
+  "category": "laboratory",
+  "definition": "Chromosome number and structure analysis",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "fluorescence in situ hybridization",
+  "category": "laboratory",
+  "definition": "Probe test for specific DNA sequences",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "alveolar-arterial gradient",
+  "category": "laboratory",
+  "definition": "Difference between alveolar and arterial oxygen",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Winters formula",
+  "category": "eponyms",
+  "definition": "Predicts expected PaCO2 in metabolic acidosis",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "spongiosis",
+  "category": "laboratory",
+  "definition": "Epidermal intercellular oedema on histology",
+  "lens": "Derm, ophtho, ENT and MSK — the \"minor\" rotations: skin lesion morphology, eye/ear structures and disease, orthopaedic terms"
+ },
+ {
+  "term": "piperacillin-tazobactam",
+  "category": "medications",
+  "definition": "Broad-spectrum beta-lactam/beta-lactamase inhibitor",
+  "lens": "Internal medicine wards"
+ },
+ {
+  "term": "neostigmine",
+  "category": "medications",
+  "definition": "Cholinesterase inhibitor; reverses neuromuscular block",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "ketorolac",
+  "category": "medications",
+  "definition": "Parenteral NSAID analgesic",
+  "lens": "Surgery and the OR"
+ },
+ {
+  "term": "surfactant",
+  "category": "medications",
+  "definition": "Lung agent given for neonatal RDS",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "nirsevimab",
+  "category": "medications",
+  "definition": "Monoclonal antibody for infant RSV prophylaxis",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "erythromycin ophthalmic ointment",
+  "category": "medications",
+  "definition": "Neonatal eye prophylaxis antibiotic",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "amoxicillin-clavulanate",
+  "category": "medications",
+  "definition": "Oral penicillin with beta-lactamase inhibitor",
+  "lens": "Pediatrics and neonatology"
+ },
+ {
+  "term": "racemic epinephrine",
+  "category": "medications",
+  "definition": "Nebulized epinephrine for croup/stridor",
+  "lens": ""
+ },
+ {
+  "term": "RhoGAM",
+  "category": "medications",
+  "definition": "Rho(D) immune globulin brand",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "carboprost",
+  "category": "medications",
+  "definition": "Prostaglandin F2-alpha for postpartum hemorrhage",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "carbidopa-levodopa",
+  "category": "medications",
+  "definition": "Parkinson disease dopamine replacement",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "anticholinergic",
+  "category": "medications",
+  "definition": "Drug class blocking muscarinic receptors",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "sympathomimetic",
+  "category": "medications",
+  "definition": "Drug class mimicking adrenergic stimulation",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "cholinergic",
+  "category": "medications",
+  "definition": "Acting on acetylcholine receptors",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "organophosphate",
+  "category": "medications",
+  "definition": "Cholinesterase-inhibiting pesticide/nerve agent class",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "physostigmine",
+  "category": "medications",
+  "definition": "Antidote for anticholinergic toxicity",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "nitroprusside",
+  "category": "medications",
+  "definition": "IV vasodilator for hypertensive emergency",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "andexanet alfa",
+  "category": "medications",
+  "definition": "Reversal agent for factor Xa inhibitors",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "prothrombin complex concentrate",
+  "category": "medications",
+  "definition": "Clotting factor concentrate for warfarin reversal",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "crotalid antivenom",
+  "category": "medications",
+  "definition": "Antivenom for pit viper envenomation",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "ceftazidime-avibactam",
+  "category": "medications",
+  "definition": "Cephalosporin plus beta-lactamase inhibitor",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "ampicillin-sulbactam",
+  "category": "medications",
+  "definition": "Penicillin with beta-lactamase inhibitor",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "trimethoprim-sulfamethoxazole",
+  "category": "medications",
+  "definition": "Sulfonamide antibiotic combination",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "atovaquone-proguanil",
+  "category": "medications",
+  "definition": "Antimalarial prophylaxis/treatment combination",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Trichomonas vaginalis",
+  "category": "microbiology",
+  "definition": "Flagellated protozoan causing vaginitis",
+  "lens": "OB/GYN and labour & delivery"
+ },
+ {
+  "term": "Naegleria fowleri",
+  "category": "microbiology",
+  "definition": "Amoeba causing primary amebic meningoencephalitis",
+  "lens": "Neurology and the neuro exam"
+ },
+ {
+  "term": "Capnocytophaga canimorsus",
+  "category": "microbiology",
+  "definition": "Gram-negative rod from dog bites; causes sepsis",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Latrodectus",
+  "category": "microbiology",
+  "definition": "Widow spider genus; neurotoxic envenomation",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "Loxosceles reclusa",
+  "category": "microbiology",
+  "definition": "Brown recluse spider; necrotic bite",
+  "lens": "Emergency medicine and trauma"
+ },
+ {
+  "term": "koilocyte",
+  "category": "laboratory",
+  "definition": "Squamous cell with perinuclear halo; HPV effect",
+  "lens": "Pathology and histology (Step 1 high-yield): classic morphology buzzwords, cell/tissue descriptors, tumour terms, staining"
+ },
+ {
+  "term": "Actinomyces israelii",
+  "category": "microbiology",
+  "definition": "Filamentous anaerobe; cervicofacial sulfur granules",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Sporothrix schenckii",
+  "category": "microbiology",
+  "definition": "Dimorphic fungus; rose gardener sporotrichosis",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Malassezia furfur",
+  "category": "microbiology",
+  "definition": "Yeast causing tinea versicolor",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Trypanosoma cruzi",
+  "category": "microbiology",
+  "definition": "Protozoan causing Chagas disease",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Leishmania donovani",
+  "category": "microbiology",
+  "definition": "Protozoan causing visceral leishmaniasis",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Giardia lamblia",
+  "category": "microbiology",
+  "definition": "Flagellate causing chronic watery diarrhea",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Entamoeba histolytica",
+  "category": "microbiology",
+  "definition": "Amoeba causing dysentery and liver abscess",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "Sarcoptes scabiei",
+  "category": "microbiology",
+  "definition": "Mite causing scabies",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "beta-lactamase",
+  "category": "microbiology",
+  "definition": "Enzyme hydrolyzing beta-lactam antibiotics",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "extended-spectrum beta-lactamase",
+  "category": "microbiology",
+  "definition": "Enzyme inactivating third-generation cephalosporins",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "carbapenemase",
+  "category": "microbiology",
+  "definition": "Enzyme hydrolyzing carbapenem antibiotics",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "vancomycin-resistant Enterococcus",
+  "category": "microbiology",
+  "definition": "Enterococcus resistant to vancomycin (VRE)",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "efflux pump",
+  "category": "microbiology",
+  "definition": "Transporter expelling drugs; resistance mechanism",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "endotoxin",
+  "category": "microbiology",
+  "definition": "Gram-negative LPS triggering septic shock",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "lipopolysaccharide",
+  "category": "microbiology",
+  "definition": "Gram-negative outer membrane endotoxin",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "peptidoglycan",
+  "category": "microbiology",
+  "definition": "Bacterial cell wall polymer",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "transpeptidase",
+  "category": "microbiology",
+  "definition": "Cell wall cross-linking enzyme; penicillin target",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "coagulase-negative staphylococci",
+  "category": "microbiology",
+  "definition": "Staph species lacking coagulase, e.g. S. epidermidis",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "acid-fast bacilli",
+  "category": "microbiology",
+  "definition": "Mycobacteria retaining stain after acid wash",
+  "lens": "Microbiology and infectious disease"
+ },
+ {
+  "term": "India ink stain",
+  "category": "laboratory",
+  "definition": "Negative stain showing cryptococcal capsule",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "KOH preparation",
+  "category": "laboratory",
+  "definition": "Potassium hydroxide prep for fungal elements",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Tzanck smear",
+  "category": "eponyms",
+  "definition": "Smear showing multinucleated giant cells in herpes",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "cryptococcal antigen",
+  "category": "laboratory",
+  "definition": "Capsular antigen assay for Cryptococcus",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "galactomannan",
+  "category": "laboratory",
+  "definition": "Aspergillus cell wall antigen assay",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "beta-D-glucan",
+  "category": "laboratory",
+  "definition": "Fungal cell wall marker assay",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Venereal Disease Research Laboratory test",
+  "category": "laboratory",
+  "definition": "Nontreponemal syphilis screening test (VDRL)",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "rapid plasma reagin",
+  "category": "laboratory",
+  "definition": "Nontreponemal syphilis screening test (RPR)",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "fluorescent treponemal antibody absorption",
+  "category": "laboratory",
+  "definition": "Treponemal confirmatory syphilis test (FTA-ABS)",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "antistreptolysin O titer",
+  "category": "laboratory",
+  "definition": "Antibody titer marking recent strep infection",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Monospot test",
+  "category": "laboratory",
+  "definition": "Heterophile antibody test for mononucleosis",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Mantoux test",
+  "category": "eponyms",
+  "definition": "Intradermal tuberculin skin test",
+  "lens": "Labs, imaging and diagnostics"
+ },
+ {
+  "term": "Trichophyton rubrum",
+  "category": "microbiology",
+  "definition": "Dermatophyte causing tinea pedis and onychomycosis",
+  "lens": "Derm, ophtho, ENT and MSK — the \"minor\" rotations: skin lesion morphology, eye/ear structures and disease, orthopaedic terms"
+ }
+]

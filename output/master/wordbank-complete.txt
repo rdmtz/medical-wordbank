@@ -713,24 +713,33 @@ SSI
 DPL
 Crohn disease
 Hodgkin lymphoma
+Kawasaki disease
 Cushing syndrome
+Addison disease
+Graves disease
+Parkinson disease
 Alzheimer disease
 Guillain-Barré syndrome
+Wilson disease
 Marfan syndrome
 Ehlers-Danlos syndrome
 Sjögren syndrome
 Wegener granulomatosis
 Raynaud phenomenon
 Paget disease
+Bell palsy
+Huntington disease
 Behçet disease
 Takayasu arteritis
 Buerger disease
 Whipple disease
 Gaucher disease
+Tay-Sachs disease
 Niemann-Pick disease
 Pompe disease
 von Willebrand disease
 Hashimoto thyroiditis
+Berger disease
 Goodpasture syndrome
 Charcot-Marie-Tooth disease
 Creutzfeldt-Jakob disease
@@ -738,12 +747,18 @@ Duchenne muscular dystrophy
 Becker muscular dystrophy
 Wernicke encephalopathy
 Korsakoff syndrome
+Ménière disease
 Paget-Schroetter syndrome
 Peutz-Jeghers syndrome
 Klinefelter syndrome
+Turner syndrome
+Down syndrome
+Edwards syndrome
 Patau syndrome
 Cushing disease
+Conn syndrome
 Reiter syndrome
+Sheehan syndrome
 Budd-Chiari syndrome
 Zollinger-Ellison syndrome
 Fanconi anemia
@@ -762,7 +777,9 @@ Guillain-Mollaret triangle
 Osgood-Schlatter disease
 Legg-Calvé-Perthes disease
 Dupuytren contracture
+Circle of Willis
 Islets of Langerhans
+Bundle of His
 Ligament of Treitz
 Sphincter of Oddi
 Loop of Henle
@@ -784,6 +801,7 @@ Organ of Corti
 Haversian canal
 Volkmann canal
 Meckel diverticulum
+Pouch of Douglas
 Gerota fascia
 Denonvilliers fascia
 Scarpa fascia
@@ -798,10 +816,12 @@ Sella turcica
 Circle of Zinn
 Annulus of Zinn
 Tenon capsule
+Bowman capsule
 Descemet membrane
 Bruch membrane
 Glisson capsule
 Reissner membrane
+Wharton duct
 Stensen duct
 Wirsung duct
 Santorini duct
@@ -811,6 +831,7 @@ Auerbach plexus
 Meissner plexus
 Pacinian corpuscle
 Ruffini endings
+Merkel cells
 Betz cells
 Rathke pouch
 Cornu Ammonis
@@ -827,12 +848,15 @@ Kiesselbach plexus
 Batson plexus
 Zuckerkandl organ
 Babinski sign
+Murphy sign
 McBurney point
 Homan sign
 Kernig sign
 Brudzinski sign
 Chvostek sign
 Trousseau sign
+Cullen sign
+Grey Turner sign
 Romberg sign
 Tinel sign
 Phalen maneuver
@@ -843,11 +867,14 @@ Spurling test
 Lachman test
 McMurray test
 Ortolani maneuver
+Barlow maneuver
+Allen test
 Adson test
 Trendelenburg sign
 Froment sign
 Finkelstein test
 Neer test
+Hawkins test
 Cozen test
 Beevor sign
 Gower sign
@@ -860,17 +887,24 @@ Nikolsky sign
 Auspitz sign
 Darier sign
 Gottron sign
+Hutchinson sign
+Battle sign
+Levine sign
 Corrigan pulse
 Quincke sign
 Duroziez sign
 Kussmaul sign
 Osler sign
 Argyll Robertson pupil
+Marcus Gunn pupil
 Uhthoff phenomenon
 Lhermitte sign
 Wartenberg sign
+Thomas test
 Schober test
 Gaenslen test
+Patrick test
+Weber test
 Rinne test
 Dix-Hallpike maneuver
 Epley maneuver
@@ -881,10 +915,14 @@ Billroth I
 Billroth II
 Nissen fundoplication
 Hartmann procedure
+Roux-en-Y
 Kasai procedure
 Fontan procedure
 Blalock-Taussig shunt
+Norwood procedure
+Ross procedure
 Bentall procedure
+Frey procedure
 Puestow procedure
 Sistrunk procedure
 Hartmann pouch
@@ -893,34 +931,664 @@ Whipple triad
 Ladd procedure
 Heller myotomy
 Ivor Lewis esophagectomy
+Miles procedure
 Bankart repair
 Latarjet procedure
 Tenckhoff catheter
 Seldinger technique
+Glasgow Coma Scale
 Ranson criteria
 Killip classification
+Ann Arbor staging
+Bethesda system
 Gleason score
 Child-Pugh score
+Dukes classification
 Breslow thickness
+Clark level
 Nyhus classification
+Forrest classification
 Rockall score
+Hunt and Hess scale
+Fisher grade
 Spetzler-Martin grade
+Rankin scale
 Mallampati classification
 Cormack-Lehane grade
 Salter-Harris classification
+Garden classification
 Gustilo-Anderson classification
+Weber classification
 Tokuhashi score
 Nurick grade
 Hoehn and Yahr scale
+Modified Fisher scale
 Banff classification
+Marsh classification
+Lauren classification
+Vaughan Williams classification
+Los Angeles classification
+McDonald criteria
+Jones criteria
+Duke criteria
+Light criteria
+Ottawa ankle rules
+Wells score
 Centor criteria
 Alvarado score
+Bishop score
 Apgar score
+Tanner staging
 Kellgren-Lawrence grade
+Fitzpatrick scale
 Hinchey classification
 Bosniak classification
 Fuhrman grade
+King classification
 Sokal score
+odynophagia
+borborygmi
+tenesmus
+spider angioma
+diaphoresis
+egophony
+tactile fremitus
+pericardial friction rub
+tamponade
+pulsus paradoxus
+acute tubular necrosis
+urosepsis
+evisceration
+erythema toxicum neonatorum
+milia
+villitis
+uterine dehiscence
+cholestasis of pregnancy
+theca lutein cysts
+dysmenorrhea
+menometrorrhagia
+oligomenorrhea
+amenorrhea
+hydrosalpinx
+tubo-ovarian abscess
+cervical insufficiency
+procidentia
+lactational mastitis
+avolition
+abulia
+alexithymia
+echopraxia
+circumstantiality
+tangentiality
+clang association
+perseveration
+derealization
+depersonalization
+erotomania
+hypnopompic hallucination
+confabulation
+euthymia
+dysphoria
+coprolalia
+acute dystonia
+oculogyric crisis
+opisthotonos
+extrapyramidal symptoms
+anticholinergic toxicity
+hemineglect
+uncal herniation
+syringobulbia
+epileptogenic
+postictal
+hemotympanum
+epidural hematoma
+bradyasystole
+fibrillation
+neurogenic shock
+coagulopathy
+tachydysrhythmia
+bradydysrhythmia
+crepitus
+eschar
+decerebrate
+decorticate posturing
+envenomation
+bronchophony
+whispered pectoriloquy
+hyperresonance
+tympany
+pulsus parvus et tardus
+pulsus alternans
+pulsus bisferiens
+bruit
+relative afferent pupillary defect
+heliotrope rash
+malar rash
+erythema migrans
+koilonychia
+leukonychia
+tophus
+coagulative necrosis
+liquefactive necrosis
+caseous necrosis
+fibrinoid necrosis
+gangrenous necrosis
+pseudopalisading necrosis
+dystrophic calcification
+metastatic calcification
+desmoplasia
+steatosis
+amyloid
+orphan Annie eye nuclei
+ground-glass hepatocyte
+storiform pattern
+caseating granuloma
+aspergilloma
+condyloma acuminatum
+cinchonism
+hepatotoxicity
+nephrotoxicity
+electrical alternans
+pneumatosis intestinalis
+lytic lesion
+leptomeningeal enhancement
+lichenification
+verruca vulgaris
+avascular necrosis
+podagra
+caput medusae
+scleral icterus
+jugular venous distention
+hepatojugular reflux
+hepatosplenomegaly
+costovertebral angle tenderness
+epigastric
+periumbilical
+retroperitoneal
+sternocleidomastoid
+xiphoid
+foramen of Winslow
+porta hepatis
+falciform ligament
+gastrocolic ligament
+linea alba
+transversalis fascia
+mesoappendix
+Cooper ligament
+ductus venosus
+fontanelle
+cephalohematoma
+leukocoria
+epicanthal folds
+clinodactyly
+acrocyanosis
+velamentous cord insertion
+succenturiate lobe
+Bartholin gland cyst
+Müllerian agenesis
+introitus
+occiput anterior
+frank breech
+footling breech
+lochia
+linea nigra
+striae gravidarum
+mesolimbic pathway
+tuberoinfundibular pathway
+nigrostriatal pathway
+fasciculus gracilis
+fasciculus cuneatus
+medial lemniscus
+medial longitudinal fasciculus
+vermis
+Morison pouch
+hepatorenal recess
+cricothyroid membrane
+scaphoid
+Traube space
+karyorrhexis
+karyolysis
+pyknosis
+apoptosis
+lipofuscin
+hemosiderin
+epithelioid histiocyte
+hyperintensity
+radiopaque
+radiolucent
+foramen spinosum
+foramen rotundum
+foramen lacerum
+crista galli
+pterion
+styloid process
+galea aponeurotica
+buccinator
+masseter
+pterygoid
+digastric
+mylohyoid
+omohyoid
+pharyngeal pouch
+foramen cecum
+paramesonephric duct
+processus vaginalis
+tunica vaginalis
+ligamentum arteriosum
+urogenital sinus
+sclerotome
+myotome
+neurulation
+gastrulation
+metanephros
+ureteric bud
+septum transversum
+linea semilunaris
+arcuate line
+ischioanal fossa
+levator ani
+mesosalpinx
+epiploic foramen
+celiac trunk
+carotid sheath
+scalene
+cubital fossa
+popliteal fossa
+femoral triangle
+adductor canal
+anatomical snuffbox
+flexor retinaculum
+plantar fascia
+serratus anterior
+rhomboid
+iliopsoas
+piriformis
+gluteus medius
+gastrocnemius
+soleus
+fibularis longus
+tibialis anterior
+quadratus lumborum
+hilum
+costodiaphragmatic recess
+glenohumeral
+Charcot triad
+Osler nodes
+Janeway lesions
+Kussmaul respirations
+Kocher maneuver
+Pringle maneuver
+Lichtenstein repair
+Pfannenstiel incision
+McBurney incision
+Metzenbaum scissors
+Mayo scissors
+DeBakey forceps
+Adson forceps
+Kocher clamp
+Allis clamp
+Babcock clamp
+Satinsky clamp
+Deaver retractor
+Richardson retractor
+Bookwalter retractor
+Weitlaner retractor
+Yankauer suction
+Bovie electrocautery
+Veress needle
+Penrose drain
+Jackson-Pratt drain
+Gigli saw
+Connell stitch
+Reynolds pentad
+Virchow node
+Sister Mary Joseph nodule
+Koplik spots
+Brushfield spots
+Gowers sign
+Bruton agammaglobulinemia
+Chédiak-Higashi syndrome
+Couvelaire uterus
+Fitz-Hugh-Curtis syndrome
+Call-Exner body
+Leopold maneuvers
+McRoberts maneuver
+Zavanelli maneuver
+Montgomery tubercles
+Chadwick sign
+Hegar sign
+Naegele rule
+Capgras delusion
+Cotard delusion
+Fregoli delusion
+folie à deux
+la belle indifférence
+Klüver-Bucy syndrome
+Trendelenburg gait
+Brown-Séquard syndrome
+Jefferson fracture
+Cushing reflex
+Rumack-Matthew nomogram
+Parkland formula
+Wellens syndrome
+Sgarbossa criteria
+Boerhaave syndrome
+Lisfranc injury
+Chance fracture
+Waddell triad
+Hampton hump
+Westermark sign
+Cheyne-Stokes respiration
+Carnett sign
+Castell sign
+Troisier sign
+Goodell sign
+Biot respiration
+Quincke pulse
+de Musset sign
+Traube sign
+Müller sign
+Austin Flint murmur
+Graham Steell murmur
+Carvallo sign
+Ewart sign
+Buerger test
+Homans sign
+Chaddock sign
+Oppenheim sign
+Hoover sign
+Neer impingement test
+Yergason test
+Jobe test
+Apley grind test
+Ober test
+Adie tonic pupil
+von Graefe sign
+Schamroth sign
+Muehrcke lines
+Terry nails
+Mallampati score
+Anitschkow cell
+Councilman body
+Mallory-Denk body
+Verocay body
+Homer Wright rosette
+Flexner-Wintersteiner rosette
+Schiller-Duval body
+Touton giant cell
+Warthin-Finkeldey cell
+Auer rod
+Birbeck granule
+Charcot-Leyden crystal
+Curschmann spiral
+Hirano body
+Lafora body
+Rokitansky-Aschoff sinus
+Zellballen
+Antoni A
+Codman triangle
+Bence Jones protein
+Ghon complex
+Jarisch-Herxheimer reaction
+disulfiram-like reaction
+Wenckebach
+Osborn wave
+Kerley B lines
+Hounsfield units
+Colles fascia
+Buck fascia
+Wickham striae
+de Quervain tenosynovitis
+SAAG
+EVAR
+PCV13
+VACTERL
+TORCH
+nulliparous
+multiparous
+primigravida
+grand multipara
+gravidity
+CIWA-Ar
+Y-BOCS
+PANSS
+PML
+RAPD
+toxidrome
+REBOA
+ROSC
+ATLS
+MUDPILES
+qSOFA
+PERC rule
+CURB-65
+NEXUS criteria
+PECARN
+RSI
+FABER test
+FADIR test
+VRE
+ESBL
+PJP
+echocardiogram
+nasogastric
+cricothyrotomy
+escharotomy
+anastomosis
+rongeur
+Vicryl
+Prolene
+Monocryl
+chromic gut
+Ethibond
+subcuticular
+Lembert suture
+Surgicel
+Kasai portoenterostomy
+myringotomy
+pneumatic otoscopy
+voiding cystourethrogram
+cervical conization
+loop electrosurgical excision procedure
+cerclage
+colporrhaphy
+amnioinfusion
+nonstress test
+biparietal diameter
+electroconvulsive therapy
+countertransference
+abreaction
+psychoeducation
+dysdiadochokinesia
+nystagmus
+titubation
+steppage gait
+spasticity
+clonus
+areflexia
+astereognosis
+agraphesthesia
+electrodiagnostic
+tenaculum
+intraosseous
+bougie
+videolaryngoscope
+defibrillation
+eFAST
+canthotomy
+psoas sign
+obturator sign
+succussion splash
+shifting dullness
+cremasteric reflex
+parasternal heave
+Thessaly test
+ballottement
+transesophageal echocardiogram
+Holter monitor
+technetium-99m
+fluorodeoxyglucose
+cholangiopancreatography
+methacholine challenge test
+gadolinium
+Focused Assessment with Sonography for Trauma
+troponin
+acidemia
+anion gap
+creatinine
+hemoglobin A1c
+procalcitonin
+bilirubin
+Ballard score
+Kleihauer-Betke test
+17-hydroxyprogesterone
+alpha-fetoprotein
+immunoreactive trypsinogen
+psammoma body
+nitrazine test
+ferning
+fetal fibronectin
+lecithin-sphingomyelin ratio
+inhibin A
+beta-hCG
+anti-Müllerian hormone
+albuminocytologic dissociation
+xanthochromia
+oligoclonal bands
+acetylcholine receptor antibody
+aquaporin-4 antibody
+osmolar gap
+creatine kinase
+salicylate level
+acetaminophen level
+carboxyhemoglobin
+methemoglobin
+Ziehl-Neelsen stain
+Gomori methenamine silver
+Masson trichrome
+hematoxylin and eosin
+Wright-Giemsa
+Papanicolaou stain
+mucicarmine
+Alcian blue
+von Kossa
+reticulin stain
+cytokeratin
+vimentin
+desmin
+synaptophysin
+chromogranin
+myeloperoxidase
+tartrate-resistant acid phosphatase
+terminal deoxynucleotidyl transferase
+birefringence
+Löwenstein-Jensen medium
+Thayer-Martin agar
+MacConkey agar
+cytochrome P450
+pharmacokinetics
+pharmacodynamics
+bioavailability
+tachyphylaxis
+teratogenicity
+creatine kinase-MB
+brain natriuretic peptide
+transferrin saturation
+haptoglobin
+schistocytes
+poikilocytosis
+anisocytosis
+serum protein electrophoresis
+immunofixation
+osmolal gap
+lactate dehydrogenase
+alkaline phosphatase
+gamma-glutamyl transferase
+aspartate aminotransferase
+alanine aminotransferase
+creatinine clearance
+microalbuminuria
+thyroid peroxidase antibody
+thyroglobulin
+aldosterone-renin ratio
+metanephrines
+chromogranin A
+5-hydroxyindoleacetic acid
+dexamethasone suppression test
+cosyntropin stimulation test
+antinuclear antibody
+anti-citrullinated peptide antibody
+antineutrophil cytoplasmic antibody
+myeloperoxidase antibody
+anti-glomerular basement membrane antibody
+cryoglobulins
+anti-tissue transglutaminase
+Ham test
+karyotype
+fluorescence in situ hybridization
+alveolar-arterial gradient
+Winters formula
+spongiosis
+piperacillin-tazobactam
+neostigmine
+ketorolac
+surfactant
+nirsevimab
+erythromycin ophthalmic ointment
+amoxicillin-clavulanate
+racemic epinephrine
+RhoGAM
+carboprost
+carbidopa-levodopa
+anticholinergic
+sympathomimetic
+cholinergic
+organophosphate
+physostigmine
+nitroprusside
+andexanet alfa
+prothrombin complex concentrate
+crotalid antivenom
+ceftazidime-avibactam
+ampicillin-sulbactam
+trimethoprim-sulfamethoxazole
+atovaquone-proguanil
+Trichomonas vaginalis
+Naegleria fowleri
+Capnocytophaga canimorsus
+Latrodectus
+Loxosceles reclusa
+koilocyte
+Actinomyces israelii
+Sporothrix schenckii
+Malassezia furfur
+Trypanosoma cruzi
+Leishmania donovani
+Giardia lamblia
+Entamoeba histolytica
+Sarcoptes scabiei
+beta-lactamase
+extended-spectrum beta-lactamase
+carbapenemase
+vancomycin-resistant Enterococcus
+efflux pump
+endotoxin
+lipopolysaccharide
+peptidoglycan
+transpeptidase
+coagulase-negative staphylococci
+acid-fast bacilli
+Tzanck smear
+cryptococcal antigen
+galactomannan
+beta-D-glucan
+Venereal Disease Research Laboratory test
+rapid plasma reagin
+fluorescent treponemal antibody absorption
+antistreptolysin O titer
+Monospot test
+Mantoux test
+Trichophyton rubrum
 Paredrine
 hydroxyamphetamine hydrobromide
 hydroxyamphetamine
@@ -11352,7 +12020,6 @@ Ameloblastoma
 Ameloblast
 Amelogenesis Imperfecta
 Congenital Enamel Hypoplasia
-Amenorrhea
 Postpartum Amenorrhea
 Inborn Amino Acidopathy
 Congenital Amino Acidopathy
@@ -13386,7 +14053,6 @@ Precordial Catch Syndrome
 Precordial Catch
 Texidor's Twinge
 Texidor Twinge
-Cheyne-Stokes Respiration
 Chiari-Frommel Syndrome
 Frommel Disease
 Frommel's Disease
@@ -14853,7 +15519,6 @@ Alexia
 Developmental Dyslexias
 Acquired Word Blindnesses
 Acquired Alexia
-Dysmenorrhea
 Painful Menstruation
 Dysostosis
 Dyspareunia
@@ -21012,7 +21677,6 @@ Mixed Oligodendroglioma-Ependymoma
 Adult Oligodendroglioma
 Childhood Oligodendroglioma
 Well-Differentiated Oligodendroglioma
-Oligomenorrhea
 Oligospermia
 Oligoasthenoteratozoospermia
 Oligozoospermia

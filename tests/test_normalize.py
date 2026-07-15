@@ -67,25 +67,32 @@ class OrdinaryEnglishFilter(unittest.TestCase):
                   "atrial fibrillation", "Pseudopseudohypoparathyroidism"]:
             self.assertFalse(is_ordinary_english(self._rec(w)), f"should keep: {w!r}")
 
-    def test_no_exemption_for_common_drugs_or_eponyms(self):
-        # The bar is uniqueness, with no special pleading: a common drug goes
-        # even though it's a Top-250 drug, and an eponym whose every word is
-        # ordinary ("Bell palsy") goes too — neither teaches the recognizer
-        # anything it doesn't already have.
+    def test_no_exemption_for_common_drugs(self):
+        # No special pleading: a common drug goes even though it's Top-250.
         from pipeline.normalize import is_ordinary_english
         self.assertTrue(is_ordinary_english(
             self._rec("aspirin", category="medications", source="Drugs@FDA|ClinCalc Top 250")))
-        self.assertTrue(is_ordinary_english(self._rec("Bell palsy", category="eponyms")))
         # ...but a drug the recognizer actually fumbles stays, Top 250 or not
         self.assertFalse(is_ordinary_english(
             self._rec("metoprolol", category="medications", source="ClinCalc Top 250")))
 
-    def test_abbreviations_are_the_one_exemption(self):
-        # "BID" is not the word "bid": speech-to-text will never emit the
-        # capitalised form, so it IS new information.
+    def test_capitalisation_carrying_categories_are_exempt(self):
+        # Both exemptions rest on one principle: the capitalisation is the
+        # payload, so the term is new information even when every lowercase
+        # homograph is ordinary. Dictation writes "bid", "mayo scissors",
+        # "chance fracture" — we teach BID, Mayo scissors, Chance fracture.
         from pipeline.normalize import is_ordinary_english
-        self.assertFalse(is_ordinary_english(self._rec("BID", category="abbreviations")))
-        self.assertFalse(is_ordinary_english(self._rec("MI", category="abbreviations")))
+        for t in ["BID", "MI", "PRN"]:
+            self.assertFalse(is_ordinary_english(self._rec(t, category="abbreviations")), t)
+        for t in ["Mayo scissors", "Chance fracture", "Ham test", "Cooper ligament", "Bell palsy"]:
+            self.assertFalse(is_ordinary_english(self._rec(t, category="eponyms")), t)
+
+    def test_exemption_does_not_leak_to_other_categories(self):
+        # MeSH ships Title Case ("Heart Failure"), so the carve-out must be by
+        # category, never by capitalisation — otherwise it would gut the filter.
+        from pipeline.normalize import is_ordinary_english
+        self.assertTrue(is_ordinary_english(self._rec("Heart Failure", category="diseases")))
+        self.assertTrue(is_ordinary_english(self._rec("Chest Pain", category="diseases")))
 
     def test_phrase_kept_only_if_some_word_is_unique(self):
         from pipeline.normalize import is_ordinary_english

@@ -9,10 +9,10 @@
       "file": "starter-core.csv",
       "part": 1,
       "of": 1,
-      "terms": 999
+      "terms": 1000
      }
     ],
-    "terms": 999
+    "terms": 1000
    },
    {
     "tier": "start",
@@ -75,10 +75,10 @@
       "file": "specialty/gastroenterology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 278
+      "terms": 342
      }
     ],
-    "terms": 1278
+    "terms": 1342
    },
    {
     "tier": "specialty",
@@ -94,10 +94,10 @@
       "file": "specialty/nephrology-urology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 171
+      "terms": 202
      }
     ],
-    "terms": 1171
+    "terms": 1202
    },
    {
     "tier": "specialty",
@@ -132,10 +132,10 @@
       "file": "specialty/psychiatry.csv",
       "part": 1,
       "of": 1,
-      "terms": 718
+      "terms": 755
      }
     ],
-    "terms": 718
+    "terms": 755
    },
    {
     "tier": "specialty",
@@ -245,10 +245,10 @@
       "file": "specialty/dermatology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 380
+      "terms": 389
      }
     ],
-    "terms": 1380
+    "terms": 1389
    },
    {
     "tier": "specialty",
@@ -296,10 +296,10 @@
       "file": "specialty/emergency-medicine.csv",
       "part": 1,
       "of": 1,
-      "terms": 916
+      "terms": 980
      }
     ],
-    "terms": 916
+    "terms": 980
    },
    {
     "tier": "specialty",
@@ -315,10 +315,10 @@
       "file": "specialty/surgery-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 389
+      "terms": 440
      }
     ],
-    "terms": 1389
+    "terms": 1440
    },
    {
     "tier": "specialty",
@@ -404,10 +404,10 @@
       "file": "specialty/lab-pathology.csv",
       "part": 1,
       "of": 1,
-      "terms": 552
+      "terms": 667
      }
     ],
-    "terms": 552
+    "terms": 667
    }
   ],
   "universal": [
@@ -419,10 +419,10 @@
       "file": "universal/abbreviations.csv",
       "part": 1,
       "of": 1,
-      "terms": 765
+      "terms": 791
      }
     ],
-    "terms": 765
+    "terms": 791
    },
    {
     "tier": "universal",
@@ -432,10 +432,10 @@
       "file": "universal/eponyms.csv",
       "part": 1,
       "of": 1,
-      "terms": 617
+      "terms": 850
      }
     ],
-    "terms": 617
+    "terms": 850
    },
    {
     "tier": "universal",
@@ -520,10 +520,10 @@
       "file": "complete/medications-11-of-11.csv",
       "part": 11,
       "of": 11,
-      "terms": 62
+      "terms": 95
      }
     ],
-    "terms": 10062
+    "terms": 10095
    },
    {
     "tier": "complete",
@@ -641,10 +641,10 @@
       "file": "complete/diseases-conditions-19-of-19.csv",
       "part": 19,
       "of": 19,
-      "terms": 832
+      "terms": 953
      }
     ],
-    "terms": 18832
+    "terms": 18953
    },
    {
     "tier": "complete",
@@ -678,10 +678,10 @@
       "file": "complete/anatomy-5-of-5.csv",
       "part": 5,
       "of": 5,
-      "terms": 357
+      "terms": 450
      }
     ],
-    "terms": 4357
+    "terms": 4450
    },
    {
     "tier": "complete",
@@ -715,10 +715,10 @@
       "file": "complete/procedures-5-of-5.csv",
       "part": 5,
       "of": 5,
-      "terms": 601
+      "terms": 646
      }
     ],
-    "terms": 4601
+    "terms": 4646
    },
    {
     "tier": "complete",
@@ -746,23 +746,29 @@
       "file": "complete/microbiology-4-of-4.csv",
       "part": 4,
       "of": 4,
-      "terms": 879
+      "terms": 904
      }
     ],
-    "terms": 3879
+    "terms": 3904
    },
    {
     "tier": "complete",
     "pack": "Laboratory",
     "files": [
      {
-      "file": "complete/laboratory.csv",
+      "file": "complete/laboratory-1-of-2.csv",
       "part": 1,
-      "of": 1,
-      "terms": 915
+      "of": 2,
+      "terms": 1000
+     },
+     {
+      "file": "complete/laboratory-2-of-2.csv",
+      "part": 2,
+      "of": 2,
+      "terms": 3
      }
     ],
-    "terms": 915
+    "terms": 1003
    },
    {
     "tier": "complete",
@@ -772,10 +778,10 @@
       "file": "complete/abbreviations.csv",
       "part": 1,
       "of": 1,
-      "terms": 765
+      "terms": 791
      }
     ],
-    "terms": 765
+    "terms": 791
    },
    {
     "tier": "complete",
@@ -785,10 +791,10 @@
       "file": "complete/eponyms.csv",
       "part": 1,
       "of": 1,
-      "terms": 617
+      "terms": 850
      }
     ],
-    "terms": 617
+    "terms": 850
    }
   ]
  }
