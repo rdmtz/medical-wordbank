@@ -541,6 +541,13 @@ def main() -> None:
     for f in ("wordbank-complete.txt", "wordbank-complete.json", "medical-wordbank-master.csv"):
         shutil.copy2(MASTER / f, SITE / "master" / f)
 
+    # Emit the folder README as part of the build. It must live in site/ because
+    # deploying is `rsync --delete site/ -> treasure/<slug>/` — a README that only
+    # existed in the staghorn.ai repo would be deleted on the next deploy.
+    readme = ROOT / "site_README.md"
+    if readme.exists():
+        shutil.copy2(readme, SITE / "README.md")
+
     n = len(list((SITE / "packs").rglob("*.csv")))
     print(f"  site/index.html   ({(SITE / 'index.html').stat().st_size // 1024} KB)")
     print(f"  site/packs/       ({n} CSVs + zip)")
