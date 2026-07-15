@@ -28,6 +28,8 @@ SITE = ROOT / "site"
 PACKS = ROOT / "output" / "wispr-packs"
 MASTER = ROOT / "output" / "master"
 GITHUB = "https://github.com/rdmtz/medical-wordbank"
+# Live at: https://staghorn.ai/treasure/medical-wordbank-for-wispr/
+# Deploy: rsync site/ -> staghorn.ai repo treasure/medical-wordbank-for-wispr/
 
 # --- design tokens (lifted from the handoff) --------------------------------
 C = dict(bg="#f8f3ee", ink="#221b13", accent="#c2532c", accent_dk="#7c2f12",

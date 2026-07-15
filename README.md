@@ -5,8 +5,8 @@ custom dictionaries — built primarily for **Wispr Flow**, with clean exports
 that also suit Dragon, Talon, and generic spell-check tools.
 
 A Staghorn **Treasure Chest** product. This repo is the **data pipeline**; the
-finished CSVs and a download page get published under
-`staghorn.ai/treasure/<brand>/`. Keeping the Python pipeline out of the static
+finished CSVs and the download page are published at
+**https://staghorn.ai/treasure/medical-wordbank-for-wispr/**. Keeping the Python pipeline out of the static
 site repo is deliberate.
 
 ## What it produces
@@ -21,11 +21,11 @@ Two artifacts from one canonical dataset (see [docs/ARCHITECTURE.md](docs/ARCHIT
 
    | Tier | What | Files |
    |---|---|---|
-   | 1 | `Start Here.csv` — the one file everyone should import | 1 |
-   | 2 | `specialty/Cardiology 1 of 3.csv` — **the main event** | 1–3 per specialty |
-   | 3 | `universal/` (Abbreviations, Eponyms, Top 250 Drugs) + `complete/` (exhaustive, by type) | 3 + 58 |
+   | 1 | `starter-core.csv` + `starter-drugs.csv` | 2 |
+   | 2 | `specialty/cardiology-1-of-2.csv` — **the main event** | 1–3 per specialty |
+   | 3 | `universal/` (Abbreviations, Eponyms, Top 250 Drugs) + `complete/` (exhaustive, by type) | 3 + 47 |
 
-   A cardiologist imports Start Here + Cardiology (3) + Abbreviations = **5 files, done.**
+   A cardiologist imports the starter (2) + Cardiology (2) + Abbreviations = **5 files, done.**
    Within every pack, terms are ordered by **priority**, so importing only
    "Cardiology 1 of 3" still gets the most valuable cardiac terms.
    `packs.json` is a machine-readable index of every pack for the download page.
@@ -54,8 +54,11 @@ src/medical_wordbank/
   schema.py         # canonical record + master-CSV writer
 parsers/            # one parser per source (MeSH, ICD-10-CM, Drugs@FDA, …) — added as sources land
 pipeline/
-  build_master_demo.py  # seed → master (placeholder until parsers exist)
-  build_packs.py        # master → Wispr packs + manifest
+  build_master.py       # parsers → canonical master CSV
+  build_packs.py        # master → Wispr packs (3 tiers) + packs.json
+  build_exports.py      # txt / json / all-packs.zip
+  build_site.py         # → the live download page
+  gen_common_english.py # regenerates the ordinary-English token list
 data/{raw,staged,canonical}/   # downloads, per-source staging, merged canonical
 output/{master,wispr-packs}/   # the shipped artifacts
 sources.yml         # source registry (URLs, formats, licenses) — verified via the dossier run
@@ -65,16 +68,15 @@ tests/              # contract tests
 
 ## Status
 
-- ✅ Wispr export engine — built, 20 contract tests green (incl. 60-char cap, case-insensitive dedupe).
-- ✅ Master ⇄ packs pipeline — runs end-to-end on real data.
+- ✅ Wispr export engine — 35 tests green (1,000-row / 3 MB / 60-char caps, case-insensitive dedupe).
 - ✅ Verified source dossier — exact URLs + adversarial license review (`sources.yml`, `LICENSES/`).
-- ✅ Real parsers: Drugs@FDA, MeSH (streaming), ICD-10-CM, CDC CVX, curated (abbreviations, eponyms, ClinCalc Top 250) + shared extraction/normalize stage.
-- ✅ **~53.6k clean terms** → **106 pack files** across 3 tiers, zero cap violations.
-- ✅ Specialty mapping (20 specialties) from MeSH tree numbers, ICD chapters, and curated subcategories — see `parsers/specialty.py`.
-- ✅ Two adversarial QA-audit passes + a verified generation pass for abbreviations/eponyms.
-- ✅ All Top 250 most-prescribed drugs (generics + brands) guaranteed present.
+- ✅ Parsers: Drugs@FDA, MeSH (streaming), ICD-10-CM, CDC CVX, curated (abbreviations, eponyms, ClinCalc Top 250).
+- ✅ Specialty mapping (20 specialties) from MeSH tree numbers + ICD chapters — `parsers/specialty.py`.
+- ✅ **Ordinary-English filter**: only words the recognizer doesn't already have.
+  ~44k terms → 92 packs across 3 tiers, zero cap violations.
+- ✅ **Live**: https://staghorn.ai/treasure/medical-wordbank-for-wispr/ (`pipeline/build_site.py`).
+- ⏳ SPECIALIST Lexicon — would add word-level vocabulary MeSH lacks (borborygmi, tenesmus).
 - ⏳ Optional: RxNorm drug enrichment (prescribable subset).
-- ⏳ Treasure Chest download page (design in progress — see `docs/DESIGN_BRIEF.md`).
 
 > ICD-10-PCS is intentionally disabled (see `pipeline/build_master.py`): its titles are
 > synthetic RootOperation+BodyPart cross-products, not real procedure names.
