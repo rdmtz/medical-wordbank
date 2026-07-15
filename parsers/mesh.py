@@ -88,7 +88,12 @@ def _acceptable(term: str) -> bool:
     toks = term.split()
     if not (1 <= len(toks) <= _MAX_TOKENS):
         return False
-    if max(len(t) for t in toks) > 28:     # a single monster token = chemical name
+    # A single monster token is usually a systematic chemical name — but the
+    # length guard must not eat legitimate long medical words, which are exactly
+    # what dictation butchers ("Pseudopseudohypoparathyroidism", 30 chars). The
+    # real chemical-name tells (brackets, 3+ digit locants) are caught by _BAD
+    # above, so this is only a backstop and can be generous.
+    if max(len(t) for t in toks) > 45:
         return False
     return True
 

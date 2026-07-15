@@ -49,10 +49,10 @@
       "file": "specialty/cardiology-3-of-3.csv",
       "part": 3,
       "of": 3,
-      "terms": 274
+      "terms": 275
      }
     ],
-    "terms": 2274
+    "terms": 2275
    },
    {
     "tier": "specialty",
@@ -87,10 +87,10 @@
       "file": "specialty/gastroenterology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 555
+      "terms": 556
      }
     ],
-    "terms": 1555
+    "terms": 1556
    },
    {
     "tier": "specialty",
@@ -150,10 +150,10 @@
       "file": "specialty/psychiatry-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 153
+      "terms": 154
      }
     ],
-    "terms": 1153
+    "terms": 1154
    },
    {
     "tier": "specialty",
@@ -244,10 +244,10 @@
       "file": "specialty/rheumatology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 633
+      "terms": 637
      }
     ],
-    "terms": 1633
+    "terms": 1637
    },
    {
     "tier": "specialty",
@@ -364,10 +364,10 @@
       "file": "specialty/orthopedics-3-of-3.csv",
       "part": 3,
       "of": 3,
-      "terms": 615
+      "terms": 617
      }
     ],
-    "terms": 2615
+    "terms": 2617
    },
    {
     "tier": "specialty",
@@ -695,10 +695,10 @@
       "file": "complete/diseases-conditions-24-of-24.csv",
       "part": 24,
       "of": 24,
-      "terms": 99
+      "terms": 108
      }
     ],
-    "terms": 23099
+    "terms": 23108
    },
    {
     "tier": "complete",
@@ -830,10 +830,10 @@
       "file": "complete/microbiology-5-of-5.csv",
       "part": 5,
       "of": 5,
-      "terms": 255
+      "terms": 256
      }
     ],
-    "terms": 4255
+    "terms": 4256
    },
    {
     "tier": "complete",

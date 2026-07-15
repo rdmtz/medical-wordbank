@@ -11345,6 +11345,7 @@ Chotzen Syndrome
 Pfeiffer Syndrome
 Type V Acrocephalosyndactyly
 Noack Syndrome
+Craniofacial-Skeletal-Dermatologic Dysplasia
 Apert Syndrome
 Acrocephalosyndactyly
 Syndactylic Oxycephaly
@@ -11874,6 +11875,7 @@ Charcot Disease
 Amyotrophic Lateral Sclerosis With Dementia
 Dementia With Amyotrophic Lateral Sclerosis
 Guam Disease
+Amyotrophic Lateral Sclerosis-Parkinsonism-Dementia Complex 1
 Anal Gland Neoplasm
 Circumanal Gland Neoplasm
 Perianal Gland Neoplasm
@@ -12911,7 +12913,7 @@ Beak
 Avian Bill
 Beckwith-Wiedemann Syndrome
 EMG Syndrome
-Exomphalos Macroglossia Gigantism Syndrome
+Exomphalos-Macroglossia-Gigantism Syndrome
 Wiedemann-Beckwith Syndrome
 Wiedemann Syndrome
 Bed Rest
@@ -20184,7 +20186,7 @@ Tuberomammillary Nucleus
 Lateral Tuberal Nuclei
 Lateral Tuberal Nucleus
 Hypothalamic Disease
-Hypothalamic Neurohypophyseal Disorders
+Hypothalamic-Neurohypophyseal Disorder
 Pituitary Diencephalic Syndrome
 Hypothalamic Dysfunction Syndrome
 Hypothalamic Dysinhibition Syndrome
@@ -20193,7 +20195,7 @@ Hypothalamic Pseudopuberty
 Froehlich's Syndrome
 Froehlichs Syndrome
 Froehlich Syndrome
-Hypothalamic Adenohypophyseal Disorders
+Hypothalamic-Adenohypophyseal Disorder
 Hypothalamic Tumor
 Hypothalamus Neoplasm
 Hypothalamic Neoplasm
@@ -20209,7 +20211,7 @@ Hypothalamo-Hypophyseal System
 Hypophyseal Portal System
 Hypothalamic Hypophyseal System
 Hypothalamic-Pituitary Unit
-Hypothalamo Pituitary Adrenal Axis
+Hypothalamo-Pituitary-Adrenal Axis
 Hypothalamus
 Preoptico-Hypothalamic Area
 Lamina Terminalis
@@ -21318,7 +21320,7 @@ HGPRT Deficiency
 Total HPRT Deficiency
 Complete HPRT Deficiency
 Choreoathetosis Self-Mutilation Hyperuricemia Syndrome
-Hypoxanthine Phosphoribosyl Transferase Deficiency Disease
+Hypoxanthine-Phosphoribosyl-Transferase Deficiency Disease
 Complete HGPRT Deficiency Disease
 Lesch-Nyhan Disease
 Hypoxanthine Guanine Phosphoribosyltransferase 1 Deficiency
@@ -21409,7 +21411,7 @@ Krabbes Disease
 Krabbe Disease
 Diffuse Globoid Body Sclerosis
 Galactosylceramidase Deficiency Disease
-Galactosylceramide beta Galactosidase Deficiency Disease
+Galactosylceramide-beta-Galactosidase Deficiency Disease
 Globoid Leukodystrophy
 Krabbe Leukodystrophy
 Krabbe's Leukodystrophy
@@ -22272,10 +22274,10 @@ Whitmore Disease
 Melkersson-Rosenthal Syndrome
 Melkerson-Rosenthal Syndrome
 Rosenthal-Melkerson Syndrome
-Miescher Melkersson Rosenthal Granulomatous Cheilitis
+Miescher-Melkersson-Rosenthal Granulomatous Cheilitis
 Melkersson Syndrome
 Rosenthal-Melkersson Syndrome
-Melkersson Rosenthal Miescher Syndrome
+Melkersson-Rosenthal-Miescher Syndrome
 Granulomatous Cheilitis
 Cheilitis Granulomatosa
 Melorheostosis
@@ -22875,9 +22877,11 @@ MPS IIIB
 MPS3B
 Mucopolysaccharidosis Type 3 B
 Mucopolysaccharidosis Type IIIB
+N-Acetyl-alpha-D-Glucosaminidase Deficiency
 NAGLU Deficiency
 Sanfilippo Syndrome B
 MPS III C
+Acetyl-CoA:alpha-Glucosaminide N-Acetyltransferase Deficiency
 MPS 3 C
 MPS IIIC
 MPS3C
@@ -22889,10 +22893,12 @@ MPS 3 D
 MPS IIID
 Mucopolysaccharidosis Type 3 D
 Mucopolysaccharidosis Type IIID
-N Acetylglucosamine 6 Sulfatase Deficiency
+N-Acetylglucosamine-6-Sulfatase Deficiency
+N-Acetylglucosamine-6-Sulfate Sulfatase Deficiency
 Sanfilippo Syndrome D
 Mucopolysaccharidosis IV
-Eccentro Osteochondrodysplasia
+Eccentro-Osteochondrodysplasia
+Eccentroosteochondrodysplasia
 Morquio Disease
 Morquio Syndrome
 Morquio's Disease
@@ -22920,6 +22926,7 @@ Mucopolysaccharidosis VI
 ARSB Deficiency
 Arylsulfatase B Deficiency
 Maroteaux-Lamy Syndrome
+N-Acetylgalactosamine-4-Sulfatase Deficiency
 Polydystrophic Dwarfism
 Mucopolysaccharidosis Type VI
 Mucopolysaccharidosis 6
@@ -23484,7 +23491,7 @@ Hereditary Nephritis
 Familial Nephritis
 Alport Syndrome
 Alport's Syndrome
-Hematuria Nephropathy Deafness Syndrome
+Hematuria-Nephropathy-Deafness Syndrome
 X-Linked Alport Syndrome
 Hemorrhagic Hereditary Nephritis
 Hematuric Hereditary Nephritis
@@ -24050,7 +24057,7 @@ Perineuronal Satellite Oligodendrocyte
 Oligodendroglioma
 Oligodendroblastoma
 Anaplastic Oligodendroglioma
-Mixed Oligodendroglioma Astrocytoma
+Mixed Oligodendroglioma-Astrocytoma
 Mixed Oligodendroglioma-Ependymoma
 Adult Oligodendroglioma
 Childhood Oligodendroglioma
@@ -25831,9 +25838,9 @@ Royers Syndrome
 Pre-Eclampsia
 Preeclampsia
 Pregnancy Toxemia
-Edema Proteinuria Hypertension Gestosis
-Hypertension Edema Proteinuria Gestosis
-Proteinuria Edema Hypertension Gestosis
+Edema-Proteinuria-Hypertension Gestosis
+Hypertension-Edema-Proteinuria Gestosis
+Proteinuria-Edema-Hypertension Gestosis
 EPH Complex
 EPH Toxemia
 EPH Gestosis
@@ -26075,8 +26082,9 @@ Lobopodia
 Reticulopodia
 Lamellipodia
 Cell Surface Microspike
-Pseudopseudo Hypoparathyroidism
-Pseudo Pseudohypoparathyroidism
+Pseudopseudohypoparathyroidism
+Pseudopseudo-Hypoparathyroidism
+Pseudo-Pseudohypoparathyroidism
 Pseudoraby
 Aujeszky Disease
 Aujeszky's Disease
@@ -27096,7 +27104,7 @@ Adult Sandhoff Disease
 Infantile Sandhoff Disease
 Juvenile Sandhoff Disease
 Total Hexosaminidase Deficiency
-beta Hexosaminidase beta Subunit Deficiency
+beta-Hexosaminidase-beta-Subunit Deficiency
 Saphenous Vein
 Sarcina
 Sarcoidosis
@@ -30197,7 +30205,7 @@ Pertussis
 Pertusses
 Animal Wing
 Aldrich Syndrome
-Eczema Thrombocytopenia Immunodeficiency Syndrome
+Eczema-Thrombocytopenia-Immunodeficiency Syndrome
 Imd2
 Immunodeficiency 2
 Wiskott Syndrome
@@ -31235,7 +31243,7 @@ OAT Deficiency
 OKT Deficiency
 Ornithine Keto Acid Aminotransferase Deficiency
 Ornithine Ketoacid Aminotransferase Deficiency
-Ornithine Delta Aminotransferase Deficiency
+Ornithine-Delta-Aminotransferase Deficiency
 Azospirillum brasilense
 Azospirillum brasiliense
 Roseomonas fauriae
@@ -31608,10 +31616,10 @@ SAIDS
 Simian Acquired Immune Deficiency Syndrome
 Simian Acquired Immuno-Deficiency Syndrome
 Simian AIDSs
-Gerstmann Straussler Scheinker Disease
+Gerstmann-Straussler-Scheinker Disease
 Gerstmann-Straussler Inherited Spongiform Encephalopathy
 Gerstmann-Straussler Syndrome
-Gerstmann Straussler Scheinker Syndrome
+Gerstmann-Straussler-Scheinker Syndrome
 Gerstmann-Straussler Disease
 Gastrointestinal Endoscopy
 Endoscopic Gastrointestinal Surgery
@@ -32339,6 +32347,7 @@ Alagille's Syndrome
 Alagilles Syndrome
 Cardiovertebral Syndrome
 Cholestasis with Peripheral Pulmonary Stenosis
+Hepatofacioneurocardiovertebral Syndrome
 Watson Alagille Syndrome
 Watson-Miller syndrome
 Alagille Syndrome 1
@@ -32514,7 +32523,7 @@ AIRE Deficiency
 APECED
 APS Type 1
 Autoimmune Polyendocrinopathy Syndrome Type 1
-Autoimmune Polyendocrinopathy Candidiasis Ectodermal Dystrophy
+Autoimmune Polyendocrinopathy-Candidiasis-Ectodermal Dystrophy
 Autoimmune Polyglandular Syndrome Type I
 Polyglandular Type II Autoimmune Syndrome
 Autoimmune Polyglandular Syndrome Type II
@@ -33506,6 +33515,7 @@ Wilms Tumor-Aniridia-Genitourinary Anomalies-MR Syndrome
 WAGR Complex
 WAGR Complices
 WAGR Contiguous Gene Syndrome
+Wilms Tumor-Aniridia-Gonadoblastoma-Mental Retardation Syndrome
 Cochlear Nucleus
 Cochlear Nuclei
 Microglia
@@ -33517,7 +33527,7 @@ Lipocyte
 Hypophosphatemia
 CREST Syndrome
 CRST Syndrome
-Calcinosis Raynaud Phenomenon Sclerodactyly Telangiectasia
+Calcinosis-Raynaud Phenomenon-Sclerodactyly-Telangiectasia
 Oral Lichen Planus
 Cryotherapy
 Cold Therapy
@@ -36867,7 +36877,7 @@ Pelizaeus-Merzbacher Disease
 Pelizaeus-Merzbacher Brain Sclerosis
 Brain Pelizaeus-Merzbacher Sclerosis
 Adult Pelizaeus-Merzbacher Disease
-Cockayne Pelizaeus Merzbacher Disease
+Cockayne-Pelizaeus-Merzbacher Disease
 Classic Pelizaeus-Merzbacher Disease
 Atypical Pelizaeus-Merzbacher Disease
 Transitional Pelizaeus-Merzbacher Disease
@@ -39565,6 +39575,7 @@ Deuterium Exchange Measurement
 Hydrogen-Deuterium Exchange Measurement
 Thiotrichaceae
 Bacteroidetes
+Cytophaga-Flavobacteria-Bacteroides Group Bacteria
 CFB Group Bacteria
 Cytophagales
 Cytophagaceae
@@ -41052,7 +41063,7 @@ Enamovirus
 Corticotroph
 Pituitary ACTH-Secreting Cell
 Pituitary ACTH-Producing Cell
-Pituitary Adrenocorticotropin Secreting Cells
+Pituitary Adrenocorticotropin-Secreting Cell
 Gonadotroph
 FSH Cell
 FSH-Producing Cell
@@ -41522,7 +41533,7 @@ Jadassohn Sebaceous Nevus
 Organoid Nevus Phakomatosis
 Feuerstein-Mims Syndrome
 Schimmelpenning Syndrome
-Schimmelpenning Feuerstein Mims Syndrome
+Schimmelpenning-Feuerstein-Mims Syndrome
 Verrucous Nevus
 Inflammatory Linear Verrucose Epidermal Nevus
 Inflammatory Linear Verrucous Epidermal Naevus
@@ -41817,8 +41828,8 @@ Extranodal NK-T-Cell Lymphoma
 B-Cell Prolymphocytic Leukemia
 Juvenile Chronic Myelogenous Leukemia
 Juvenile Myelomonocytic Leukemia
-Myelodysplastic Myeloproliferative Diseases
-Myeloproliferative Myelodisplastic Diseases
+Myelodysplastic-Myeloproliferative Disease
+Myeloproliferative-Myelodisplastic Disease
 Philadelphia-Negative Myeloid Leukemia
 Ph1-Negative Myelogenous Leukemia
 Ph1-Negative Myeloid Leukemia
@@ -42729,7 +42740,7 @@ Familial Cold Autoinflammatory Syndrome
 Familial Cold-Induced Autoinflammatory Syndrome
 Familial Cold Urticaria
 Muckle-Wells Syndrome
-Urticaria Deafness Amyloidosis Syndrome
+Urticaria-Deafness-Amyloidosis Syndrome
 UDA Syndrome
 NOMID
 Infantile Onset Multisystem Inflammatory Disease
@@ -42954,6 +42965,7 @@ Marchesani Syndrome
 Marchesani-Weill Syndrome
 Spherophakia Brachymorphia Syndrome
 GEMSS
+Glaucoma-Lens Ectopia-Microspherophakia-Stiffness-Shortness Syndrome
 Ideal Body Weight
 Ideal Body Mass
 Normal Body Weight
@@ -43151,7 +43163,8 @@ Ubiquitin-Positive Frontotemporal Dementia
 Wilhelmsen-Lynch Disease
 Disinhibition Dementia Parkinsonism Amyotrophy Complex
 Frontotemporal Dementia with Parkinsonism-17
-Disinhibition Dementia Parkinsonism Amytrophy Complex
+Disinhibition-Dementia-Parkinsonism-Amytrophy Complex
+Disinhibition-Dementia-Parkinsonism-Amytrophy Complices
 Familial Pick's Disease
 Familial Pick Disease
 Familial Picks Disease
@@ -48940,8 +48953,8 @@ Human Papillomavirus
 HPV Human Papillomavirus
 Myotendinous Junction
 Musculotendinous Junction
-Hypothalamic Pituitary Gonadal Axis
-Hypothalamic Pituitary Gonadal Endocrine Axis
+Hypothalamic-Pituitary-Gonadal Axis
+Hypothalamic-Pituitary-Gonadal Endocrine Axis
 HPG Axis
 Local Field Potential Measurement
 Intracerebral LFP Measurement
@@ -49473,6 +49486,8 @@ Pretreatment Expectation
 Post-Treatment Expectation
 OEIS Complex
 Omphalocele Exstrophy Imperforate Anus
+Omphalocele-Exstrophy-Imperforate Anus-Spinal Defects
+Omphalocele-Exstrophy-Imperforate Anus-Spinal Defects Complex
 Atrophic Maxilla
 Atrophic Edentulous Maxilla
 Maxillary Atrophy

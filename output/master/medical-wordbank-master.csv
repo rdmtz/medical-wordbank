@@ -11346,6 +11346,7 @@ Chotzen Syndrome,chotzen syndrome,,diseases,Orthopedics|Pediatrics,50,,,synonym,
 Pfeiffer Syndrome,pfeiffer syndrome,,diseases,Orthopedics|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C05.116.099.370.894.232.015,2026,Public Domain (US NLM),auto,2026
 Type V Acrocephalosyndactyly,type v acrocephalosyndactyly,,diseases,Orthopedics|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C05.116.099.370.894.232.015,2026,Public Domain (US NLM),auto,2026
 Noack Syndrome,noack syndrome,,diseases,Orthopedics|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C05.116.099.370.894.232.015,2026,Public Domain (US NLM),auto,2026
+Craniofacial-Skeletal-Dermatologic Dysplasia,craniofacial skeletal dermatologic dysplasia,,diseases,Orthopedics|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C05.116.099.370.894.232.015,2026,Public Domain (US NLM),auto,2026
 Apert Syndrome,apert syndrome,,diseases,Orthopedics|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C05.116.099.370.894.232.015,2026,Public Domain (US NLM),auto,2026
 Acrocephalosyndactyly,acrocephalosyndactyly,,diseases,Orthopedics|Pediatrics,50,,,synonym,false,false,false,,,MeSH,C05.116.099.370.894.232.015,2026,Public Domain (US NLM),auto,2026
 Syndactylic Oxycephaly,syndactylic oxycephaly,,diseases,Orthopedics|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C05.116.099.370.894.232.015,2026,Public Domain (US NLM),auto,2026
@@ -11875,6 +11876,7 @@ Charcot Disease,charcot disease,,eponyms,Neurology|Endocrinology,50,,,synonym,fa
 Amyotrophic Lateral Sclerosis With Dementia,amyotrophic lateral sclerosis with dementia,,diseases,Neurology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.854.139,2026,Public Domain (US NLM),auto,2026
 Dementia With Amyotrophic Lateral Sclerosis,dementia with amyotrophic lateral sclerosis,,diseases,Neurology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.854.139,2026,Public Domain (US NLM),auto,2026
 Guam Disease,guam disease,,diseases,Neurology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.854.139,2026,Public Domain (US NLM),auto,2026
+Amyotrophic Lateral Sclerosis-Parkinsonism-Dementia Complex 1,amyotrophic lateral sclerosis parkinsonism dementia complex 1,,diseases,Neurology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.854.139,2026,Public Domain (US NLM),auto,2026
 Anal Gland Neoplasm,anal gland neoplasm,,diseases,Hematology & Oncology|Gastroenterology,50,,,synonym,false,false,true,,,MeSH,C04.588.083,2026,Public Domain (US NLM),auto,2026
 Circumanal Gland Neoplasm,circumanal gland neoplasm,,diseases,Hematology & Oncology|Gastroenterology,50,,,synonym,false,false,true,,,MeSH,C04.588.083,2026,Public Domain (US NLM),auto,2026
 Perianal Gland Neoplasm,perianal gland neoplasm,,diseases,Hematology & Oncology|Gastroenterology,50,,,synonym,false,false,true,,,MeSH,C04.588.083,2026,Public Domain (US NLM),auto,2026
@@ -12912,7 +12914,7 @@ Beak,beak,,anatomy,,80,,,preferred,false,false,false,,,MeSH,A13.114,2026,Public 
 Avian Bill,avian bill,,anatomy,,50,,,synonym,false,false,true,,,MeSH,A13.114,2026,Public Domain (US NLM),auto,2026
 Beckwith-Wiedemann Syndrome,beckwith wiedemann syndrome,,diseases,Pediatrics,80,,,preferred,false,false,true,,,MeSH,C16.131.077.133,2026,Public Domain (US NLM),auto,2026
 EMG Syndrome,emg syndrome,,diseases,Pediatrics,50,,,synonym,false,false,true,,,MeSH,C16.131.077.133,2026,Public Domain (US NLM),auto,2026
-Exomphalos Macroglossia Gigantism Syndrome,exomphalos macroglossia gigantism syndrome,,diseases,Pediatrics,50,,,synonym,false,false,true,,,MeSH,C16.131.077.133,2026,Public Domain (US NLM),auto,2026
+Exomphalos-Macroglossia-Gigantism Syndrome,exomphalos macroglossia gigantism syndrome,,diseases,Pediatrics,50,,,synonym,false,false,true,,,MeSH,C16.131.077.133,2026,Public Domain (US NLM),auto,2026
 Wiedemann-Beckwith Syndrome,wiedemann beckwith syndrome,,diseases,Pediatrics,50,,,synonym,false,false,true,,,MeSH,C16.131.077.133,2026,Public Domain (US NLM),auto,2026
 Wiedemann Syndrome,wiedemann syndrome,,diseases,Pediatrics,50,,,synonym,false,false,true,,,MeSH,C16.131.077.133,2026,Public Domain (US NLM),auto,2026
 Bed Rest,bed rest,,procedures,,80,,,preferred,false,false,true,,,MeSH,E02.075,2026,Public Domain (US NLM),auto,2026
@@ -20185,7 +20187,7 @@ Tuberomammillary Nucleus,tuberomammillary nucleus,,anatomy,Neurology,50,,,synony
 Lateral Tuberal Nuclei,lateral tuberal nuclei,,anatomy,Neurology,50,,,synonym,false,false,true,,,MeSH,A08.186.211.180.497.300,2026,Public Domain (US NLM),auto,2026
 Lateral Tuberal Nucleus,lateral tuberal nucleus,,anatomy,Neurology,50,,,synonym,false,false,true,,,MeSH,A08.186.211.180.497.300,2026,Public Domain (US NLM),auto,2026
 Hypothalamic Disease,hypothalamic disease,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
-Hypothalamic Neurohypophyseal Disorders,hypothalamic neurohypophyseal disorders,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
+Hypothalamic-Neurohypophyseal Disorder,hypothalamic neurohypophyseal disorder,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
 Pituitary Diencephalic Syndrome,pituitary diencephalic syndrome,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
 Hypothalamic Dysfunction Syndrome,hypothalamic dysfunction syndrome,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
 Hypothalamic Dysinhibition Syndrome,hypothalamic dysinhibition syndrome,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
@@ -20194,7 +20196,7 @@ Hypothalamic Pseudopuberty,hypothalamic pseudopuberty,,diseases,Neurology,50,,,s
 Froehlich's Syndrome,froehlich's syndrome,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
 Froehlichs Syndrome,froehlichs syndrome,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
 Froehlich Syndrome,froehlich syndrome,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
-Hypothalamic Adenohypophyseal Disorders,hypothalamic adenohypophyseal disorders,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
+Hypothalamic-Adenohypophyseal Disorder,hypothalamic adenohypophyseal disorder,,diseases,Neurology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.617,2026,Public Domain (US NLM),auto,2026
 Hypothalamic Tumor,hypothalamic tumor,,diseases,Hematology & Oncology|Neurology,50,,,synonym,false,false,true,,,MeSH,C04.588.614.250.195.885.500,2026,Public Domain (US NLM),auto,2026
 Hypothalamus Neoplasm,hypothalamus neoplasm,,diseases,Hematology & Oncology|Neurology,50,,,synonym,false,false,true,,,MeSH,C04.588.614.250.195.885.500,2026,Public Domain (US NLM),auto,2026
 Hypothalamic Neoplasm,hypothalamic neoplasm,,diseases,Hematology & Oncology|Neurology,50,,,synonym,false,false,true,,,MeSH,C04.588.614.250.195.885.500,2026,Public Domain (US NLM),auto,2026
@@ -20210,7 +20212,7 @@ Hypothalamo-Hypophyseal System,hypothalamo hypophyseal system,,anatomy,Endocrino
 Hypophyseal Portal System,hypophyseal portal system,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.688.357,2026,Public Domain (US NLM),auto,2026
 Hypothalamic Hypophyseal System,hypothalamic hypophyseal system,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.688.357,2026,Public Domain (US NLM),auto,2026
 Hypothalamic-Pituitary Unit,hypothalamic pituitary unit,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.688.357,2026,Public Domain (US NLM),auto,2026
-Hypothalamo Pituitary Adrenal Axis,hypothalamo pituitary adrenal axis,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.688.357,2026,Public Domain (US NLM),auto,2026
+Hypothalamo-Pituitary-Adrenal Axis,hypothalamo pituitary adrenal axis,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.688.357,2026,Public Domain (US NLM),auto,2026
 Hypothalamus,hypothalamus,,anatomy,Neurology,80,,,preferred,false,false,false,,,MeSH,A08.186.211.180.497,2026,Public Domain (US NLM),auto,2026
 Preoptico-Hypothalamic Area,preoptico hypothalamic area,,anatomy,Neurology,50,,,synonym,false,false,true,,,MeSH,A08.186.211.180.497,2026,Public Domain (US NLM),auto,2026
 Lamina Terminalis,lamina terminalis,,anatomy,Neurology,50,,,synonym,false,false,true,,,MeSH,A08.186.211.180.497,2026,Public Domain (US NLM),auto,2026
@@ -21319,7 +21321,7 @@ HGPRT Deficiency,hgprt deficiency,,diseases,Neurology|Pediatrics|Endocrinology,5
 Total HPRT Deficiency,total hprt deficiency,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.425,2026,Public Domain (US NLM),auto,2026
 Complete HPRT Deficiency,complete hprt deficiency,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.425,2026,Public Domain (US NLM),auto,2026
 Choreoathetosis Self-Mutilation Hyperuricemia Syndrome,choreoathetosis self mutilation hyperuricemia syndrome,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.425,2026,Public Domain (US NLM),auto,2026
-Hypoxanthine Phosphoribosyl Transferase Deficiency Disease,hypoxanthine phosphoribosyl transferase deficiency disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.425,2026,Public Domain (US NLM),auto,2026
+Hypoxanthine-Phosphoribosyl-Transferase Deficiency Disease,hypoxanthine phosphoribosyl transferase deficiency disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.425,2026,Public Domain (US NLM),auto,2026
 Complete HGPRT Deficiency Disease,complete hgprt deficiency disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.425,2026,Public Domain (US NLM),auto,2026
 Lesch-Nyhan Disease,lesch nyhan disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.425,2026,Public Domain (US NLM),auto,2026
 Hypoxanthine Guanine Phosphoribosyltransferase 1 Deficiency,hypoxanthine guanine phosphoribosyltransferase 1 deficiency,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.425,2026,Public Domain (US NLM),auto,2026
@@ -21410,7 +21412,7 @@ Krabbes Disease,krabbes disease,,diseases,Neurology|Pediatrics|Endocrinology,50,
 Krabbe Disease,krabbe disease,,diseases,Neurology|Pediatrics|Endocrinology,60,,,synonym,false,false,true,,,MeSH|ICD-10-CM,C10.228.140.163.100.362.500,2026,Public Domain (US NLM),auto,2026
 Diffuse Globoid Body Sclerosis,diffuse globoid body sclerosis,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.500,2026,Public Domain (US NLM),auto,2026
 Galactosylceramidase Deficiency Disease,galactosylceramidase deficiency disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.500,2026,Public Domain (US NLM),auto,2026
-Galactosylceramide beta Galactosidase Deficiency Disease,galactosylceramide beta galactosidase deficiency disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.500,2026,Public Domain (US NLM),auto,2026
+Galactosylceramide-beta-Galactosidase Deficiency Disease,galactosylceramide beta galactosidase deficiency disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.500,2026,Public Domain (US NLM),auto,2026
 Globoid Leukodystrophy,globoid leukodystrophy,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.500,2026,Public Domain (US NLM),auto,2026
 Krabbe Leukodystrophy,krabbe leukodystrophy,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.500,2026,Public Domain (US NLM),auto,2026
 Krabbe's Leukodystrophy,krabbe's leukodystrophy,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.500,2026,Public Domain (US NLM),auto,2026
@@ -22273,10 +22275,10 @@ Whitmore Disease,whitmore disease,,diseases,Infectious Disease,50,,,synonym,fals
 Melkersson-Rosenthal Syndrome,melkersson rosenthal syndrome,,diseases,ENT|Neurology,80,,,preferred,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
 Melkerson-Rosenthal Syndrome,melkerson rosenthal syndrome,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
 Rosenthal-Melkerson Syndrome,rosenthal melkerson syndrome,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
-Miescher Melkersson Rosenthal Granulomatous Cheilitis,miescher melkersson rosenthal granulomatous cheilitis,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
+Miescher-Melkersson-Rosenthal Granulomatous Cheilitis,miescher melkersson rosenthal granulomatous cheilitis,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
 Melkersson Syndrome,melkersson syndrome,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
 Rosenthal-Melkersson Syndrome,rosenthal melkersson syndrome,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
-Melkersson Rosenthal Miescher Syndrome,melkersson rosenthal miescher syndrome,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
+Melkersson-Rosenthal-Miescher Syndrome,melkersson rosenthal miescher syndrome,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
 Granulomatous Cheilitis,granulomatous cheilitis,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
 Cheilitis Granulomatosa,cheilitis granulomatosa,,diseases,ENT|Neurology,50,,,synonym,false,false,true,,,MeSH,C07.465.299.800,2026,Public Domain (US NLM),auto,2026
 Melorheostosis,melorheostosis,,diseases,Orthopedics,80,,,preferred,false,false,false,,,MeSH,C05.116.099.708.702.593,2026,Public Domain (US NLM),auto,2026
@@ -22876,9 +22878,11 @@ MPS IIIB,mps iiib,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,f
 MPS3B,mps3b,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,false,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 Mucopolysaccharidosis Type 3 B,mucopolysaccharidosis type 3 b,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 Mucopolysaccharidosis Type IIIB,mucopolysaccharidosis type iiib,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
+N-Acetyl-alpha-D-Glucosaminidase Deficiency,n acetyl alpha d glucosaminidase deficiency,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 NAGLU Deficiency,naglu deficiency,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 Sanfilippo Syndrome B,sanfilippo syndrome b,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 MPS III C,mps iii c,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
+Acetyl-CoA:alpha-Glucosaminide N-Acetyltransferase Deficiency,acetyl coa:alpha glucosaminide n acetyltransferase deficiency,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 MPS 3 C,mps 3 c,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 MPS IIIC,mps iiic,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 MPS3C,mps3c,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,false,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
@@ -22890,10 +22894,12 @@ MPS 3 D,mps 3 d,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,fal
 MPS IIID,mps iiid,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 Mucopolysaccharidosis Type 3 D,mucopolysaccharidosis type 3 d,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 Mucopolysaccharidosis Type IIID,mucopolysaccharidosis type iiid,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
-N Acetylglucosamine 6 Sulfatase Deficiency,n acetylglucosamine 6 sulfatase deficiency,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
+N-Acetylglucosamine-6-Sulfatase Deficiency,n acetylglucosamine 6 sulfatase deficiency,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
+N-Acetylglucosamine-6-Sulfate Sulfatase Deficiency,n acetylglucosamine 6 sulfate sulfatase deficiency,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 Sanfilippo Syndrome D,sanfilippo syndrome d,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.650,2026,Public Domain (US NLM),auto,2026
 Mucopolysaccharidosis IV,mucopolysaccharidosis iv,,diseases,Pediatrics|Rheumatology|Endocrinology,80,,,preferred,false,false,true,,,MeSH,C16.320.565.202.715.655,2026,Public Domain (US NLM),auto,2026
-Eccentro Osteochondrodysplasia,eccentro osteochondrodysplasia,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.655,2026,Public Domain (US NLM),auto,2026
+Eccentro-Osteochondrodysplasia,eccentro osteochondrodysplasia,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,false,,,MeSH,C16.320.565.202.715.655,2026,Public Domain (US NLM),auto,2026
+Eccentroosteochondrodysplasia,eccentroosteochondrodysplasia,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,false,,,MeSH,C16.320.565.202.715.655,2026,Public Domain (US NLM),auto,2026
 Morquio Disease,morquio disease,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.655,2026,Public Domain (US NLM),auto,2026
 Morquio Syndrome,morquio syndrome,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.655,2026,Public Domain (US NLM),auto,2026
 Morquio's Disease,morquio's disease,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.655,2026,Public Domain (US NLM),auto,2026
@@ -22921,6 +22927,7 @@ Mucopolysaccharidosis VI,mucopolysaccharidosis vi,,diseases,Pediatrics|Rheumatol
 ARSB Deficiency,arsb deficiency,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.670,2026,Public Domain (US NLM),auto,2026
 Arylsulfatase B Deficiency,arylsulfatase b deficiency,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.670,2026,Public Domain (US NLM),auto,2026
 Maroteaux-Lamy Syndrome,maroteaux lamy syndrome,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.670,2026,Public Domain (US NLM),auto,2026
+N-Acetylgalactosamine-4-Sulfatase Deficiency,n acetylgalactosamine 4 sulfatase deficiency,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.670,2026,Public Domain (US NLM),auto,2026
 Polydystrophic Dwarfism,polydystrophic dwarfism,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.670,2026,Public Domain (US NLM),auto,2026
 Mucopolysaccharidosis Type VI,mucopolysaccharidosis type vi,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.670,2026,Public Domain (US NLM),auto,2026
 Mucopolysaccharidosis 6,mucopolysaccharidosis 6,,diseases,Pediatrics|Rheumatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C16.320.565.202.715.670,2026,Public Domain (US NLM),auto,2026
@@ -23485,7 +23492,7 @@ Hereditary Nephritis,hereditary nephritis,,diseases,Nephrology & Urology|Pediatr
 Familial Nephritis,familial nephritis,,diseases,Nephrology & Urology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C12.050.351.875.742,2026,Public Domain (US NLM),auto,2026
 Alport Syndrome,alport syndrome,,eponyms,Nephrology & Urology|Pediatrics|Rheumatology,60,,,synonym,false,false,true,,,MeSH|ICD-10-CM,C12.050.351.875.742,2026,Public Domain (US NLM),auto,2026
 Alport's Syndrome,alport's syndrome,,eponyms,Nephrology & Urology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C12.050.351.875.742,2026,Public Domain (US NLM),auto,2026
-Hematuria Nephropathy Deafness Syndrome,hematuria nephropathy deafness syndrome,,diseases,Nephrology & Urology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C12.050.351.875.742,2026,Public Domain (US NLM),auto,2026
+Hematuria-Nephropathy-Deafness Syndrome,hematuria nephropathy deafness syndrome,,diseases,Nephrology & Urology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C12.050.351.875.742,2026,Public Domain (US NLM),auto,2026
 X-Linked Alport Syndrome,x linked alport syndrome,,eponyms,Nephrology & Urology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C12.050.351.875.742,2026,Public Domain (US NLM),auto,2026
 Hemorrhagic Hereditary Nephritis,hemorrhagic hereditary nephritis,,diseases,Nephrology & Urology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C12.050.351.875.742,2026,Public Domain (US NLM),auto,2026
 Hematuric Hereditary Nephritis,hematuric hereditary nephritis,,diseases,Nephrology & Urology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C12.050.351.875.742,2026,Public Domain (US NLM),auto,2026
@@ -24051,7 +24058,7 @@ Perineuronal Satellite Oligodendrocyte,perineuronal satellite oligodendrocyte,,a
 Oligodendroglioma,oligodendroglioma,,diseases,Hematology & Oncology,80,,,preferred,false,false,false,,,MeSH,C04.557.465.625.600.380.590,2026,Public Domain (US NLM),auto,2026
 Oligodendroblastoma,oligodendroblastoma,,diseases,Hematology & Oncology,50,,,synonym,false,false,false,,,MeSH,C04.557.465.625.600.380.590,2026,Public Domain (US NLM),auto,2026
 Anaplastic Oligodendroglioma,anaplastic oligodendroglioma,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.465.625.600.380.590,2026,Public Domain (US NLM),auto,2026
-Mixed Oligodendroglioma Astrocytoma,mixed oligodendroglioma astrocytoma,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.465.625.600.380.590,2026,Public Domain (US NLM),auto,2026
+Mixed Oligodendroglioma-Astrocytoma,mixed oligodendroglioma astrocytoma,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.465.625.600.380.590,2026,Public Domain (US NLM),auto,2026
 Mixed Oligodendroglioma-Ependymoma,mixed oligodendroglioma ependymoma,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.465.625.600.380.590,2026,Public Domain (US NLM),auto,2026
 Adult Oligodendroglioma,adult oligodendroglioma,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.465.625.600.380.590,2026,Public Domain (US NLM),auto,2026
 Childhood Oligodendroglioma,childhood oligodendroglioma,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.465.625.600.380.590,2026,Public Domain (US NLM),auto,2026
@@ -25832,9 +25839,9 @@ Royers Syndrome,royers syndrome,,diseases,Neurology|Pediatrics|Endocrinology,50,
 Pre-Eclampsia,pre eclampsia,,diseases,OB/GYN,80,,,preferred,false,false,false,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
 Preeclampsia,preeclampsia,,diseases,OB/GYN,50,,,synonym,false,false,false,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
 Pregnancy Toxemia,pregnancy toxemia,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
-Edema Proteinuria Hypertension Gestosis,edema proteinuria hypertension gestosis,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
-Hypertension Edema Proteinuria Gestosis,hypertension edema proteinuria gestosis,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
-Proteinuria Edema Hypertension Gestosis,proteinuria edema hypertension gestosis,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
+Edema-Proteinuria-Hypertension Gestosis,edema proteinuria hypertension gestosis,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
+Hypertension-Edema-Proteinuria Gestosis,hypertension edema proteinuria gestosis,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
+Proteinuria-Edema-Hypertension Gestosis,proteinuria edema hypertension gestosis,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
 EPH Complex,eph complex,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
 EPH Toxemia,eph toxemia,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
 EPH Gestosis,eph gestosis,,diseases,OB/GYN,50,,,synonym,false,false,true,,,MeSH,C12.050.703.395.249,2026,Public Domain (US NLM),auto,2026
@@ -26076,8 +26083,9 @@ Lobopodia,lobopodia,,anatomy,,50,,,synonym,false,false,false,,,MeSH,A11.284.180.
 Reticulopodia,reticulopodia,,anatomy,,50,,,synonym,false,false,false,,,MeSH,A11.284.180.700,2026,Public Domain (US NLM),auto,2026
 Lamellipodia,lamellipodia,,anatomy,,50,,,synonym,false,false,false,,,MeSH,A11.284.180.700,2026,Public Domain (US NLM),auto,2026
 Cell Surface Microspike,cell surface microspike,,anatomy,,50,,,synonym,false,false,true,,,MeSH,A11.284.180.700,2026,Public Domain (US NLM),auto,2026
-Pseudopseudo Hypoparathyroidism,pseudopseudo hypoparathyroidism,,diseases,Orthopedics|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C05.116.198.709.628,2026,Public Domain (US NLM),auto,2026
-Pseudo Pseudohypoparathyroidism,pseudo pseudohypoparathyroidism,,diseases,Orthopedics|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C05.116.198.709.628,2026,Public Domain (US NLM),auto,2026
+Pseudopseudohypoparathyroidism,pseudopseudohypoparathyroidism,,diseases,Orthopedics|Pediatrics|Endocrinology,80,,,preferred,false,false,false,,,MeSH,C05.116.198.709.628,2026,Public Domain (US NLM),auto,2026
+Pseudopseudo-Hypoparathyroidism,pseudopseudo hypoparathyroidism,,diseases,Orthopedics|Pediatrics|Endocrinology,50,,,synonym,false,false,false,,,MeSH,C05.116.198.709.628,2026,Public Domain (US NLM),auto,2026
+Pseudo-Pseudohypoparathyroidism,pseudo pseudohypoparathyroidism,,diseases,Orthopedics|Pediatrics|Endocrinology,50,,,synonym,false,false,false,,,MeSH,C05.116.198.709.628,2026,Public Domain (US NLM),auto,2026
 Pseudoraby,pseudoraby,,diseases,Infectious Disease|Neurology,80,,,preferred,false,false,false,,,MeSH,C01.207.245.710,2026,Public Domain (US NLM),auto,2026
 Aujeszky Disease,aujeszky disease,,diseases,Infectious Disease|Neurology,50,,,synonym,false,false,true,,,MeSH,C01.207.245.710,2026,Public Domain (US NLM),auto,2026
 Aujeszky's Disease,aujeszky's disease,,diseases,Infectious Disease|Neurology,50,,,synonym,false,false,true,,,MeSH,C01.207.245.710,2026,Public Domain (US NLM),auto,2026
@@ -27097,7 +27105,7 @@ Adult Sandhoff Disease,adult sandhoff disease,,diseases,Neurology|Pediatrics|End
 Infantile Sandhoff Disease,infantile sandhoff disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.435.825.300.300.249,2026,Public Domain (US NLM),auto,2026
 Juvenile Sandhoff Disease,juvenile sandhoff disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.435.825.300.300.249,2026,Public Domain (US NLM),auto,2026
 Total Hexosaminidase Deficiency,total hexosaminidase deficiency,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.435.825.300.300.249,2026,Public Domain (US NLM),auto,2026
-beta Hexosaminidase beta Subunit Deficiency,beta hexosaminidase beta subunit deficiency,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.435.825.300.300.249,2026,Public Domain (US NLM),auto,2026
+beta-Hexosaminidase-beta-Subunit Deficiency,beta hexosaminidase beta subunit deficiency,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.435.825.300.300.249,2026,Public Domain (US NLM),auto,2026
 Saphenous Vein,saphenous vein,,anatomy,Cardiology,80,,,preferred,false,false,true,,,MeSH,A07.015.908.819,2026,Public Domain (US NLM),auto,2026
 Sarcina,sarcina,,microbiology,Infectious Disease,80,,,preferred,false,false,false,,,MeSH,B03.353.625.375.750,2026,Public Domain (US NLM),auto,2026
 Sarcoidosis,sarcoidosis,,diseases,Hematology & Oncology|Rheumatology,80,,,preferred,false,false,false,,,MeSH|ICD-10-CM,C15.604.515.827,2026,Public Domain (US NLM),auto,2026
@@ -30198,7 +30206,7 @@ Pertussis,pertussis,,diseases,Infectious Disease|Pulmonology,55,,,synonym,false,
 Pertusses,pertusses,,diseases,Infectious Disease|Pulmonology,50,,,synonym,false,false,false,,,MeSH,C01.150.252.400.143.500,2026,Public Domain (US NLM),auto,2026
 Animal Wing,animal wing,,anatomy,,50,,,synonym,false,false,true,,,MeSH,A13.395.823,2026,Public Domain (US NLM),auto,2026
 Aldrich Syndrome,aldrich syndrome,,diseases,Hematology & Oncology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C15.378.100.100.970,2026,Public Domain (US NLM),auto,2026
-Eczema Thrombocytopenia Immunodeficiency Syndrome,eczema thrombocytopenia immunodeficiency syndrome,,diseases,Hematology & Oncology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C15.378.100.100.970,2026,Public Domain (US NLM),auto,2026
+Eczema-Thrombocytopenia-Immunodeficiency Syndrome,eczema thrombocytopenia immunodeficiency syndrome,,diseases,Hematology & Oncology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C15.378.100.100.970,2026,Public Domain (US NLM),auto,2026
 Imd2,imd2,,diseases,Hematology & Oncology|Pediatrics|Rheumatology,50,,,synonym,false,false,false,,,MeSH,C15.378.100.100.970,2026,Public Domain (US NLM),auto,2026
 Immunodeficiency 2,immunodeficiency 2,,diseases,Hematology & Oncology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C15.378.100.100.970,2026,Public Domain (US NLM),auto,2026
 Wiskott Syndrome,wiskott syndrome,,diseases,Hematology & Oncology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C15.378.100.100.970,2026,Public Domain (US NLM),auto,2026
@@ -31236,7 +31244,7 @@ OAT Deficiency,oat deficiency,,diseases,Ophthalmology|Pediatrics,50,,,synonym,fa
 OKT Deficiency,okt deficiency,,diseases,Ophthalmology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C11.270.468,2026,Public Domain (US NLM),auto,2026
 Ornithine Keto Acid Aminotransferase Deficiency,ornithine keto acid aminotransferase deficiency,,diseases,Ophthalmology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C11.270.468,2026,Public Domain (US NLM),auto,2026
 Ornithine Ketoacid Aminotransferase Deficiency,ornithine ketoacid aminotransferase deficiency,,diseases,Ophthalmology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C11.270.468,2026,Public Domain (US NLM),auto,2026
-Ornithine Delta Aminotransferase Deficiency,ornithine delta aminotransferase deficiency,,diseases,Ophthalmology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C11.270.468,2026,Public Domain (US NLM),auto,2026
+Ornithine-Delta-Aminotransferase Deficiency,ornithine delta aminotransferase deficiency,,diseases,Ophthalmology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C11.270.468,2026,Public Domain (US NLM),auto,2026
 Azospirillum brasilense,azospirillum brasilense,,microbiology,Infectious Disease,80,,,preferred,false,false,true,,,MeSH,B03.440.400.425.708.100.020,2026,Public Domain (US NLM),auto,2026
 Azospirillum brasiliense,azospirillum brasiliense,,microbiology,Infectious Disease,50,,,synonym,false,false,true,,,MeSH,B03.440.400.425.708.100.020,2026,Public Domain (US NLM),auto,2026
 Roseomonas fauriae,roseomonas fauriae,,microbiology,Infectious Disease,50,,,synonym,false,false,true,,,MeSH,B03.440.400.425.708.100.020,2026,Public Domain (US NLM),auto,2026
@@ -31609,10 +31617,10 @@ SAIDS,saids,,diseases,Infectious Disease,50,,,synonym,false,false,false,,,MeSH,C
 Simian Acquired Immune Deficiency Syndrome,simian acquired immune deficiency syndrome,,diseases,Infectious Disease,50,,,synonym,false,false,true,,,MeSH,C01.925.782.815.616.850,2026,Public Domain (US NLM),auto,2026
 Simian Acquired Immuno-Deficiency Syndrome,simian acquired immuno deficiency syndrome,,diseases,Infectious Disease,50,,,synonym,false,false,true,,,MeSH,C01.925.782.815.616.850,2026,Public Domain (US NLM),auto,2026
 Simian AIDSs,simian aidss,,diseases,Infectious Disease,50,,,synonym,false,false,true,,,MeSH,C01.925.782.815.616.850,2026,Public Domain (US NLM),auto,2026
-Gerstmann Straussler Scheinker Disease,gerstmann straussler scheinker disease,,diseases,Infectious Disease|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C01.207.800.350,2026,Public Domain (US NLM),auto,2026
+Gerstmann-Straussler-Scheinker Disease,gerstmann straussler scheinker disease,,diseases,Infectious Disease|Neurology|Pediatrics,80,,,preferred,false,false,true,,,MeSH,C01.207.800.350,2026,Public Domain (US NLM),auto,2026
 Gerstmann-Straussler Inherited Spongiform Encephalopathy,gerstmann straussler inherited spongiform encephalopathy,,diseases,Infectious Disease|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C01.207.800.350,2026,Public Domain (US NLM),auto,2026
 Gerstmann-Straussler Syndrome,gerstmann straussler syndrome,,diseases,Infectious Disease|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C01.207.800.350,2026,Public Domain (US NLM),auto,2026
-Gerstmann Straussler Scheinker Syndrome,gerstmann straussler scheinker syndrome,,diseases,Infectious Disease|Neurology|Pediatrics,60,,,synonym,false,false,true,,,MeSH|ICD-10-CM,C01.207.800.350,2026,Public Domain (US NLM),auto,2026
+Gerstmann-Straussler-Scheinker Syndrome,gerstmann straussler scheinker syndrome,,diseases,Infectious Disease|Neurology|Pediatrics,60,,,synonym,false,false,true,,,MeSH|ICD-10-CM,C01.207.800.350,2026,Public Domain (US NLM),auto,2026
 Gerstmann-Straussler Disease,gerstmann straussler disease,,diseases,Infectious Disease|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C01.207.800.350,2026,Public Domain (US NLM),auto,2026
 Gastrointestinal Endoscopy,gastrointestinal endoscopy,,procedures,Radiology|Surgery,50,,,synonym,false,false,true,,,MeSH,E01.370.372.250.250,2026,Public Domain (US NLM),auto,2026
 Endoscopic Gastrointestinal Surgery,endoscopic gastrointestinal surgery,,procedures,Radiology|Surgery,50,,,synonym,false,false,true,,,MeSH,E01.370.372.250.250,2026,Public Domain (US NLM),auto,2026
@@ -32340,6 +32348,7 @@ Alagille's Syndrome,alagille's syndrome,,diseases,Gastroenterology|Cardiology|Pe
 Alagilles Syndrome,alagilles syndrome,,diseases,Gastroenterology|Cardiology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C06.130.120.135.250.125,2026,Public Domain (US NLM),auto,2026
 Cardiovertebral Syndrome,cardiovertebral syndrome,,diseases,Gastroenterology|Cardiology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C06.130.120.135.250.125,2026,Public Domain (US NLM),auto,2026
 Cholestasis with Peripheral Pulmonary Stenosis,cholestasis with peripheral pulmonary stenosis,,diseases,Gastroenterology|Cardiology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C06.130.120.135.250.125,2026,Public Domain (US NLM),auto,2026
+Hepatofacioneurocardiovertebral Syndrome,hepatofacioneurocardiovertebral syndrome,,diseases,Gastroenterology|Cardiology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C06.130.120.135.250.125,2026,Public Domain (US NLM),auto,2026
 Watson Alagille Syndrome,watson alagille syndrome,,diseases,Gastroenterology|Cardiology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C06.130.120.135.250.125,2026,Public Domain (US NLM),auto,2026
 Watson-Miller syndrome,watson miller syndrome,,diseases,Gastroenterology|Cardiology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C06.130.120.135.250.125,2026,Public Domain (US NLM),auto,2026
 Alagille Syndrome 1,alagille syndrome 1,,diseases,Gastroenterology|Cardiology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C06.130.120.135.250.125,2026,Public Domain (US NLM),auto,2026
@@ -32515,7 +32524,7 @@ AIRE Deficiency,aire deficiency,,diseases,Endocrinology|Rheumatology,50,,,synony
 APECED,apeced,,diseases,Endocrinology|Rheumatology,50,,,synonym,false,false,false,,,MeSH,C19.787,2026,Public Domain (US NLM),auto,2026
 APS Type 1,aps type 1,,diseases,Endocrinology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C19.787,2026,Public Domain (US NLM),auto,2026
 Autoimmune Polyendocrinopathy Syndrome Type 1,autoimmune polyendocrinopathy syndrome type 1,,diseases,Endocrinology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C19.787,2026,Public Domain (US NLM),auto,2026
-Autoimmune Polyendocrinopathy Candidiasis Ectodermal Dystrophy,autoimmune polyendocrinopathy candidiasis ectodermal dystrophy,,diseases,Endocrinology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C19.787,2026,Public Domain (US NLM),auto,2026
+Autoimmune Polyendocrinopathy-Candidiasis-Ectodermal Dystrophy,autoimmune polyendocrinopathy candidiasis ectodermal dystrophy,,diseases,Endocrinology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C19.787,2026,Public Domain (US NLM),auto,2026
 Autoimmune Polyglandular Syndrome Type I,autoimmune polyglandular syndrome type i,,diseases,Endocrinology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C19.787,2026,Public Domain (US NLM),auto,2026
 Polyglandular Type II Autoimmune Syndrome,polyglandular type ii autoimmune syndrome,,diseases,Endocrinology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C19.787,2026,Public Domain (US NLM),auto,2026
 Autoimmune Polyglandular Syndrome Type II,autoimmune polyglandular syndrome type ii,,diseases,Endocrinology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C19.787,2026,Public Domain (US NLM),auto,2026
@@ -33507,6 +33516,7 @@ Wilms Tumor-Aniridia-Genitourinary Anomalies-MR Syndrome,wilms tumor aniridia ge
 WAGR Complex,wagr complex,,diseases,Hematology & Oncology|Neurology|Ophthalmology|Nephrology & Urology|OB/GYN|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C04.557.435.595.950,2026,Public Domain (US NLM),auto,2026
 WAGR Complices,wagr complices,,diseases,Hematology & Oncology|Neurology|Ophthalmology|Nephrology & Urology|OB/GYN|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C04.557.435.595.950,2026,Public Domain (US NLM),auto,2026
 WAGR Contiguous Gene Syndrome,wagr contiguous gene syndrome,,diseases,Hematology & Oncology|Neurology|Ophthalmology|Nephrology & Urology|OB/GYN|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C04.557.435.595.950,2026,Public Domain (US NLM),auto,2026
+Wilms Tumor-Aniridia-Gonadoblastoma-Mental Retardation Syndrome,wilms tumor aniridia gonadoblastoma mental retardation syndrome,,eponyms,Hematology & Oncology|Neurology|Ophthalmology|Nephrology & Urology|OB/GYN|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C04.557.435.595.950,2026,Public Domain (US NLM),auto,2026
 Cochlear Nucleus,cochlear nucleus,,anatomy,Neurology,80,,,preferred,false,false,true,,,MeSH,A08.186.211.132.810.428.600.135,2026,Public Domain (US NLM),auto,2026
 Cochlear Nuclei,cochlear nuclei,,anatomy,Neurology,50,,,synonym,false,false,true,,,MeSH,A08.186.211.132.810.428.600.135,2026,Public Domain (US NLM),auto,2026
 Microglia,microglia,,anatomy,Neurology,80,,,preferred,false,false,false,,,MeSH,A08.637.400,2026,Public Domain (US NLM),auto,2026
@@ -33518,7 +33528,7 @@ Lipocyte,lipocyte,,anatomy,,50,,,synonym,false,false,false,,,MeSH,A11.329.114,20
 Hypophosphatemia,hypophosphatemia,,diseases,Endocrinology,80,,,preferred,false,false,false,,,MeSH,C18.452.750.400,2026,Public Domain (US NLM),auto,2026
 CREST Syndrome,crest syndrome,,diseases,Gastroenterology|Cardiology|Rheumatology|Dermatology|Endocrinology,80,,,preferred,false,false,true,,,MeSH,C06.405.117.119.500.204,2026,Public Domain (US NLM),auto,2026
 CRST Syndrome,crst syndrome,,diseases,Gastroenterology|Cardiology|Rheumatology|Dermatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C06.405.117.119.500.204,2026,Public Domain (US NLM),auto,2026
-Calcinosis Raynaud Phenomenon Sclerodactyly Telangiectasia,calcinosis raynaud phenomenon sclerodactyly telangiectasia,,eponyms,Gastroenterology|Cardiology|Rheumatology|Dermatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C06.405.117.119.500.204,2026,Public Domain (US NLM),auto,2026
+Calcinosis-Raynaud Phenomenon-Sclerodactyly-Telangiectasia,calcinosis raynaud phenomenon sclerodactyly telangiectasia,,eponyms,Gastroenterology|Cardiology|Rheumatology|Dermatology|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C06.405.117.119.500.204,2026,Public Domain (US NLM),auto,2026
 Oral Lichen Planus,oral lichen planus,,diseases,ENT|Dermatology,50,,,synonym,false,false,true,,,MeSH,C07.465.397,2026,Public Domain (US NLM),auto,2026
 Cryotherapy,cryotherapy,,procedures,,80,,,preferred,false,false,false,,,MeSH,E02.258,2026,Public Domain (US NLM),auto,2026
 Cold Therapy,cold therapy,,procedures,,50,,,synonym,false,false,true,,,MeSH,E02.258,2026,Public Domain (US NLM),auto,2026
@@ -36868,7 +36878,7 @@ Pelizaeus-Merzbacher Disease,pelizaeus merzbacher disease,,diseases,Neurology|Pe
 Pelizaeus-Merzbacher Brain Sclerosis,pelizaeus merzbacher brain sclerosis,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.775,2026,Public Domain (US NLM),auto,2026
 Brain Pelizaeus-Merzbacher Sclerosis,brain pelizaeus merzbacher sclerosis,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.775,2026,Public Domain (US NLM),auto,2026
 Adult Pelizaeus-Merzbacher Disease,adult pelizaeus merzbacher disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.775,2026,Public Domain (US NLM),auto,2026
-Cockayne Pelizaeus Merzbacher Disease,cockayne pelizaeus merzbacher disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.775,2026,Public Domain (US NLM),auto,2026
+Cockayne-Pelizaeus-Merzbacher Disease,cockayne pelizaeus merzbacher disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.775,2026,Public Domain (US NLM),auto,2026
 Classic Pelizaeus-Merzbacher Disease,classic pelizaeus merzbacher disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.775,2026,Public Domain (US NLM),auto,2026
 Atypical Pelizaeus-Merzbacher Disease,atypical pelizaeus merzbacher disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.775,2026,Public Domain (US NLM),auto,2026
 Transitional Pelizaeus-Merzbacher Disease,transitional pelizaeus merzbacher disease,,diseases,Neurology|Pediatrics|Endocrinology,50,,,synonym,false,false,true,,,MeSH,C10.228.140.163.100.362.775,2026,Public Domain (US NLM),auto,2026
@@ -39566,6 +39576,7 @@ Deuterium Exchange Measurement,deuterium exchange measurement,,procedures,,80,,,
 Hydrogen-Deuterium Exchange Measurement,hydrogen deuterium exchange measurement,,procedures,,50,,,synonym,false,false,true,,,MeSH,E05.196.344,2026,Public Domain (US NLM),auto,2026
 Thiotrichaceae,thiotrichaceae,,microbiology,Infectious Disease,80,,,preferred,false,false,false,,,MeSH,B03.440.400.645,2026,Public Domain (US NLM),auto,2026
 Bacteroidetes,bacteroidetes,,microbiology,Infectious Disease,80,,,preferred,false,false,false,,,MeSH,B03.440.080,2026,Public Domain (US NLM),auto,2026
+Cytophaga-Flavobacteria-Bacteroides Group Bacteria,cytophaga flavobacteria bacteroides group bacteria,,microbiology,Infectious Disease,50,,,synonym,false,false,true,,,MeSH,B03.440.080,2026,Public Domain (US NLM),auto,2026
 CFB Group Bacteria,cfb group bacteria,,microbiology,Infectious Disease,50,,,synonym,false,false,true,,,MeSH,B03.440.080,2026,Public Domain (US NLM),auto,2026
 Cytophagales,cytophagales,,microbiology,Infectious Disease,50,,,synonym,false,false,false,,,MeSH,B03.440.080,2026,Public Domain (US NLM),auto,2026
 Cytophagaceae,cytophagaceae,,microbiology,Infectious Disease,80,,,preferred,false,false,false,,,MeSH,B03.440.080.130,2026,Public Domain (US NLM),auto,2026
@@ -41053,7 +41064,7 @@ Enamovirus,enamovirus,,microbiology,Infectious Disease,50,,,synonym,false,false,
 Corticotroph,corticotroph,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,false,,,MeSH,A06.300.747.500.500,2026,Public Domain (US NLM),auto,2026
 Pituitary ACTH-Secreting Cell,pituitary acth secreting cell,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.300.747.500.500,2026,Public Domain (US NLM),auto,2026
 Pituitary ACTH-Producing Cell,pituitary acth producing cell,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.300.747.500.500,2026,Public Domain (US NLM),auto,2026
-Pituitary Adrenocorticotropin Secreting Cells,pituitary adrenocorticotropin secreting cells,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.300.747.500.500,2026,Public Domain (US NLM),auto,2026
+Pituitary Adrenocorticotropin-Secreting Cell,pituitary adrenocorticotropin secreting cell,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.300.747.500.500,2026,Public Domain (US NLM),auto,2026
 Gonadotroph,gonadotroph,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,false,,,MeSH,A06.300.747.500.750,2026,Public Domain (US NLM),auto,2026
 FSH Cell,fsh cell,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.300.747.500.750,2026,Public Domain (US NLM),auto,2026
 FSH-Producing Cell,fsh producing cell,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.300.747.500.750,2026,Public Domain (US NLM),auto,2026
@@ -41523,7 +41534,7 @@ Jadassohn Sebaceous Nevus,jadassohn sebaceous nevus,,diseases,Hematology & Oncol
 Organoid Nevus Phakomatosis,organoid nevus phakomatosis,,diseases,Hematology & Oncology|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C04.557.665.560.700,2026,Public Domain (US NLM),auto,2026
 Feuerstein-Mims Syndrome,feuerstein mims syndrome,,diseases,Hematology & Oncology|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C04.557.665.560.700,2026,Public Domain (US NLM),auto,2026
 Schimmelpenning Syndrome,schimmelpenning syndrome,,diseases,Hematology & Oncology|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C04.557.665.560.700,2026,Public Domain (US NLM),auto,2026
-Schimmelpenning Feuerstein Mims Syndrome,schimmelpenning feuerstein mims syndrome,,diseases,Hematology & Oncology|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C04.557.665.560.700,2026,Public Domain (US NLM),auto,2026
+Schimmelpenning-Feuerstein-Mims Syndrome,schimmelpenning feuerstein mims syndrome,,diseases,Hematology & Oncology|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C04.557.665.560.700,2026,Public Domain (US NLM),auto,2026
 Verrucous Nevus,verrucous nevus,,diseases,Hematology & Oncology|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C04.557.665.560.700,2026,Public Domain (US NLM),auto,2026
 Inflammatory Linear Verrucose Epidermal Nevus,inflammatory linear verrucose epidermal nevus,,diseases,Hematology & Oncology|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C04.557.665.560.700,2026,Public Domain (US NLM),auto,2026
 Inflammatory Linear Verrucous Epidermal Naevus,inflammatory linear verrucous epidermal naevus,,diseases,Hematology & Oncology|Neurology|Pediatrics,50,,,synonym,false,false,true,,,MeSH,C04.557.665.560.700,2026,Public Domain (US NLM),auto,2026
@@ -41818,8 +41829,8 @@ Extranodal NK-T-Cell Lymphoma,extranodal nk t cell lymphoma,,diseases,Hematology
 B-Cell Prolymphocytic Leukemia,b cell prolymphocytic leukemia,,diseases,Hematology & Oncology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C04.557.337.428.080.562,2026,Public Domain (US NLM),auto,2026
 Juvenile Chronic Myelogenous Leukemia,juvenile chronic myelogenous leukemia,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.337.539.525,2026,Public Domain (US NLM),auto,2026
 Juvenile Myelomonocytic Leukemia,juvenile myelomonocytic leukemia,,diseases,Hematology & Oncology,60,,,synonym,false,false,true,,,MeSH|ICD-10-CM,C04.557.337.539.525,2026,Public Domain (US NLM),auto,2026
-Myelodysplastic Myeloproliferative Diseases,myelodysplastic myeloproliferative diseases,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C15.378.190.615,2026,Public Domain (US NLM),auto,2026
-Myeloproliferative Myelodisplastic Diseases,myeloproliferative myelodisplastic diseases,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C15.378.190.615,2026,Public Domain (US NLM),auto,2026
+Myelodysplastic-Myeloproliferative Disease,myelodysplastic myeloproliferative disease,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C15.378.190.615,2026,Public Domain (US NLM),auto,2026
+Myeloproliferative-Myelodisplastic Disease,myeloproliferative myelodisplastic disease,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C15.378.190.615,2026,Public Domain (US NLM),auto,2026
 Philadelphia-Negative Myeloid Leukemia,philadelphia negative myeloid leukemia,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.337.539.300,2026,Public Domain (US NLM),auto,2026
 Ph1-Negative Myelogenous Leukemia,ph1 negative myelogenous leukemia,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.337.539.300,2026,Public Domain (US NLM),auto,2026
 Ph1-Negative Myeloid Leukemia,ph1 negative myeloid leukemia,,diseases,Hematology & Oncology,50,,,synonym,false,false,true,,,MeSH,C04.557.337.539.300,2026,Public Domain (US NLM),auto,2026
@@ -42730,7 +42741,7 @@ Familial Cold Autoinflammatory Syndrome,familial cold autoinflammatory syndrome,
 Familial Cold-Induced Autoinflammatory Syndrome,familial cold induced autoinflammatory syndrome,,diseases,Pediatrics|Dermatology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C16.320.382.500,2026,Public Domain (US NLM),auto,2026
 Familial Cold Urticaria,familial cold urticaria,,diseases,Pediatrics|Dermatology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C16.320.382.500,2026,Public Domain (US NLM),auto,2026
 Muckle-Wells Syndrome,muckle wells syndrome,,diseases,Pediatrics|Dermatology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C16.320.382.500,2026,Public Domain (US NLM),auto,2026
-Urticaria Deafness Amyloidosis Syndrome,urticaria deafness amyloidosis syndrome,,diseases,Pediatrics|Dermatology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C16.320.382.500,2026,Public Domain (US NLM),auto,2026
+Urticaria-Deafness-Amyloidosis Syndrome,urticaria deafness amyloidosis syndrome,,diseases,Pediatrics|Dermatology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C16.320.382.500,2026,Public Domain (US NLM),auto,2026
 UDA Syndrome,uda syndrome,,diseases,Pediatrics|Dermatology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C16.320.382.500,2026,Public Domain (US NLM),auto,2026
 NOMID,nomid,,diseases,Pediatrics|Dermatology|Rheumatology,50,,,synonym,false,false,false,,,MeSH,C16.320.382.500,2026,Public Domain (US NLM),auto,2026
 Infantile Onset Multisystem Inflammatory Disease,infantile onset multisystem inflammatory disease,,diseases,Pediatrics|Dermatology|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C16.320.382.500,2026,Public Domain (US NLM),auto,2026
@@ -42955,6 +42966,7 @@ Marchesani Syndrome,marchesani syndrome,,diseases,Orthopedics|Ophthalmology|Pedi
 Marchesani-Weill Syndrome,marchesani weill syndrome,,diseases,Orthopedics|Ophthalmology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C05.116.099.343.957,2026,Public Domain (US NLM),auto,2026
 Spherophakia Brachymorphia Syndrome,spherophakia brachymorphia syndrome,,diseases,Orthopedics|Ophthalmology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C05.116.099.343.957,2026,Public Domain (US NLM),auto,2026
 GEMSS,gemss,,diseases,Orthopedics|Ophthalmology|Pediatrics|Rheumatology,50,,,synonym,false,false,false,,,MeSH,C05.116.099.343.957,2026,Public Domain (US NLM),auto,2026
+Glaucoma-Lens Ectopia-Microspherophakia-Stiffness-Shortness Syndrome,glaucoma lens ectopia microspherophakia stiffness shortness syndrome,,diseases,Orthopedics|Ophthalmology|Pediatrics|Rheumatology,50,,,synonym,false,false,true,,,MeSH,C05.116.099.343.957,2026,Public Domain (US NLM),auto,2026
 Ideal Body Weight,ideal body weight,,laboratory,,80,,,preferred,false,false,true,,,MeSH,E01.370.600.115.100.160.120.499,2026,Public Domain (US NLM),auto,2026
 Ideal Body Mass,ideal body mass,,laboratory,,50,,,synonym,false,false,true,,,MeSH,E01.370.600.115.100.160.120.499,2026,Public Domain (US NLM),auto,2026
 Normal Body Weight,normal body weight,,laboratory,,50,,,synonym,false,false,true,,,MeSH,E01.370.600.115.100.160.120.499,2026,Public Domain (US NLM),auto,2026
@@ -43152,7 +43164,8 @@ Ubiquitin-Positive Frontotemporal Dementia,ubiquitin positive frontotemporal dem
 Wilhelmsen-Lynch Disease,wilhelmsen lynch disease,,diseases,Neurology|Endocrinology|Psychiatry,50,,,synonym,false,false,true,,,MeSH,C10.228.140.380.266.299,2026,Public Domain (US NLM),auto,2026
 Disinhibition Dementia Parkinsonism Amyotrophy Complex,disinhibition dementia parkinsonism amyotrophy complex,,diseases,Neurology|Endocrinology|Psychiatry,50,,,synonym,false,false,true,,,MeSH,C10.228.140.380.266.299,2026,Public Domain (US NLM),auto,2026
 Frontotemporal Dementia with Parkinsonism-17,frontotemporal dementia with parkinsonism 17,,diseases,Neurology|Endocrinology|Psychiatry,50,,,synonym,false,false,true,,,MeSH,C10.228.140.380.266.299,2026,Public Domain (US NLM),auto,2026
-Disinhibition Dementia Parkinsonism Amytrophy Complex,disinhibition dementia parkinsonism amytrophy complex,,diseases,Neurology|Endocrinology|Psychiatry,50,,,synonym,false,false,true,,,MeSH,C10.228.140.380.266.299,2026,Public Domain (US NLM),auto,2026
+Disinhibition-Dementia-Parkinsonism-Amytrophy Complex,disinhibition dementia parkinsonism amytrophy complex,,diseases,Neurology|Endocrinology|Psychiatry,50,,,synonym,false,false,true,,,MeSH,C10.228.140.380.266.299,2026,Public Domain (US NLM),auto,2026
+Disinhibition-Dementia-Parkinsonism-Amytrophy Complices,disinhibition dementia parkinsonism amytrophy complices,,diseases,Neurology|Endocrinology|Psychiatry,50,,,synonym,false,false,true,,,MeSH,C10.228.140.380.266.299,2026,Public Domain (US NLM),auto,2026
 Familial Pick's Disease,familial pick's disease,,diseases,Neurology|Endocrinology|Psychiatry,50,,,synonym,false,false,true,,,MeSH,C10.228.140.380.266.299,2026,Public Domain (US NLM),auto,2026
 Familial Pick Disease,familial pick disease,,diseases,Neurology|Endocrinology|Psychiatry,50,,,synonym,false,false,true,,,MeSH,C10.228.140.380.266.299,2026,Public Domain (US NLM),auto,2026
 Familial Picks Disease,familial picks disease,,diseases,Neurology|Endocrinology|Psychiatry,50,,,synonym,false,false,true,,,MeSH,C10.228.140.380.266.299,2026,Public Domain (US NLM),auto,2026
@@ -48941,8 +48954,8 @@ Human Papillomavirus,human papillomavirus,,microbiology,Infectious Disease,50,,,
 HPV Human Papillomavirus,hpv human papillomavirus,,microbiology,Infectious Disease,50,,,synonym,false,false,true,,,MeSH,B04.280.210.655.450,2026,Public Domain (US NLM),auto,2026
 Myotendinous Junction,myotendinous junction,,anatomy,Orthopedics,80,,,preferred,false,false,true,,,MeSH,A02.734,2026,Public Domain (US NLM),auto,2026
 Musculotendinous Junction,musculotendinous junction,,anatomy,Orthopedics,50,,,synonym,false,false,true,,,MeSH,A02.734,2026,Public Domain (US NLM),auto,2026
-Hypothalamic Pituitary Gonadal Axis,hypothalamic pituitary gonadal axis,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.688.357.250,2026,Public Domain (US NLM),auto,2026
-Hypothalamic Pituitary Gonadal Endocrine Axis,hypothalamic pituitary gonadal endocrine axis,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.688.357.250,2026,Public Domain (US NLM),auto,2026
+Hypothalamic-Pituitary-Gonadal Axis,hypothalamic pituitary gonadal axis,,anatomy,Endocrinology|Neurology,80,,,preferred,false,false,true,,,MeSH,A06.688.357.250,2026,Public Domain (US NLM),auto,2026
+Hypothalamic-Pituitary-Gonadal Endocrine Axis,hypothalamic pituitary gonadal endocrine axis,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.688.357.250,2026,Public Domain (US NLM),auto,2026
 HPG Axis,hpg axis,,anatomy,Endocrinology|Neurology,50,,,synonym,false,false,true,,,MeSH,A06.688.357.250,2026,Public Domain (US NLM),auto,2026
 Local Field Potential Measurement,local field potential measurement,,laboratory,,80,,,preferred,false,false,true,,,MeSH,E01.370.376.400,2026,Public Domain (US NLM),auto,2026
 Intracerebral LFP Measurement,intracerebral lfp measurement,,laboratory,,50,,,synonym,false,false,true,,,MeSH,E01.370.376.400,2026,Public Domain (US NLM),auto,2026
@@ -49474,6 +49487,8 @@ Pretreatment Expectation,pretreatment expectation,,laboratory,,50,,,synonym,fals
 Post-Treatment Expectation,post treatment expectation,,laboratory,,50,,,synonym,false,false,true,,,MeSH,E01.789.800.713,2026,Public Domain (US NLM),auto,2026
 OEIS Complex,oeis complex,,diseases,Pediatrics,80,,,preferred,false,false,true,,,MeSH,C16.614.660,2026,Public Domain (US NLM),auto,2026
 Omphalocele Exstrophy Imperforate Anus,omphalocele exstrophy imperforate anus,,diseases,Pediatrics,50,,,synonym,false,false,true,,,MeSH,C16.614.660,2026,Public Domain (US NLM),auto,2026
+Omphalocele-Exstrophy-Imperforate Anus-Spinal Defects,omphalocele exstrophy imperforate anus spinal defects,,diseases,Pediatrics,50,,,synonym,false,false,true,,,MeSH,C16.614.660,2026,Public Domain (US NLM),auto,2026
+Omphalocele-Exstrophy-Imperforate Anus-Spinal Defects Complex,omphalocele exstrophy imperforate anus spinal defects complex,,diseases,Pediatrics,50,,,synonym,false,false,true,,,MeSH,C16.614.660,2026,Public Domain (US NLM),auto,2026
 Atrophic Maxilla,atrophic maxilla,,diseases,Orthopedics|ENT,80,,,preferred,false,false,true,,,MeSH,C05.116.264.365,2026,Public Domain (US NLM),auto,2026
 Atrophic Edentulous Maxilla,atrophic edentulous maxilla,,diseases,Orthopedics|ENT,50,,,synonym,false,false,true,,,MeSH,C05.116.264.365,2026,Public Domain (US NLM),auto,2026
 Maxillary Atrophy,maxillary atrophy,,diseases,Orthopedics|ENT,50,,,synonym,false,false,true,,,MeSH,C05.116.264.365,2026,Public Domain (US NLM),auto,2026

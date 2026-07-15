@@ -1,0 +1,302 @@
+[
+ {
+  "t": "Babinski reflex",
+  "s": "bah-BIN-skee REE-fleks",
+  "c": "Neurology"
+ },
+ {
+  "t": "Thoracentesis",
+  "s": "thor-uh-sen-TEE-sis",
+  "c": "Procedure"
+ },
+ {
+  "t": "Pseudopseudohypoparathyroidism",
+  "s": "SOO-doh-SOO-doh-HY-poh-PAIR-uh-THY-roy-diz-um",
+  "c": "Endocrinology"
+ },
+ {
+  "t": "Empagliflozin",
+  "s": "em-puh-glih-FLOH-zin",
+  "c": "Drug"
+ },
+ {
+  "t": "Sternocleidomastoid",
+  "s": "STUR-noh-KLY-doh-MAS-toyd",
+  "c": "Anatomy"
+ },
+ {
+  "t": "Cholecystectomy",
+  "s": "koh-luh-sis-TEK-tuh-mee",
+  "c": "Procedure"
+ },
+ {
+  "t": "Sphygmomanometer",
+  "s": "sfig-moh-muh-NOM-ih-ter",
+  "c": "Equipment"
+ },
+ {
+  "t": "Borborygmi",
+  "s": "bor-buh-RIG-my",
+  "c": "Gastroenterology"
+ },
+ {
+  "t": "Xerostomia",
+  "s": "zeer-oh-STOH-mee-uh",
+  "c": "Symptom"
+ },
+ {
+  "t": "Hydroxychloroquine",
+  "s": "hy-DROK-see-KLOR-uh-kwin",
+  "c": "Drug"
+ },
+ {
+  "t": "Epistaxis",
+  "s": "ep-ih-STAK-sis",
+  "c": "Symptom"
+ },
+ {
+  "t": "Guillain-Barré syndrome",
+  "s": "ghee-YAN bah-RAY",
+  "c": "Neurology"
+ },
+ {
+  "t": "Staphylococcus aureus",
+  "s": "staf-ih-loh-KOK-us OR-ee-us",
+  "c": "Organism"
+ },
+ {
+  "t": "Dupuytren contracture",
+  "s": "doo-pwee-TRAHN kun-TRAK-chur",
+  "c": "Orthopedics"
+ },
+ {
+  "t": "Esophagogastroduodenoscopy",
+  "s": "ih-sof-uh-goh-GAS-troh-doo-ah-duh-NOS-kuh-pee",
+  "c": "Procedure"
+ },
+ {
+  "t": "Levetiracetam",
+  "s": "lee-veh-tih-RASS-eh-tam",
+  "c": "Drug"
+ },
+ {
+  "t": "Syncope",
+  "s": "SIN-kuh-pee",
+  "c": "Symptom"
+ },
+ {
+  "t": "Chikungunya",
+  "s": "chik-un-GUN-yuh",
+  "c": "Infectious disease"
+ },
+ {
+  "t": "Pheochromocytoma",
+  "s": "fee-oh-kroh-moh-sy-TOH-muh",
+  "c": "Oncology"
+ },
+ {
+  "t": "Ondansetron",
+  "s": "on-DAN-seh-tron",
+  "c": "Drug"
+ },
+ {
+  "t": "Nystagmus",
+  "s": "nih-STAG-mus",
+  "c": "Neurology"
+ },
+ {
+  "t": "Diverticulitis",
+  "s": "dy-ver-tik-yoo-LY-tis",
+  "c": "Gastroenterology"
+ },
+ {
+  "t": "Pneumothorax",
+  "s": "noo-moh-THOR-aks",
+  "c": "Pulmonology"
+ },
+ {
+  "t": "Metoprolol",
+  "s": "meh-TOH-pruh-lol",
+  "c": "Drug"
+ },
+ {
+  "t": "Otorhinolaryngology",
+  "s": "oh-toh-ry-noh-lair-in-GOL-uh-jee",
+  "c": "Specialty"
+ },
+ {
+  "t": "Hemochromatosis",
+  "s": "hee-moh-kroh-muh-TOH-sis",
+  "c": "Hematology"
+ },
+ {
+  "t": "Tachyphylaxis",
+  "s": "tak-ih-fih-LAK-sis",
+  "c": "Pharmacology"
+ },
+ {
+  "t": "Klebsiella pneumoniae",
+  "s": "kleb-see-EL-uh noo-MOH-nee-eye",
+  "c": "Organism"
+ },
+ {
+  "t": "Rhabdomyolysis",
+  "s": "rab-doh-my-OL-ih-sis",
+  "c": "Nephrology"
+ },
+ {
+  "t": "Semaglutide",
+  "s": "sem-uh-GLOO-tide",
+  "c": "Drug"
+ },
+ {
+  "t": "Ecchymosis",
+  "s": "ek-ih-MOH-sis",
+  "c": "Dermatology"
+ },
+ {
+  "t": "Torsades de pointes",
+  "s": "tor-SAHD duh PWANT",
+  "c": "Cardiology"
+ },
+ {
+  "t": "Blepharoplasty",
+  "s": "BLEF-uh-roh-plas-tee",
+  "c": "Procedure"
+ },
+ {
+  "t": "Myasthenia gravis",
+  "s": "my-us-THEE-nee-uh GRAH-vis",
+  "c": "Neurology"
+ },
+ {
+  "t": "Pyelonephritis",
+  "s": "py-uh-loh-neh-FRY-tis",
+  "c": "Nephrology"
+ },
+ {
+  "t": "Warfarin",
+  "s": "WAR-fuh-rin",
+  "c": "Drug"
+ },
+ {
+  "t": "Trigeminal neuralgia",
+  "s": "try-JEM-ih-nul noo-RAL-juh",
+  "c": "Neurology"
+ },
+ {
+  "t": "Osteochondritis dissecans",
+  "s": "os-tee-oh-kon-DRY-tis DIS-eh-kanz",
+  "c": "Orthopedics"
+ },
+ {
+  "t": "Helicobacter pylori",
+  "s": "hee-lih-koh-BAK-ter py-LOR-eye",
+  "c": "Organism"
+ },
+ {
+  "t": "Anastomosis",
+  "s": "uh-nas-tuh-MOH-sis",
+  "c": "Surgery"
+ },
+ {
+  "t": "Bronchiectasis",
+  "s": "brong-kee-EK-tuh-sis",
+  "c": "Pulmonology"
+ },
+ {
+  "t": "Apixaban",
+  "s": "uh-PIK-suh-ban",
+  "c": "Drug"
+ },
+ {
+  "t": "Cheyne-Stokes respiration",
+  "s": "CHAYN-STOHKS res-pih-RAY-shun",
+  "c": "Pulmonology"
+ },
+ {
+  "t": "Sjögren syndrome",
+  "s": "SHOH-grin SIN-drome",
+  "c": "Rheumatology"
+ },
+ {
+  "t": "Hidradenitis suppurativa",
+  "s": "hy-drad-uh-NY-tis sup-yoo-ruh-TEE-vuh",
+  "c": "Dermatology"
+ },
+ {
+  "t": "Tenesmus",
+  "s": "teh-NEZ-mus",
+  "c": "Gastroenterology"
+ },
+ {
+  "t": "Choledocholithiasis",
+  "s": "koh-led-uh-koh-lih-THY-uh-sis",
+  "c": "Gastroenterology"
+ },
+ {
+  "t": "Pilocarpine",
+  "s": "PY-loh-kar-peen",
+  "c": "Drug"
+ },
+ {
+  "t": "Achalasia",
+  "s": "ak-uh-LAY-zhuh",
+  "c": "Gastroenterology"
+ },
+ {
+  "t": "Xanthelasma",
+  "s": "zan-thuh-LAZ-muh",
+  "c": "Dermatology"
+ },
+ {
+  "t": "Epididymitis",
+  "s": "ep-ih-did-ih-MY-tis",
+  "c": "Urology"
+ },
+ {
+  "t": "Takotsubo cardiomyopathy",
+  "s": "tah-koh-TSOO-boh kar-dee-oh-my-OP-uh-thee",
+  "c": "Cardiology"
+ },
+ {
+  "t": "Onychomycosis",
+  "s": "on-ih-koh-my-KOH-sis",
+  "c": "Dermatology"
+ },
+ {
+  "t": "Paroxysmal",
+  "s": "pair-ok-SIZ-mul",
+  "c": "Descriptor"
+ },
+ {
+  "t": "Salpingo-oophorectomy",
+  "s": "sal-PING-goh oh-uh-fuh-REK-tuh-mee",
+  "c": "Procedure"
+ },
+ {
+  "t": "Pancytopenia",
+  "s": "pan-sy-toh-PEE-nee-uh",
+  "c": "Hematology"
+ },
+ {
+  "t": "Meibomian gland",
+  "s": "my-BOH-mee-un gland",
+  "c": "Ophthalmology"
+ },
+ {
+  "t": "Zollinger-Ellison syndrome",
+  "s": "ZOL-in-jer EL-ih-sun SIN-drome",
+  "c": "Gastroenterology"
+ },
+ {
+  "t": "Fasciculation",
+  "s": "fuh-sik-yoo-LAY-shun",
+  "c": "Neurology"
+ },
+ {
+  "t": "Hepatosplenomegaly",
+  "s": "heh-pat-oh-splee-noh-MEG-uh-lee",
+  "c": "Gastroenterology"
+ }
+]

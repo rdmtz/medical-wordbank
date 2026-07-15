@@ -192,6 +192,7 @@ Congenital Stiff-Man Syndrome
 Cutaneous Allergic Vasculitis
 Cutaneous Lupus Erythematosus
 Disseminated Trichosporonosis
+Eccentroosteochondrodysplasia
 Extrinsic Allergic Alveolitis
 Female Pseudo-Turner Syndrome
 Forestier-Certonciny Syndrome
@@ -238,7 +239,7 @@ Chronic B-Lymphocytic Leukemia
 Chronic Lymphoblastic Leukemia
 Cold Antibody Hemolytic Anemia
 Disrupted In B-Cell Malignancy
-Eccentro Osteochondrodysplasia
+Eccentro-Osteochondrodysplasia
 Environmental Hypersensitivity
 Experimental Allergic Neuritis
 Experimental Myasthenia Gravis
@@ -501,7 +502,7 @@ Experimental Allergic Encephalomyelitis
 Familial Cold Autoinflammatory Syndrome
 Familial Waldenstrom Macroglobulinaemia
 Food-Dependent Exercise-Induced Allergy
-Hematuria Nephropathy Deafness Syndrome
+Hematuria-Nephropathy-Deafness Syndrome
 Lymphocyte Depletion Hodgkin's Lymphoma
 Nonclonal Mast Cell Activation Syndrome
 Nonstaphylococcal Scalded Skin Syndrome
@@ -510,7 +511,7 @@ Precursor B-Cell Lymphoblastic Lymphoma
 Precursor T-Cell Lymphoblastic Leukemia
 Precursor T-Cell Lymphoblastic Lymphoma
 Systemic Anaplastic Large-Cell Lymphoma
-Urticaria Deafness Amyloidosis Syndrome
+Urticaria-Deafness-Amyloidosis Syndrome
 Acute Localized Exanthematous Pustulosis
 Autoimmune Polyglandular Syndrome Type I
 Clonal Mast Cell Proliferation Disorders
@@ -561,7 +562,7 @@ Hyper-IgM Immunodeficiency Syndrome Type 2
 Hyper-IgM Immunodeficiency Syndrome Type 3
 Hyper-IgM Immunodeficiency Syndrome Type 5
 Mucosa-Associated Lymphoid Tissue Lymphoma
-N Acetylglucosamine 6 Sulfatase Deficiency
+N-Acetylglucosamine-6-Sulfatase Deficiency
 NERD NSAID-Exacerbated Respiratory Disease
 Non-paraneoplastic Anti-NMDAR Encephalitis
 Plasmablasts Diffuse Large B-cell Lymphoma
@@ -575,6 +576,7 @@ Eaton-Lambert Myopathic-Myasthenic Syndrome
 Lambert-Eaton Myasthenic-Myopathic Syndrome
 Lambert-Eaton Myopathic-Myasthenic Syndrome
 Mycoplasma-Induced Stevens-Johnson Syndrome
+N-Acetyl-alpha-D-Glucosaminidase Deficiency
 NK-Cell Large Granular Lymphocytic Leukemia
 Peripheral Autoimmune Demyelinating Disease
 Plasmablastic Diffuse Large B-cell Lymphoma
@@ -585,6 +587,7 @@ Cockayne-Touraine Type Epidermolysis Bullosa
 Immunoglobulin G4-Related Sclerosing Disease
 Lymphocyte-Rich Classical Hodgkin's Lymphoma
 Monoclonal Immunoglobulin Deposition Disease
+N-Acetylgalactosamine-4-Sulfatase Deficiency
 Wheat-Dependent Exercise-Induced Anaphylaxis
 Autoimmune Polyendocrinopathy Syndrome Type 1
 Eosinophilic Granulomatosis with Polyangiitis
@@ -613,11 +616,12 @@ Infantile Onset Multisystem Inflammatory Disease
 Membranoproliferative Glomerulonephritis Type II
 PJIA Polyarticular Juvenile Idiopathic Arthritis
 Autosomal Recessive Chronic Granulomatous Disease
-Eczema Thrombocytopenia Immunodeficiency Syndrome
+Eczema-Thrombocytopenia-Immunodeficiency Syndrome
 Japanese Summer-Type Hypersensitivity Pneumonitis
 Nodular Lymphocyte-Predominant Hodgkin's Lymphoma
 Hyperimmunoglobulin E-Recurrent Infection Syndrome
 Monoclonal Gammapathy of Undetermined Significance
+N-Acetylglucosamine-6-Sulfate Sulfatase Deficiency
 Non-paraneoplastic Anti-NMDA Receptor Encephalitis
 Polyarticular-Course Juvenile Idiopathic Arthritis
 Human Immunodeficiency Virus-Associated Nephropathy
@@ -630,4 +634,4 @@ Acute Inflammatory Demyelinating Polyradiculoneuropathy
 Human T Lymphotropic Virus-Associated Leukemia-Lymphoma
 Subendothelial Membranoproliferative Glomerulonephritis
 Chronic Inflammatory Demyelinating Polyradiculoneuropathy
-Calcinosis Raynaud Phenomenon Sclerodactyly Telangiectasia
+Calcinosis-Raynaud Phenomenon-Sclerodactyly-Telangiectasia

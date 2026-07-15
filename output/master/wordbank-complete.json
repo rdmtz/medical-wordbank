@@ -2,7 +2,7 @@
  "name": "Dr. M's Super Duper Medical Wordbank",
  "license": "CC-BY-4.0",
  "attribution": "Dr. M's Super Duper Medical Wordbank — https://staghorn.ai — CC BY 4.0. Compiled from public-domain US government terminologies (NLM MeSH, CDC, CMS, FDA). Not endorsed by those agencies. Not medical advice.",
- "count": 53573,
+ "count": 53588,
  "terms": [
   {
    "term": "BID",
@@ -104917,6 +104917,18 @@
    "priority": 50
   },
   {
+   "term": "Craniofacial-Skeletal-Dermatologic Dysplasia",
+   "category": "diseases",
+   "specialty": [
+    "Orthopedics",
+    "Pediatrics"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
    "term": "Apert Syndrome",
    "category": "diseases",
    "specialty": [
@@ -110708,6 +110720,18 @@
   },
   {
    "term": "Guam Disease",
+   "category": "diseases",
+   "specialty": [
+    "Neurology",
+    "Endocrinology"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
+   "term": "Amyotrophic Lateral Sclerosis-Parkinsonism-Dementia Complex 1",
    "category": "diseases",
    "specialty": [
     "Neurology",
@@ -122126,7 +122150,7 @@
    "priority": 50
   },
   {
-   "term": "Exomphalos Macroglossia Gigantism Syndrome",
+   "term": "Exomphalos-Macroglossia-Gigantism Syndrome",
    "category": "diseases",
    "specialty": [
     "Pediatrics"
@@ -202306,7 +202330,7 @@
    "priority": 50
   },
   {
-   "term": "Hypothalamic Neurohypophyseal Disorders",
+   "term": "Hypothalamic-Neurohypophyseal Disorder",
    "category": "diseases",
    "specialty": [
     "Neurology"
@@ -202405,7 +202429,7 @@
    "priority": 50
   },
   {
-   "term": "Hypothalamic Adenohypophyseal Disorders",
+   "term": "Hypothalamic-Adenohypophyseal Disorder",
    "category": "diseases",
    "specialty": [
     "Neurology"
@@ -202596,7 +202620,7 @@
    "priority": 50
   },
   {
-   "term": "Hypothalamo Pituitary Adrenal Axis",
+   "term": "Hypothalamo-Pituitary-Adrenal Axis",
    "category": "anatomy",
    "specialty": [
     "Endocrinology",
@@ -214750,7 +214774,7 @@
    "priority": 50
   },
   {
-   "term": "Hypoxanthine Phosphoribosyl Transferase Deficiency Disease",
+   "term": "Hypoxanthine-Phosphoribosyl-Transferase Deficiency Disease",
    "category": "diseases",
    "specialty": [
     "Neurology",
@@ -215777,7 +215801,7 @@
    "priority": 50
   },
   {
-   "term": "Galactosylceramide beta Galactosidase Deficiency Disease",
+   "term": "Galactosylceramide-beta-Galactosidase Deficiency Disease",
    "category": "diseases",
    "specialty": [
     "Neurology",
@@ -225434,7 +225458,7 @@
    "priority": 50
   },
   {
-   "term": "Miescher Melkersson Rosenthal Granulomatous Cheilitis",
+   "term": "Miescher-Melkersson-Rosenthal Granulomatous Cheilitis",
    "category": "diseases",
    "specialty": [
     "ENT",
@@ -225470,7 +225494,7 @@
    "priority": 50
   },
   {
-   "term": "Melkersson Rosenthal Miescher Syndrome",
+   "term": "Melkersson-Rosenthal-Miescher Syndrome",
    "category": "diseases",
    "specialty": [
     "ENT",
@@ -232124,6 +232148,19 @@
    "priority": 50
   },
   {
+   "term": "N-Acetyl-alpha-D-Glucosaminidase Deficiency",
+   "category": "diseases",
+   "specialty": [
+    "Pediatrics",
+    "Rheumatology",
+    "Endocrinology"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
    "term": "NAGLU Deficiency",
    "category": "diseases",
    "specialty": [
@@ -232151,6 +232188,19 @@
   },
   {
    "term": "MPS III C",
+   "category": "diseases",
+   "specialty": [
+    "Pediatrics",
+    "Rheumatology",
+    "Endocrinology"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
+   "term": "Acetyl-CoA:alpha-Glucosaminide N-Acetyltransferase Deficiency",
    "category": "diseases",
    "specialty": [
     "Pediatrics",
@@ -232306,7 +232356,20 @@
    "priority": 50
   },
   {
-   "term": "N Acetylglucosamine 6 Sulfatase Deficiency",
+   "term": "N-Acetylglucosamine-6-Sulfatase Deficiency",
+   "category": "diseases",
+   "specialty": [
+    "Pediatrics",
+    "Rheumatology",
+    "Endocrinology"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
+   "term": "N-Acetylglucosamine-6-Sulfate Sulfatase Deficiency",
    "category": "diseases",
    "specialty": [
     "Pediatrics",
@@ -232345,7 +232408,20 @@
    "priority": 80
   },
   {
-   "term": "Eccentro Osteochondrodysplasia",
+   "term": "Eccentro-Osteochondrodysplasia",
+   "category": "diseases",
+   "specialty": [
+    "Pediatrics",
+    "Rheumatology",
+    "Endocrinology"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
+   "term": "Eccentroosteochondrodysplasia",
    "category": "diseases",
    "specialty": [
     "Pediatrics",
@@ -232697,6 +232773,19 @@
   },
   {
    "term": "Maroteaux-Lamy Syndrome",
+   "category": "diseases",
+   "specialty": [
+    "Pediatrics",
+    "Rheumatology",
+    "Endocrinology"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
+   "term": "N-Acetylgalactosamine-4-Sulfatase Deficiency",
    "category": "diseases",
    "specialty": [
     "Pediatrics",
@@ -239037,7 +239126,7 @@
    "priority": 50
   },
   {
-   "term": "Hematuria Nephropathy Deafness Syndrome",
+   "term": "Hematuria-Nephropathy-Deafness Syndrome",
    "category": "diseases",
    "specialty": [
     "Nephrology & Urology",
@@ -245508,7 +245597,7 @@
    "priority": 50
   },
   {
-   "term": "Mixed Oligodendroglioma Astrocytoma",
+   "term": "Mixed Oligodendroglioma-Astrocytoma",
    "category": "diseases",
    "specialty": [
     "Hematology & Oncology"
@@ -265154,7 +265243,7 @@
    "priority": 50
   },
   {
-   "term": "Edema Proteinuria Hypertension Gestosis",
+   "term": "Edema-Proteinuria-Hypertension Gestosis",
    "category": "diseases",
    "specialty": [
     "OB/GYN"
@@ -265165,7 +265254,7 @@
    "priority": 50
   },
   {
-   "term": "Hypertension Edema Proteinuria Gestosis",
+   "term": "Hypertension-Edema-Proteinuria Gestosis",
    "category": "diseases",
    "specialty": [
     "OB/GYN"
@@ -265176,7 +265265,7 @@
    "priority": 50
   },
   {
-   "term": "Proteinuria Edema Hypertension Gestosis",
+   "term": "Proteinuria-Edema-Hypertension Gestosis",
    "category": "diseases",
    "specialty": [
     "OB/GYN"
@@ -267789,7 +267878,20 @@
    "priority": 50
   },
   {
-   "term": "Pseudopseudo Hypoparathyroidism",
+   "term": "Pseudopseudohypoparathyroidism",
+   "category": "diseases",
+   "specialty": [
+    "Orthopedics",
+    "Pediatrics",
+    "Endocrinology"
+   ],
+   "term_type": "preferred",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 80
+  },
+  {
+   "term": "Pseudopseudo-Hypoparathyroidism",
    "category": "diseases",
    "specialty": [
     "Orthopedics",
@@ -267802,7 +267904,7 @@
    "priority": 50
   },
   {
-   "term": "Pseudo Pseudohypoparathyroidism",
+   "term": "Pseudo-Pseudohypoparathyroidism",
    "category": "diseases",
    "specialty": [
     "Orthopedics",
@@ -278830,7 +278932,7 @@
    "priority": 50
   },
   {
-   "term": "beta Hexosaminidase beta Subunit Deficiency",
+   "term": "beta-Hexosaminidase-beta-Subunit Deficiency",
    "category": "diseases",
    "specialty": [
     "Neurology",
@@ -313319,7 +313421,7 @@
    "priority": 50
   },
   {
-   "term": "Eczema Thrombocytopenia Immunodeficiency Syndrome",
+   "term": "Eczema-Thrombocytopenia-Immunodeficiency Syndrome",
    "category": "diseases",
    "specialty": [
     "Hematology & Oncology",
@@ -324857,7 +324959,7 @@
    "priority": 50
   },
   {
-   "term": "Ornithine Delta Aminotransferase Deficiency",
+   "term": "Ornithine-Delta-Aminotransferase Deficiency",
    "category": "diseases",
    "specialty": [
     "Ophthalmology",
@@ -328823,17 +328925,17 @@
    "priority": 50
   },
   {
-   "term": "Gerstmann Straussler Scheinker Disease",
+   "term": "Gerstmann-Straussler-Scheinker Disease",
    "category": "diseases",
    "specialty": [
     "Infectious Disease",
     "Neurology",
     "Pediatrics"
    ],
-   "term_type": "synonym",
+   "term_type": "preferred",
    "definition": "",
    "source": "MeSH",
-   "priority": 50
+   "priority": 80
   },
   {
    "term": "Gerstmann-Straussler Inherited Spongiform Encephalopathy",
@@ -328862,7 +328964,7 @@
    "priority": 50
   },
   {
-   "term": "Gerstmann Straussler Scheinker Syndrome",
+   "term": "Gerstmann-Straussler-Scheinker Syndrome",
    "category": "diseases",
    "specialty": [
     "Infectious Disease",
@@ -337009,6 +337111,19 @@
    "priority": 50
   },
   {
+   "term": "Hepatofacioneurocardiovertebral Syndrome",
+   "category": "diseases",
+   "specialty": [
+    "Gastroenterology",
+    "Cardiology",
+    "Pediatrics"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
    "term": "Watson Alagille Syndrome",
    "category": "diseases",
    "specialty": [
@@ -338984,7 +339099,7 @@
    "priority": 50
   },
   {
-   "term": "Autoimmune Polyendocrinopathy Candidiasis Ectodermal Dystrophy",
+   "term": "Autoimmune Polyendocrinopathy-Candidiasis-Ectodermal Dystrophy",
    "category": "diseases",
    "specialty": [
     "Endocrinology",
@@ -349977,6 +350092,23 @@
    "priority": 50
   },
   {
+   "term": "Wilms Tumor-Aniridia-Gonadoblastoma-Mental Retardation Syndrome",
+   "category": "eponyms",
+   "specialty": [
+    "Hematology & Oncology",
+    "Neurology",
+    "Ophthalmology",
+    "Nephrology & Urology",
+    "OB/GYN",
+    "Pediatrics",
+    "Endocrinology"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
    "term": "Cochlear Nucleus",
    "category": "anatomy",
    "specialty": [
@@ -350098,7 +350230,7 @@
    "priority": 50
   },
   {
-   "term": "Calcinosis Raynaud Phenomenon Sclerodactyly Telangiectasia",
+   "term": "Calcinosis-Raynaud Phenomenon-Sclerodactyly-Telangiectasia",
    "category": "eponyms",
    "specialty": [
     "Gastroenterology",
@@ -387094,7 +387226,7 @@
    "priority": 50
   },
   {
-   "term": "Cockayne Pelizaeus Merzbacher Disease",
+   "term": "Cockayne-Pelizaeus-Merzbacher Disease",
    "category": "diseases",
    "specialty": [
     "Neurology",
@@ -416554,6 +416686,17 @@
    "priority": 80
   },
   {
+   "term": "Cytophaga-Flavobacteria-Bacteroides Group Bacteria",
+   "category": "microbiology",
+   "specialty": [
+    "Infectious Disease"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
    "term": "CFB Group Bacteria",
    "category": "microbiology",
    "specialty": [
@@ -432995,7 +433138,7 @@
    "priority": 50
   },
   {
-   "term": "Pituitary Adrenocorticotropin Secreting Cells",
+   "term": "Pituitary Adrenocorticotropin-Secreting Cell",
    "category": "anatomy",
    "specialty": [
     "Endocrinology",
@@ -438184,7 +438327,7 @@
    "priority": 50
   },
   {
-   "term": "Schimmelpenning Feuerstein Mims Syndrome",
+   "term": "Schimmelpenning-Feuerstein-Mims Syndrome",
    "category": "diseases",
    "specialty": [
     "Hematology & Oncology",
@@ -441500,7 +441643,7 @@
    "priority": 60
   },
   {
-   "term": "Myelodysplastic Myeloproliferative Diseases",
+   "term": "Myelodysplastic-Myeloproliferative Disease",
    "category": "diseases",
    "specialty": [
     "Hematology & Oncology"
@@ -441511,7 +441654,7 @@
    "priority": 50
   },
   {
-   "term": "Myeloproliferative Myelodisplastic Diseases",
+   "term": "Myeloproliferative-Myelodisplastic Disease",
    "category": "diseases",
    "specialty": [
     "Hematology & Oncology"
@@ -451309,7 +451452,7 @@
    "priority": 50
   },
   {
-   "term": "Urticaria Deafness Amyloidosis Syndrome",
+   "term": "Urticaria-Deafness-Amyloidosis Syndrome",
    "category": "diseases",
    "specialty": [
     "Pediatrics",
@@ -453866,6 +454009,20 @@
    "priority": 50
   },
   {
+   "term": "Glaucoma-Lens Ectopia-Microspherophakia-Stiffness-Shortness Syndrome",
+   "category": "diseases",
+   "specialty": [
+    "Orthopedics",
+    "Ophthalmology",
+    "Pediatrics",
+    "Rheumatology"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
    "term": "Ideal Body Weight",
    "category": "laboratory",
    "specialty": [],
@@ -455933,7 +456090,20 @@
    "priority": 50
   },
   {
-   "term": "Disinhibition Dementia Parkinsonism Amytrophy Complex",
+   "term": "Disinhibition-Dementia-Parkinsonism-Amytrophy Complex",
+   "category": "diseases",
+   "specialty": [
+    "Neurology",
+    "Endocrinology",
+    "Psychiatry"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
+   "term": "Disinhibition-Dementia-Parkinsonism-Amytrophy Complices",
    "category": "diseases",
    "specialty": [
     "Neurology",
@@ -517211,19 +517381,19 @@
    "priority": 50
   },
   {
-   "term": "Hypothalamic Pituitary Gonadal Axis",
+   "term": "Hypothalamic-Pituitary-Gonadal Axis",
    "category": "anatomy",
    "specialty": [
     "Endocrinology",
     "Neurology"
    ],
-   "term_type": "synonym",
+   "term_type": "preferred",
    "definition": "",
    "source": "MeSH",
-   "priority": 50
+   "priority": 80
   },
   {
-   "term": "Hypothalamic Pituitary Gonadal Endocrine Axis",
+   "term": "Hypothalamic-Pituitary-Gonadal Endocrine Axis",
    "category": "anatomy",
    "specialty": [
     "Endocrinology",
@@ -522798,6 +522968,28 @@
   },
   {
    "term": "Omphalocele Exstrophy Imperforate Anus",
+   "category": "diseases",
+   "specialty": [
+    "Pediatrics"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
+   "term": "Omphalocele-Exstrophy-Imperforate Anus-Spinal Defects",
+   "category": "diseases",
+   "specialty": [
+    "Pediatrics"
+   ],
+   "term_type": "synonym",
+   "definition": "",
+   "source": "MeSH",
+   "priority": 50
+  },
+  {
+   "term": "Omphalocele-Exstrophy-Imperforate Anus-Spinal Defects Complex",
    "category": "diseases",
    "specialty": [
     "Pediatrics"
