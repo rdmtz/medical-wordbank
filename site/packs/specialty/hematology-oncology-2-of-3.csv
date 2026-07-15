@@ -1,130 +1,20 @@
-Rectal Tumor
-Renal Cancer
-Reticulocyte
-Rodent Ulcer
-Rous Sarcoma
-Skin Cancers
-Splenoptosis
-T-Lymphocyte
-Thrombopenia
-Thymic Tumor
-Thymus Tumor
-Tumor Royale
-VCF Syndrome
-Vulva Cancer
-WAGR Complex
-Wilm's Tumor
-Wilms' Tumor
-A-Thalassemia
-Anal Neoplasm
-Androblastoma
-Anus Neoplasm
-Astroblastoma
-Avian Sarcoma
-B1 Lymphocyte
-B2 Lymphocyte
-Bednars Tumor
-Blood Cancers
-Blood Plasmas
-Boeck Disease
-Boeck Sarcoid
-Bone Neoplasm
-Brain Cancers
-Burkitt Tumor
-Cervix Cancer
-Chondrosteoma
-Chorioadenoma
-Chorioangioma
-Colon Cancers
-Conns Disease
-EGPA Disorder
-Elephantiases
-Ewing Sarcoma
-Ewing's Tumor
-Fetal Hydrops
-Fibroid Tumor
-Fibroodontoma
-Gangliocytoma
-Ganglion Cyst
-Grawitz Tumor
-Haemophilia B
-Hageman Trait
-HBOC Syndrome
-Head Neoplasm
-Heart Cancers
-Helper T-Cell
-HEMPAS Anemia
-Hypernephroma
-Iris Melanoma
-Iris Neoplasm
-Job Syndromes
-Juvenile DFSP
-Ki-1 Lymphoma
-Larynx Cancer
-Leucocythemia
-Liver Cancers
-Lung Neoplasm
-Lymphoid Cell
-Lymphosarcoma
-Megakaryocyte
-Meig Syndrome
-Merkle Tumors
-Metamyelocyte
-Mouth Cancers
-Neck Neoplasm
-Neoplasm Site
-Neurotheceoma
-Nose Neoplasm
-Oral Neoplasm
-Osler Disease
-Owren Disease
-Pelvic Cancer
-Pelvis Cancer
-Penile Cancer
-Penis Cancers
-Pilomatricoma
-Pinealocytoma
-Pineoblastoma
-Pontine Tumor
-Pronormoblast
-Rectal Cancer
-Rectum Cancer
-Retinal Tumor
-Sentinal Node
-Skin Neoplasm
-Spleen Cancer
-Subependymoma
-Syringadenoma
-T4 Lymphocyte
-T8 Lymphocyte
-Testis Cancer
-Thoracic Cyst
-Thymic Cancer
-Thymus Cancer
-Tonsil Cancer
-Tracheal Cyst
-Tumorigeneses
 Tumorigenesis
 UADT Neoplasm
 Ureter Cancer
-Uterus Cancer
 Uveoparotitis
 Vulvar Cancer
 Warthin Tumor
 WDHA Syndrome
 Wilms Tumor 1
-Addison Anemia
 Adrenal Cancer
 AL Amyloidosis
 Angioleiomyoma
-APC Resistance
 Argentaffinoma
 ASM Deficiency
 B-1 Lymphocyte
 B-2 Lymphocyte
 B-Cell Subsets
 Bednar's Tumor
-Bile Duct Cyst
 Blood Platelet
 Boecks Disease
 Boecks Sarcoid
@@ -132,7 +22,6 @@ Brain Neoplasm
 Branchial Cyst
 Bronchial Cyst
 Burkitts Tumor
-Cancer of Anus
 Carcinogeneses
 Carcinomatosis
 CAVE Complices
@@ -141,7 +30,6 @@ Choledochocele
 Cisterna Chyli
 Colon Neoplasm
 Colonic Cancer
-Conn's Disease
 Cowden Disease
 Cutis Elastica
 Cystic Hygroma
@@ -156,12 +44,9 @@ FAMMM Syndrome
 Fibro-Odontoma
 Fibroid Uterus
 Fowl Paralyses
-Fowl Paralysis
-Gastric Cancer
 GPD Deficiency
 Heart Neoplasm
 Henoch Purpura
-Hepatic Cancer
 HIGM1 Syndrome
 HIGM2 Syndrome
 HIGM3 Syndrome
@@ -169,35 +54,32 @@ HIGM5 Syndrome
 Hypoascorbemia
 Ileal Neoplasm
 Immunoblastoma
-Invasive Moles
 Jejunal Cancer
 Jejunum Cancer
 Jensen Sarcoma
 Kahler Disease
 Kaposi Disease
-Kidney Cancers
+Ki-1 Lymphomas
 LAMB Syndromes
 Leucocythaemia
 Leukocytopenia
 Leukokeratosis
 Liver Neoplasm
 Lymphatic Cyst
+MALT Lymphomas
 Mammary Cancer
 Mareks Disease
 Megakaryoblast
 Meibomian Cyst
 Midbrain Tumor
 Milroy Disease
-Mixed Lymphoma
 Mouth Neoplasm
 Mucosal T Cell
-Muscle Cancers
 Myelosclerosis
 NAME Syndromes
 Nasal Neoplasm
 Nephroblastoma
 Oral Keratosis
-Ovarian Cancer
 Ovary Neoplasm
 Owrens Disease
 Pancoast Tumor
@@ -214,47 +96,36 @@ Pigmented Nevi
 Polyposis Coli
 Progranulocyte
 Renal Neoplasm
-Retinal Cancer
 Retinal Glioma
-Second Cancers
 Sigmoid Cancer
 Situs Ambiguus
 Skull Neoplasm
+Solitary Cysts
 Splenic Anemia
 Splenic Cancer
 Splenic Ptosis
 Sturge Disease
-T Helper2 Cell
 T-Cell Subsets
 T-LGL Leukemia
 Teratoid Tumor
-Tongue Cancers
+Thoracic Cysts
 Tumor Embolism
-Umbilical Cyst
 Urethra Cancer
-Uterine Cancer
 Uveal Neoplasm
-Vagina Cancers
-Vaginal Cancer
 Vulva Neoplasm
 WAGR Complices
-Yolk Sac Tumor
 Addisons Anemia
 Angiohemophilia
 Apocrine Poroma
 Arrhenoblastoma
 Atypical Lipoma
-B-Cell Leukemia
 Benign Hepatoma
 Benign Teratoma
-Bigfoot Disease
-Bladder Cancers
+Bile Duct Cysts
 Blood Corpuscle
 Boeck's Disease
 Boeck's Sarcoid
-Bovine Leukemia
 Bovine Leukosis
-Bovine Lymphoma
 Brain Metastase
 Brainstem Tumor
 Breast Neoplasm
@@ -263,17 +134,13 @@ Cancer of Cecum
 Cancer of ILEUM
 Cancer of Ovary
 Cancer of Vulva
-Cardiac Cancers
-Carney Syndrome
 Castleman Tumor
-Cervical Cancer
 Cervix Neoplasm
 Cisterna Chylus
 Cooley's Anemia
 Cowdens Disease
 Cystic Neoplasm
 Degos Acanthoma
-Drifting Spleen
 Duodenal Cancer
 Duodenum Cancer
 Dysplastic Nevi
@@ -284,11 +151,8 @@ Ewing's Sarcoma
 Eyelid Neoplasm
 Fabricius Bursa
 Facial Neoplasm
-Feline Leukemia
-Floating Spleen
 Ganglionic Cyst
 Gasser Syndrome
-Germ Cell Tumor
 Germinoblastoma
 Glandular Fever
 Gorlin Syndrome
@@ -312,10 +176,10 @@ Meningiomatosis
 Micrometastases
 Micrometastasis
 Milroys Disease
+Mixed Lymphomas
 Molar Pregnancy
 Morris Hepatoma
 Muscle Neoplasm
-Neonatal Anemia
 Nesidioblastoma
 NK-LGL Leukemia
 Null Lymphocyte
@@ -323,7 +187,6 @@ Ocular Melanoma
 Osler's Disease
 Osteoid Osteoma
 Owren's Disease
-Pancreas Cancer
 Pancreatic IPMN
 Paraproteinemia
 Pelvic Neoplasm
@@ -339,9 +202,6 @@ Polyposis Colus
 Proerythroblast
 Rectal Neoplasm
 Rectum Neoplasm
-Red Cell Ghosts
-Renal Carcinoma
-Residual Tumour
 Reticulosarcoma
 Second Neoplasm
 Serous Neoplasm
@@ -352,19 +212,16 @@ Spleen Neoplasm
 Splenic Disease
 Splenic Infarct
 Spongioblastoma
-Stomach Cancers
 Sturge Syndrome
-T Helper 2 Cell
-T-Cell Leukemia
 Testis Neoplasm
 Thrombocythemia
 Thymic Neoplasm
 Thymus Neoplasm
 Thyroid Adenoma
-Thyroid Cancers
 Tissue Basophil
 Tongue Neoplasm
 Tonsil Neoplasm
+Umbilical Cysts
 Ureter Neoplasm
 Ureteral Cancer
 Urethral Cancer
@@ -382,30 +239,24 @@ Wermer Syndrome
 Yoshida Sarcoma
 Acinar Carcinoma
 Acoustic Neuroma
-Addison's Anemia
 Adenoma Sebaceum
 Adrenal Neoplasm
-African Lymphoma
-Aldrich Syndrome
 Aplastic Anaemia
 Argentaffin Cell
 Auricular Cancer
+B-Cell Leukemias
+B-Cell Lymphomas
 Basophil Adenoma
-Bile Duct Cancer
 Bladder Neoplasm
-Breast Carcinoma
-Buckley Syndrome
+Bovine Leukemias
+Bovine Lymphomas
 Burkitt Leukemia
-Cancer of Cervix
 Cancer of Larynx
-Cancer of Pelvis
 Cancer of Rectum
-Cancer of Spleen
 Cancer of Testis
 Cancer of Thymus
 Cancer of Tonsil
 Cancer of Ureter
-Cancer of Uterus
 Cardiac Neoplasm
 Castlemans Tumor
 Cerebellar Tumor
@@ -413,28 +264,25 @@ Cervix Dysplasia
 Choroid Neoplasm
 Cocarcinogeneses
 Colonic Neoplasm
-Colorectal Tumor
 Cowden's Disease
 Cowdens Syndrome
 Cytotoxic T Cell
 Deep Fibromatose
-Dental Root Cyst
-Diffuse Lymphoma
 DiGeorge Anomaly
 DIPG Brain Tumor
-Displaced Spleen
+Drifting Spleens
 Ductal Carcinoma
 Dysplastic Nevus
 Embryonal Cancer
-Endocrine Cancer
 Ependymoblastoma
 Epithelioid Cell
 Esophagus Cancer
 Fanconi's Anemia
+Feline Leukemias
 Femoral Neoplasm
+Floating Spleens
 Gassers Syndrome
 Gastric Neoplasm
-Germ Cell Cancer
 Glial Cell Tumor
 Granulocytopenia
 Gynandroblastoma
@@ -465,6 +313,7 @@ Morgagni Hydatid
 Myeloma-Multiple
 Myocardial Tumor
 Myofibroblastoma
+Neonatal Anemias
 Nodular Lymphoma
 Odontogenic Cyst
 Oral Leukoplakia
@@ -472,6 +321,7 @@ Orbital Neoplasm
 Ovarian Neoplasm
 Pachydermatocele
 Palatal Neoplasm
+Pancreatic Cysts
 Paragangliomas 1
 Parotid Neoplasm
 Pericardial Cyst
@@ -481,10 +331,9 @@ Pituitary Cancer
 Pleural Neoplasm
 Pontine Neoplasm
 Promegakaryocyte
-Prostate Cancers
 Prostatic Cancer
 Purtilo Syndrome
-Residual Cancers
+Renal Carcinomas
 Retinal Neoplasm
 Sezarys Lymphoma
 Sigmoid Neoplasm
@@ -496,15 +345,14 @@ Subchondral Cyst
 Suprasellar Cyst
 Synovial Sarcoma
 Syringoacanthoma
-T Helper 1 Cells
-T Helper 17 Cell
+T-Cell Leukemias
+T-Cell Lymphomas
 Testicular Tumor
 Theca Cell Tumor
 Thrombocytopathy
 Thymic Carcinoma
 Thyroid Neoplasm
 Tonsillar Cancer
-Twin Transfusion
 Urethra Neoplasm
 Uterine Neoplasm
 Vaginal Neoplasm
@@ -518,10 +366,11 @@ Anemia Neonatorum
 Asplenia Syndrome
 Astrocytic Glioma
 Barretts Syndrome
-Basal Cell Cancer
 Benign Meningioma
 beta-Cell Adenoma
 Bile Duct Adenoma
+Breast Carcinomas
+Buckley Syndromes
 Burkitts Leukemia
 Burkitts Lymphoma
 Cancer of Jejunum
@@ -529,26 +378,26 @@ Cancer of Parotid
 Cancer of Pharynx
 Cancer of Sigmoid
 Cancer of Urethra
-Cardiac Carcinoma
 Castleman's Tumor
 Cavernous Angioma
 Cerebellar Cancer
 Cervical Neoplasm
 Colloid Carcinoma
-Colorectal Cancer
 Compound Odontoma
 Congenital Epulis
 Cowden's Syndrome
 Deep Fibromatosis
+Dental Root Cysts
 Dermal Duct Tumor
+Diffuse Lymphomas
 DiGeorge Sequence
+Displaced Spleens
 Duodenal Neoplasm
 Dupuytren Disease
 Emberger Syndrome
 Epidural Neoplasm
 Erythrocyte Ghost
 Esophageal Cancer
-Familial Melanoma
 Franklins Disease
 Gardner Syndromes
 Gardners Syndrome
@@ -557,15 +406,11 @@ Gingival Neoplasm
 Hodgkin Granuloma
 Hodgkin's Disease
 Hodgkins Lymphoma
-Howell-Jolly Body
 Hypereosinophilia
 Immature Teratoma
-Intestinal Cancer
-Intestines Cancer
 Intradermal Nevus
 Jacobsen Syndrome
 Juvenile Xanthoma
-Kawasaki Syndrome
 Kikuchi's Disease
 Krebs 2 Carcinoma
 Krukenbergs Tumor
@@ -584,7 +429,6 @@ Malignant Adenoma
 Malignant Lentigo
 Melanocytic Nevus
 Melanotic Freckle
-Merkel Cell Tumor
 Mevalonicaciduria
 Microprolactinoma
 Midbrain Neoplasm
@@ -599,7 +443,6 @@ Oropharynx Cancer
 Ossifying Fibroma
 Oxyphilic Adenoma
 Pancreas Neoplasm
-Pancreatic Cancer
 Pancreatic VIPoma
 Papillary Adenoma
 Pernicious Anemia
@@ -609,9 +452,7 @@ Pituitary Adenoma
 Plexiform Neuroma
 Pregnancy Luteoma
 Prostate Neoplasm
-Pulmonary Cancers
 Rathke Cleft Cyst
-Renal Cell Cancer
 Residual Neoplasm
 Rete Testis Tumor
 Schaumann Disease
@@ -625,17 +466,17 @@ Testicular Cancer
 Thalassemia Major
 Thalassemia-alpha
 Thoracic Neoplasm
-Thyroid Carcinoma
 Thyrolingual Cyst
 Tracheal Neoplasm
 Trophoblast Tumor
-Tubular Carcinoma
+Twin Transfusions
 Ureteral Neoplasm
 Urethral Neoplasm
 Urogenital Cancer
 Urologic Neoplasm
 Urological Cancer
 Vascular Neoplasm
+Wandering Spleens
 Werlhof's Disease
 Abdominal Neoplasm
 Acoustic Neurinoma
@@ -658,13 +499,11 @@ Brugian Filariasis
 Burkitt's Leukemia
 Burkitt's Lymphoma
 Cancer of Duodenum
-Cancer of Pancreas
-Cancer of the Anus
+Cardiac Carcinomas
 Castlemans Disease
 Cat Scratch Fevers
 Catscratch Disease
 Cellular Blue Nevi
-Cerebral Sclerosis
 Cervical Dysplasia
 Choroidal Melanoma
 Choroidal Neoplasm
@@ -685,6 +524,7 @@ Endometrium Cancer
 Eosinophil Adenoma
 Esophagus Neoplasm
 Familial Exostosis
+Familial Melanomas
 Fibrous Meningioma
 Fifth Phacomatosis
 Follicular Adenoma
@@ -716,9 +556,7 @@ Ledderhose Disease
 Leukocyte Disorder
 Leukoplakic Lesion
 Liver Cell Adenoma
-Low-Grade Lymphoma
 Lymphoid Stem Cell
-Malignant Lymphoma
 Malignant Teratoma
 Maxillary Neoplasm
 Mediastinal Cancer
@@ -728,7 +566,6 @@ Medulloepithelioma
 Medullomyoblastoma
 Melanomas and Nevi
 Meningeal Neoplasm
-Merkel Cell Cancer
 Mevalonic Aciduria
 Molluscum Fibrosum
 Mucinous Carcinoma
@@ -737,13 +574,11 @@ Myeloid Metaplasia
 Myxoid Liposarcoma
 Nasopharynx Cancer
 Nephroid Carcinoma
-Nerve Sheath Tumor
 Neurogenic Sarcoma
 Oat Cell Carcinoma
 Osteogenic Sarcoma
 Osteosarcoma Tumor
 Pancoasts Syndrome
-Pancreatic Cholera
 Parathyroid Cancer
 Pineal Gland Tumor
 Pituitary Neoplasm
@@ -754,7 +589,6 @@ Rathke Pouch Tumor
 Rathkes Cleft Cyst
 Rhabdomyosarcoma 2
 Rheumatoid Purpura
-Rosenthal Syndrome
 Sarcomatous Glioma
 Schaumann Syndrome
 Sclerocystic Ovary
@@ -762,7 +596,6 @@ Sclerosing Angioma
 Sclerosis Tuberosa
 Serous Cystadenoma
 Shwachman Syndrome
-Sickle Cell Anemia
 Small Cell Sarcoma
 Smoldering Myeloma
 Spindle Cell Nevus
@@ -770,14 +603,15 @@ Squamous Carcinoma
 Status Lymphaticus
 Takatsuki Syndrome
 Thymic Hyperplasia
+Thyroid Carcinomas
 Tonsillar Neoplasm
 Trabecular Adenoma
 Trophoblast Cancer
 Tuberose Sclerosis
+Tubular Carcinomas
 Vascular Leiomyoma
 Acidophilic Adenoma
 Acoustic Schwannoma
-Adult Liver Cancers
 Alveolar Macrophage
 Amelanotic Melanoma
 Anal Gland Neoplasm
@@ -787,7 +621,6 @@ Basal Cell Neoplasm
 Bourneville Disease
 Brain Stem Neoplasm
 Bronchial Carcinoma
-Cancer of Bile Duct
 Cancer of Esophagus
 Cancer of Pituitary
 Cancer of the Cecum
@@ -803,6 +636,7 @@ Chondroid Syringoma
 Chromophobe Adenoma
 Collagenous Fibroma
 Colorectal Neoplasm
+Composite Lymphomas
 Congenital Epulides
 Cystic Lymphangioma
 Cystic Mesothelioma
@@ -818,7 +652,6 @@ Erythremic Myelosis
 Erythrocyte Aplasia
 Erythroid Stem Cell
 Esophageal Neoplasm
-Gall Bladder Cancer
 Gardner's Syndromes
 Germ Cell Neoplasms
 Gestational Luteoma
@@ -828,7 +661,6 @@ Helper T-Lymphocyte
 Hematologic Disease
 Hemophilia B Leyden
 Hemostatic Disorder
-High-Grade Lymphoma
 Hodgkin's Granuloma
 Huerthle Cell Tumor
 Hydatid of Morgagni
@@ -838,20 +670,21 @@ Intestinal Neoplasm
 Intestines Neoplasm
 Kinsbourne Syndrome
 Leptomeningeal Cyst
+Low-Grade Lymphomas
 Lung Adenocarcinoma
 Lymphangioleiomyoma
 Lymphatic Capillary
 Malignant Granuloma
+Malignant Lymphomas
+Malignant Melanomas
 Mandibular Neoplasm
+Mast-Cell Leukemias
 Medullary Carcinoma
 Melanoameloblastoma
 Melanotic Progonoma
 Memory B-Lymphocyte
 Memory T Lymphocyte
 Microcystic Adenoma
-Mixed-Cell Leukemia
-Mixed-Cell Lymphoma
-Mongolian Blue Spot
 Monomorphic Adenoma
 Moschcowitz Disease
 Moschkowitz Disease
@@ -883,11 +716,11 @@ Pharyngeal Neoplasm
 Pituitary Carcinoma
 Plasma-Cell Myeloma
 Pleomorphic Adenoma
-Pre-B-Cell Leukemia
 Primary Amyloidosis
 Rathke's Cleft Cyst
 Rathkes Pouch Tumor
 Red Blood Corpuscle
+Rosenthal Syndromes
 Rosenthals Syndrome
 Sacral Tarlov Cysts
 Scirrhous Carcinoma
@@ -895,10 +728,10 @@ Sedlackova Syndrome
 Sezary Erythroderma
 Shprintzen Syndrome
 Shwartzman Reaction
+Sickle Cell Anemias
 Sinus Histiocytosis
 Skin Dendritic Cell
 Skull Base Neoplasm
-Small-Cell Lymphoma
 Smoldering Leukemia
 Soft Tissue Sarcoma
 Somatotroph Adenoma
@@ -928,7 +761,6 @@ Benign Pilomatricoma
 Benign Pilomatrixoma
 Bessel-Hagen Disease
 Biliary Tract Cancer
-Bone Marrow Fibrosis
 Bone Marrow Neoplasm
 Bone Tissue Neoplasm
 Bony Tissue Neoplasm
@@ -936,20 +768,14 @@ Bourneville Syndrome
 Bovine Lymphosarcoma
 Branchial Cleft Cyst
 Bullous Mastocytosis
-Cancer of Intestines
 Cancer of Oropharnyx
-Cancer of the Cervix
 Cancer of the Larynx
-Cancer of the Pelvis
 Cancer of the Rectum
-Cancer of the Retina
-Cancer of the Spleen
 Cancer of the Testes
 Cancer of the Testis
 Cancer of the Thymus
 Cancer of the Tonsil
 Cancer of the Ureter
-Cancer of the Uterus
 Capillary Hemangioma
 Caspase-8 Deficiency
 Cavernous Hemangioma
@@ -957,7 +783,6 @@ Cerebral Astrocytoma
 Choroid Plexus Tumor
 Clear Cell Acanthoma
 Colon Adenocarcinoma
-Colorectal Carcinoma
 Corticotroph Adenoma
 Cribriform Carcinoma
 Crow-Fukase Syndrome
@@ -977,18 +802,18 @@ Fibrous Mesothelioma
 Fresh Frozen Plasmas
 Gallbladder Neoplasm
 Genitourinary Cancer
-Giant Cell Carcinoma
 Glucagonoma Syndrome
 Grade II Astrocytoma
 Grade IV Astrocytoma
 Granulocytic Sarcoma
 Gynecologic Neoplasm
+Hairy Cell Leukemias
 Hematologic Neoplasm
 Hemoglobin F Disease
 Hemoglobin H Disease
 Hemoglobin S Disease
+High-Grade Lymphomas
 Histiocytic Lymphoma
-HIV-Related Lymphoma
 Hyper-IgM Syndrome 1
 Hyper-IgM Syndrome 2
 Hyper-IgM Syndrome 3
@@ -998,3 +823,178 @@ Inducer T-Lymphocyte
 Infratentorial Tumor
 Interdigitating Cell
 Intraocular Melanoma
+Intraosseous Ganglia
+Islet Cell Carcinoma
+Krukenberg Carcinoma
+Langhans Giant Cells
+Ledderhose's Disease
+Leukostasis Syndrome
+Lipid Granulomatosis
+Luteoma of Pregnancy
+Lymphangiomyomatosis
+Lymphatic Filariases
+Lymphatic Filariasis
+Lymphatic Metastases
+Lymphocytic Leukemia
+Lymphocytic Lymphoma
+Malayi Elephantiases
+Malayi Elephantiasis
+Male Breast Neoplasm
+Malignant Meningioma
+Malignant Schwannoma
+Mediastinal Neoplasm
+Mediastinum Neoplasm
+Megaloblastic Anemia
+Melanoma Of The Uvea
+Mesoblastic Nephroma
+Mesothelial Neoplasm
+Microcrystal Disease
+Mixed-Cell Leukemias
+Mixed-Cell Lymphomas
+Mucinous Cystadenoma
+Mucosal T Lymphocyte
+Multiple Lipomatosis
+Myelogenous Leukemia
+Myelophthisic Anemia
+Nasopharynx Neoplasm
+Necrotizing Myelitis
+Neuroendocrine Tumor
+Neurofibromatosis II
+Neutrophil Band Cell
+Nodular Hidradrenoma
+Nonenteropathic HUSs
+Nonhodgkins Lymphoma
+Nonleukemic Myelosis
+Nonne-Milroy Disease
+Oat Cell Lung Cancer
+Opsoclonus Myoclonus
+Optic Nerve Neoplasm
+Oropharyngeal Cancer
+Osler-Vaquez Disease
+Owren Parahemophilia
+Papillary Ependymoma
+Papillary Meningioma
+Parathyroid Neoplasm
+Plantar Fibromatosis
+Plasma Cell Neoplasm
+Plasmacytic Leukemia
+Pleomorphic Lymphoma
+Polysplenia Syndrome
+Pre-B-Cell Leukemias
+Primary Polycythemia
+Pulmonary Macrophage
+Purpura Hemorrhagica
+Rathke's Pouch Tumor
+Renal Adenocarcinoma
+Respiratory Neoplasm
+Reticulohistiocytoma
+Retinal Anlage Tumor
+Retinal Glioblastoma
+Schaumann's Syndrome
+Schwartzman Reaction
+Secretory Meningioma
+Sideroblastic Anemia
+Sigmoid Colon Cancer
+Sister Joseph Nodule
+Small-Cell Lymphomas
+Smouldering Leukemia
+Soft Tissue Neoplasm
+Spinal Cord Neoplasm
+Spindle Cell Sarcoma
+Splenic Tuberculosis
+Squamous Cell Cancer
+Subependymal Gliosis
+Supratentorial Tumor
+Sweat Gland Neoplasm
+Synchronous Neoplasm
+Takatsuki's Syndrome
+Thrombopenic Purpura
+Trophoblast Neoplasm
+Trophoblastic Cancer
+Tumor of Rete Testis
+Type 2 Histiocytosis
+Vaso Occlusive Crise
+Vaso Occlusive Event
+Vasoocclusive Crises
+Vasoocclusive Crisis
+Weber-Osler Syndrome
+Acinar Cell Carcinoma
+Acinic Cell Carcinoma
+Acoustic Neurilemmoma
+Acute Chest Syndromes
+Adenocystic Carcinoma
+Adrenal Cortex Cancer
+Adrenocortical Cancer
+Adult Medulloblastoma
+Anaphylactoid Purpura
+Anaplastic Ependymoma
+Aplasia Pure Red Cell
+Arachnoid Diverticula
+Benign Brain Neoplasm
+Besnier-Boeck Disease
+beta Type Thalassemia
+Bilateral Wilms Tumor
+Bourneville's Disease
+Brain Benign Neoplasm
+Brill-Symmers Disease
+Bronchiolar Carcinoma
+Burkitt Cell Leukemia
+Canale Smith Syndrome
+Cancer of Ear Auricle
+Cancer of Endometrium
+Cancer of Gallbladder
+Cancer of Mediastinum
+Cancer of Nasopharynx
+Cancer of Parathyroid
+Cancer of the Jejunum
+Cancer of the Parotid
+Cancer of the Pharynx
+Cancer of the Sigmoid
+Cancer of the Urethra
+Ciliary Body Melanoma
+Clear Cell Ependymoma
+Clear Cell Meningioma
+Cloudman S91 Melanoma
+Colorectal Carcinomas
+Conjunctival Neoplasm
+Darier-Hoffmann Tumor
+Dermal Dendritic Cell
+Di Guglielmos Disease
+Effector B-Lymphocyte
+Ehlers-Danlos Disease
+Ehrlich Ascites Tumor
+Endemic Elephantiases
+Endemic Elephantiasis
+Endometrial Carcinoma
+Endometrium Carcinoma
+Enterochromaffin Cell
+Eosinophilic Leukemia
+Epithelioid Leiomyoma
+Erythroblastic Anemia
+Erythrocyte Inclusion
+Esthesioneuroblastoma
+Experimental Hepatoma
+Experimental Neoplasm
+Fallopian Tube Cancer
+Fanconi Panmyelopathy
+Fibrinogen Deficiency
+Fibrosarcomatous DFSP
+Genito-urinary Cancer
+Giant Cell Carcinomas
+Giant Osteoid Osteoma
+Goblet Cell Carcinoid
+Gorlin-Goltz Syndrome
+Grade III Astrocytoma
+Granulocytic Leukemia
+Granulosa Cell Cancer
+Helper-Inducer T-Cell
+Hemangio-Endothelioma
+Hematological Disease
+Hemorrhagic Diatheses
+Hemorrhagic Diathesis
+Hepatocellular Cancer
+Hidracanthoma Simplex
+HIV-Related Lymphomas
+Hypogammaglobulinemia
+Hypopharyngeal Cancer
+Hypothalamic Neoplasm

@@ -1,129 +1,7 @@
-Zygomatic Fracture
-Alzheimer's Disease
-Anoxic Brain Damage
-Anterograde Amnesia
-Central Sleep Apnea
-Congenital myopathy
-Dermatopolymyositis
-Drug-induced chorea
-Drug-induced tremor
-Hemicrania continua
-Hemiplegic migraine
-Intraspinal abscess
-Meningeal adhesions
-Monocular Esotropia
-Monocular Exotropia
-Parkinson's Disease
-Senile degeneration
-Subdural Hemorrhage
-Tourette's Disorder
-Atypical facial pain
-Autonomic neuropathy
-Bacterial Meningitis
-Concentric sclerosis
-Congenital Nystagmus
-Degenerative disease
-Dissociative Amnesia
-Immune effector cell
-Intracranial abscess
-Localization-related
-Myasthenic syndromes
-Neuralgic Amyotrophy
-Neurogenic arthritis
-Retrobulbar Neuritis
-Adrenomyeloneuropathy
-Alternating Exotropia
-Ataxic cerebral palsy
-Carotid Sinus Syncope
-Central demyelination
-Cervicogenic Headache
-Demyelinating Disease
-Dissociated Nystagmus
-Drug Induced Myopathy
-Drug induced myotonia
-Familial Dysautonomia
-Frontal Encephalocele
-Hemophilus Meningitis
-Japanese Encephalitis
-Mechanical Strabismus
-Melkersson's syndrome
-Meralgia Paresthetica
-Neoplasm-Related Pain
-Sleep-Related Bruxism
-Spasmodic Torticollis
-Vascular parkinsonism
-Arnold-Chiari Syndrome
-Cranial Nerve Disorder
-Drug-Induced Akathisia
-Intercostal neuropathy
-KCNQ2-related epilepsy
-Lambert-Eaton Syndrome
-Mononeuritis Multiplex
-Nonpyogenic meningitis
-Powassan Virus Disease
-Transient Tic Disorder
-Tuberculous Meningitis
-Varicella Encephalitis
-Athetoid Cerebral Palsy
-Australian Encephalitis
-California Encephalitis
-Carotid artery syndrome
-Cerebral Cryptococcosis
-Cerebrovascular Disease
-Cervical root disorders
-Clonic hemifacial spasm
-Conductive Hearing Loss
-Fatal Familial Insomnia
-Geniculate Ganglionitis
-Inclusion Body Myositis
-Neurocognitive Disorder
-Obstructive Sleep Apnea
-Occipital Encephalocele
-Orthostatic Hypotension
-Pneumococcal Meningitis
-Posterior cord syndrome
-Spinal Muscular Atrophy
-Thoracic root disorders
-Zellweger-Like Syndrome
-Alcoholic Polyneuropathy
-Cerebral Atherosclerosis
-Congenital Hydrocephalus
-Congenital Toxoplasmosis
-Genetic torsion dystonia
-Hereditary Optic Atrophy
-Internal Ophthalmoplegia
-Juvenile Dermatomyositis
-Meningococcal Meningitis
-Metabolic Encephalopathy
-Persistent migraine aura
-Progressive Bulbar Palsy
-Sleep related leg cramps
-Streptococcal meningitis
-Transient Global Amnesia
-Benign shuddering attacks
-Classical Phenylketonuria
-Conus Medullaris Syndrome
-Convergence Insufficiency
-Critical illness myopathy
-Episodic Cluster Headache
-Ischemic Optic Neuropathy
-Multi-system degeneration
-Myalgic Encephalomyelitis
-Myotonic Chondrodystrophy
-Obstructive Hydrocephalus
-Staphylococcal meningitis
-Toxic myoneural disorders
-Wernicke's Encephalopathy
-Absence epileptic syndrome
-Adult-onset leukodystrophy
-Cerebellar stroke syndrome
-Epileptic seizures related
-Hallervorden-Spatz Disease
 Lumbosacral root disorders
 Postviral Fatigue Syndrome
 Sensorineural Hearing Loss
 von Hippel-Lindau Syndrome
-Benign recurrent meningitis
 Communicating Hydrocephalus
 Drug induced acute dystonia
 Drug-induced polyneuropathy
@@ -152,7 +30,6 @@ Spastic hemiplegia affecting
 X-Linked Myotubular Myopathy
 Bacterial meningoencephalitis
 Early Onset Cerebellar Ataxia
-Familial Motor Neuron Disease
 Hereditary Spastic Paraplegia
 Idiopathic orofacial dystonia
 Postencephalitic Parkinsonism
@@ -161,7 +38,6 @@ Sleep related hypoventilation
 Subacute Necrotizing Myelitis
 X-Linked Adrenoleukodystrophy
 Episodic Paroxysmal Hemicrania
-Episodic tension-type headache
 Limb-Girdle Muscular Dystrophy
 Malignant neuroleptic syndrome
 Neonatal Cerebral Leukomalacia
@@ -186,13 +62,11 @@ Spastic hemiplegic cerebral palsy
 Traumatic Subarachnoid Hemorrhage
 Variant Creutzfeldt-Jakob Disease
 Arthropod-Borne Viral Encephalitis
-Posterior Cerebral Artery Syndrome
 Russian Spring-Summer Encephalitis
 Transient cerebral ischemic attack
 Megalencephalic leukoencephalopathy
 Short lasting neuralgiform headache
 Spastic quadriplegic cerebral palsy
-Central Auditory Processing Disorder
 Progressive External Ophthalmoplegia
 Transient Neonatal Myasthenia Gravis
 Lafora Progressive Myoclonus Epilepsy
@@ -205,23 +79,19 @@ Posterior Reversible Encephalopathy Syndrome
 Postinfectious acute disseminated encephalitis
 LMNB1-related autosomal dominant leukodystrophy
 Postimmunization acute disseminated encephalitis
-Polio
 Tick-Borne Encephalitis
 Venezuelan Equine Encephalitis
 ALD
 BSE
 CJD
-DAI
 EAN
 JME
-NF1
-NF2
 PVS
 RSD
 TGA
-Tic
 Axon
 CPEO
+DAIs
 FTLD
 Glia
 GSD2
@@ -243,7 +113,6 @@ CLN4A
 CLN4B
 CMT4f
 Comas
-Cones
 DDPAC
 DLPFC
 DOESs
@@ -296,13 +165,14 @@ HYPOPP
 Idiocy
 LGMD2D
 LGMD2K
+Manias
 MDDGA1
 Myelin
 Myelon
 NBIA2A
-Neuron
 Phoria
 Plegia
+Polios
 Squint
 Acrania
 Amentia
@@ -324,27 +194,24 @@ HSAN IV
 HSN-III
 HyperPP
 HYPOKPP
-LH Cell
 Lockjaw
-MuSK MG
 Neurite
 Pareses
 Spastic
-Strokes
 Synapse
+Tremors
+Amnesias
 Apoplexy
 Cacosmia
 CADASILM
 Caudatus
 Claustra
-CNS Cyst
 Comatose
 Dendrite
 Dyslalia
 Dysnomia
 Dysosmia
 Endbrain
-Fainting
 Fornices
 FSH Cell
 FTD-PGRN
@@ -353,7 +220,6 @@ HPG Axis
 HSAN III
 HyperKPP
 Hyposmia
-Jet Lags
 Kymatism
 Lamina 1
 Lamina 2
@@ -363,7 +229,6 @@ Lamina I
 Lobule 9
 Midbrain
 Narcosis
-Nerve Xs
 Numbness
 Pallidum
 SCN Cell
@@ -371,6 +236,7 @@ Sialuria
 Tanycyte
 Toruloma
 TSH Cell
+Vertigos
 Acalculia
 Akathisia
 Allodynia
@@ -380,14 +246,14 @@ Asterixis
 Astrocyte
 Astroglia
 Ballismus
-Brain TIA
 Brainstem
 Cerebella
+CNS Cysts
 Dementias
 DIDMOADUD
-Duck Gait
 Dysacusis
 Dyschiria
+Dyslexias
 Dysmetria
 Dyspraxia
 Dyssomnia
@@ -398,6 +264,7 @@ Glia Cell
 Hindbrain
 Hypomania
 Hypotonia
+Insomnias
 Isocortex
 Lamina II
 Lamina IV
@@ -407,11 +274,8 @@ Luys Body
 Macropsia
 Micropsia
 Mongolism
-Motor Tic
 Myelocele
 Nerve IVs
-Nerve VIs
-Nerve XII
 Nerve XIs
 Neuropile
 Paracusis
@@ -424,14 +288,12 @@ Subiculum
 Tetanilla
 Trisomy G
 Tuft Cell
-Vocal Tic
 Adie Pupil
 Allochiria
 Allocortex
 Ammon Horn
 Anochlesia
 Cluttering
-Coma Vigil
 Convulsion
 Craniocele
 Dysglossia
@@ -440,7 +302,6 @@ Encephalon
 Epineurium
 Erbs Palsy
 Fibrositis
-Foot Drops
 Glial Cell
 Hemianopia
 HSN Type I
@@ -453,15 +314,15 @@ Hypophysis
 Interbrain
 Lactotroph
 Lamina III
-Limb Cramp
 Logagnosia
 Logamnesia
 Macrogyria
 Motoneuron
+Motor Tics
 Neopallium
 Nerve IIIs
-Nerve Nets
 Nerve VIIs
+Nerve XIIs
 Neurodynia
 Neurolemma
 Nociceptor
@@ -470,12 +331,12 @@ Pachygyria
 Papillitis
 Paracousis
 Phantosmia
+Pia Maters
 Praecuneus
 Presyncope
 Pseudocoma
 Pyknolepsy
 Rhinolalia
-Rigid Gait
 Sialidosis
 SII Cortex
 Stammering
@@ -483,26 +344,21 @@ Synkineses
 Taylor FCD
 Thyrotroph
 Vagal Body
+Vocal Tics
 ACA Infarct
 Adies Pupil
 Agrammatism
 Ammons Horn
-ANS Disease
 Axonotmeses
 Axonotmesis
-Bells Palsy
 Brain Deads
-Brain Stems
 Brocas Area
 C-C Fistula
 Carotid Web
 Cephalocele
 Cleft Spine
-CNS Disease
 CRPS Type I
 Deaf Mutism
-Dorsal Horn
-Dorsal Root
 Dysarthosis
 Dysesthesia
 Dyssynergia
@@ -512,7 +368,6 @@ Erb's Palsy
 Etat Marbre
 Exencephaly
 Febrile Fit
-Fine Tremor
 Formication
 FTLD-17 GRN
 GABA Neuron
@@ -524,7 +379,6 @@ Hemiballism
 Hemipareses
 Hemiparesis
 Heschl Gyri
-Hind Brains
 HMSN Type I
 HMSN Type V
 HSAN Type I
@@ -541,26 +395,16 @@ Isocortices
 Kuf Disease
 Lamina VIII
 Limb Ataxia
-Limb Tremor
 Logasthenia
-Lumbar Cord
-Manic State
 MCA Infarct
 Megacephaly
 Melanotroph
-Merkel Cell
 Monopareses
 Monoparesis
-Muller Cell
 Neocortices
-Nerve Pains
-Neural Lobe
 Neurofibril
 Neurotmeses
 Neurotmesis
-Open Spines
-Optic Discs
-Optic Disks
 Oxyesthesia
 Pachymeninx
 Paleocortex
@@ -577,8 +421,6 @@ Pure Alexia
 Radial Glia
 Radiculitis
 Raphe Ponti
-Rest Tremor
-Retinal Rod
 S1 Cortices
 S2 Cortices
 Sacral Cord
@@ -600,7 +442,6 @@ Area Dentata
 Atypical PKU
 Axon Hillock
 Baroreceptor
-Basal Nuclei
 Bewilderment
 Body of Luys
 Bradykinesia
@@ -613,9 +454,7 @@ Broca's Area
 Buccal Nerve
 Bulbar Palsy
 Bulbar Polio
-Central Lobe
 Charcot Gait
-Choked Disks
 CNS Neoplasm
 Colloid Cyst
 Color Anomia
@@ -634,22 +473,15 @@ Elevated ICP
 Emerinopathy
 Esodeviation
 Exodeviation
-Facial Palsy
 Falx Cerebri
 Feer Disease
-Fixed Pupils
-Fra Syndrome
-Frontal Gait
+Fine Tremors
 Fukuyama CMD
 Gestural Tic
-Gray Matters
-Grey Matters
-Guam Disease
 Gyrus Rectus
 Habit Chorea
 Head Traumas
 Hematomyelia
-Hepatic Coma
 Heschl Gyrus
 Heschls Gyri
 Heterophoria
@@ -666,22 +498,18 @@ ICP Increase
 Ideaesthesia
 Infundibulum
 Kufs Disease
+Limb Tremors
 Luft Disease
 Luys Nucleus
 MEB Syndrome
 Metathalamus
 Mononeuritis
 Motor Ataxia
-Motor Neuron
-Motor Strips
 Myodystrophy
-Nerve Tremor
 Nervus Vagus
 Olivary Body
 Optic Glioma
-Optic Nerves
 Optic Tectum
-Optic Tracts
 Oral Apraxia
 Orbital Gyri
 Otic Ganglia
@@ -697,39 +525,29 @@ Pupillotonia
 Purkyne Cell
 Rachischises
 Rachischisis
-Radial Palsy
 Rectal Gyrus
 Rectus Gyrus
-Reeling Gait
 Renshaw Cell
-Retinal Cone
+Rest Tremors
 Ring Scotoma
 Rod Myopathy
 Schwann Cell
 SII Cortices
-Small Pupils
+Sleep Apneas
 Solar Plexus
 Spasmophilia
 Spastic Gait
-Spinal Cords
-Spinal Roots
 Taylor's FCD
 Tectal Plate
 Time Agnosia
-Tumor Royale
 Udd Myopathy
-Ventral Root
 VHL Syndrome
 Vidian Nerve
 VKH Syndrome
 WAGR Complex
-Writer Cramp
 3rd Ventricle
 4th Ventricle
 5p- Syndromes
-Absent Reflex
-Action Tremor
-Acute Strokes
 Adhalinopathy
 Algodystrophy
 Alper Disease
@@ -737,11 +555,9 @@ Amacrine Cell
 Angular Gyrus
 Aortic Glomus
 Archistriatum
-Auditory Area
 Axon Terminal
 Bergmann Glia
 Bifid Cranium
-Brain Cancers
 Brain Embolus
 Brain Fimbria
 Brain Hypoxia
@@ -751,12 +567,9 @@ Broca Aphasia
 Brocas Region
 CACH Syndrome
 Carotid Ulcer
-Central Apnea
 Charcots Gait
 Chromesthesia
 Citrullinuria
-CNS Infection
-Coarse Tremor
 Coma Vigilans
 Cornea Injury
 Cranial Nerve
@@ -768,25 +581,21 @@ Danon Disease
 Demyelination
 Deutan Defect
 Devic Disease
-Duane Anomaly
 Ectopic Pupil
 Erb Paralyses
 Erb Paralysis
-Facial Nerves
 Feers Disease
 Fibular Nerve
-Floppy Muscle
-Frey Syndrome
 Glomus Vagale
 Hallucination
 Hemiballismus
+Hepatic Comas
 Heschl's Gyri
 Heschls Gyrus
 HIV Dementias
 HMSN Type III
 HMSN Type VII
 HSAN Type III
-Hurst Disease
 Hypermyotonia
 Hyperreflexia
 ICP Elevation
@@ -802,19 +611,14 @@ Lobar Atrophy
 Lufts Disease
 Lumbar Plexus
 Lunate Sulcus
-Manic Episode
-Median Nerves
 Megalocephaly
-Memory Losses
-Mental Nerves
-Mirror Neuron
 Mixed Aphasia
 Monro Foramen
 Morvan Chorea
 Motor Aphasia
 Motor Apraxia
-Muscle Tremor
 Myelosyphilis
+Nerve Tremors
 Neuromyotonia
 Neuroreceptor
 Nissl Granule
@@ -828,8 +632,6 @@ Paleostriatum
 Parencephalon
 Pars Laterali
 Pelvic Plexus
-Phantom Limbs
-Phantom Pains
 Pinealocytoma
 Pineoblastoma
 Piriform Area
@@ -852,31 +654,23 @@ Rett Disorder
 Rubral Tremor
 Sacral Plexus
 Salla Disease
-Scissors Gait
 Senile Chorea
 Senile Tremor
 Septal Region
-Sleep Inertia
 Sleeplessness
-Static Tremor
 Sudek Atrophy
 Syringomyelus
 Tarui Disease
-TB Meningitis
-Thoracic Cord
 Tic Doloureux
-Tonic Seizure
-Transient Tic
 Tritan Defect
 Unsteady Gait
-White Matters
 WNV Infection
 Word Deafness
-Writers Cramp
 X-Linked CdLS
 Abducens Palsy
 Abducent Nerve
 ACA Infarction
+Action Tremors
 Allachesthesia
 Alper Syndrome
 Amnestic State
@@ -884,33 +678,24 @@ Amyloidosis VI
 Anomic Aphasia
 Aprosencephaly
 Area Preoptica
-ASA Deficiency
-ASL Deficiency
 ASM Deficiency
-ASP Deficiency
 Astroglia Cell
 Ataxia of Gait
 Ataxic Aphasia
 Athetotic Gait
 Atonic Seizure
-Auditory Nerve
 Azorean Ataxia
 Batten Disease
-Becker Disease
-Berry Aneurysm
-BH4 Deficiency
 Brachia Pontis
-Brain Aneurysm
 Brain Embolism
 Brain Fornices
 Brain Neoplasm
 Brain Thrombus
-Broadened Gait
 Broca's Region
 Calleja Islets
 CAVE Complices
 Celiac Ganglia
-Central Nuclei
+Central Apneas
 Cerebral Crura
 Cerebromalacia
 Charcot's Gait
@@ -919,29 +704,25 @@ Cingulate Area
 Cingulate Body
 Clonic Seizure
 CNS Vasculitis
+Coarse Tremors
 Coccygeal Cord
 Coeliac Plexus
-Cones and Rods
 Corneal Damage
 Corneal Trauma
 Cornu Anterius
 Corpus Allatum
 Corpus Pineale
 Cortex Cerebri
-Cortical Plate
 Crural Pareses
 Crural Paresis
 CSF Rhinorrhea
 Cuneate Lobule
-Deformed Pupil
 Deiter Nucleus
 Dentate Fascia
 Devic Syndrome
 Devics Disease
 Disuse Atrophy
 Doose Syndrome
-Drop Foot Gait
-Duane Syndrome
 Dupre Syndrome
 Effort Syncope
 Epidural Tumor
@@ -954,14 +735,12 @@ Fimbria-Fornix
 Finger Agnosia
 Fluent Aphasia
 Focal Dystonia
-Focal Epilepsy
 Focal Myositis
 Forel Field H1
 Forel Field H2
 Fornix-Fimbria
 FRAXA Syndrome
 FRAXE Syndrome
-Frontal Cortex
 Frontal Sulcus
 Fusiform Gyrus
 GAA Deficiency
@@ -971,7 +750,6 @@ Galactosemia 3
 GBA Deficiency
 Gehrig Disease
 GLA Deficiency
-Global Amnesia
 Global Aphasia
 Glycogenosis 2
 Glycogenosis 7
@@ -983,14 +761,11 @@ Hakim Syndrome
 HARD Syndromes
 Hepatic Stupor
 Heschl's Gyrus
-Horton Disease
-Hurst Syndrome
 Hursts Disease
 Hyperlysinemia
 Hypsarrhythmia
 Incoordination
 Insula of Reil
-Insular Region
 Jargon Aphasia
 Jerk Nystagmus
 Kearn Syndrome
@@ -998,3 +773,228 @@ Klumpkes Palsy
 Lacunar Stroke
 Lebers Disease
 Leighs Disease
+Lichtheim Sign
+Lindau Disease
+Lissencephalia
+Lobus Anterior
+Lobus Limbicus
+Lobus Nervosus
+Locus Ceruleus
+Luft's Disease
+Mamillary Body
+Marginal Gyrus
+Masseter Spasm
+MCA Infarction
+Menkes Disease
+Metamorphopsia
+Micropolygyria
+Midbrain Raphe
+Midbrain Tumor
+Morvan Disease
+Morvans Chorea
+Motor Neuritis
+Muscle Atrophy
+Muscle Pareses
+Muscle Paresis
+Muscle Tremors
+Muscular Spasm
+Myoclonic Jerk
+Myodystrophica
+Myotonic Pupil
+Nervus Abducen
+Nervus Faciali
+Nervus Opticus
+Nodose Ganglia
+Occluded Pupil
+Olfactory Fila
+Olivary Nuclei
+Oral Dyspraxia
+Organic Mutism
+Pagon Syndrome
+PAH Deficiency
+Pars Orbitalis
+PCA Infarction
+PDH Deficiency
+Pectoral Nerve
+Perforant Path
+Periallocortex
+Perineal Nerve
+Perlia Nucleus
+Peroneal Palsy
+Pompes Disease
+Pons Tegmentum
+Pressoreceptor
+Pretectal Area
+Pseudodystonia
+Pseudomyotonia
+Pykno-Epilepsy
+Pyramidal Cell
+Quadrantanopia
+Ranviers Nodes
+Retts Syndrome
+Rhinencephalon
+Royer Syndrome
+Satellite Glia
+Schwann Sheath
+Sector Scotoma
+Sensory Ataxia
+Septum Lucidum
+Sialolipidosis
+Sleep Hypopnea
+Sleep Inertias
+Spasmus Nutans
+Spinal Ganglia
+Spiral Ganglia
+Static Tremors
+Straight Gyrus
+Striate Cortex
+Sturge Disease
+Sudeks Atrophy
+Supine Syncope
+Swifts Disease
+Tabes Spinalis
+Taruis Disease
+Temporal Gyrus
+Thermoreceptor
+Tic Douloureux
+Toxic Myopathy
+Tractus Optici
+Transient Tics
+Truncal Ataxia
+Ulnar Neuritis
+Verbal Apraxia
+Voice Fatigues
+WAGR Complices
+Wernickes Area
+Widebased Gait
+Wrisberg Nerve
+X-Linked CdLSs
+Zona Spongiosa
+Acquired Alexia
+ACY2 Deficiency
+Adenohypophyses
+Adenohypophysis
+Adie's Syndrome
+Afferent Neuron
+Ageusic Aphasia
+Akinetic Autism
+Alper's Disease
+Alpers Syndrome
+Alpers' Disease
+Amnesic Aphasia
+Amygdaloid Body
+Annectant Gyrus
+Annular Nucleus
+Antons Syndrome
+Antopol Disease
+Apraxia of Gait
+Arachnoid Mater
+Arcuate Nucleus
+Arcuate Scotoma
+ARG1 Deficiency
+ARSA Deficiency
+ASPA Deficiency
+Astroglial Cell
+Atonic Epilepsy
+Autonomic Nerve
+Azorean Disease
+Basis Pedunculi
+BCKD Deficiency
+Berry Aneurysms
+Beuren Syndrome
+Bjerrum Scotoma
+Brachium Pontis
+Brain Aneurysms
+Brain Metastase
+Brain Swellings
+Brainstem Tumor
+Broca Dysphasia
+Brodmann Area 1
+Brodmann Area 2
+Brodmann Area 3
+Brodmann Area 4
+Brodmann Area 5
+Brodmann Area 6
+Brodmann Area 7
+Brodmann Area 8
+Brodmann Area 9
+Calleja Islands
+Capsula Externa
+Capsula Interna
+Caveolated Cell
+Celiac Ganglion
+Central Scotoma
+Cerebellar Gait
+Cerebral Emboli
+Charcot Disease
+Chemke Syndrome
+Chiasma Opticum
+Chorea Disorder
+Chorea Syndrome
+Chorioid Plexus
+Cingulate Gyrus
+Citrullinemia 1
+Clarkes Columns
+Clarkes Nucleus
+Classic Apraxia
+Cochlear Nuclei
+Conus Medullari
+Conus Terminali
+Cortex Cerebrus
+Cranial Nerve I
+Cranial Nerve V
+Cranial Nerve X
+Cranium Bifidum
+CSF Hypovolemia
+Cuneus Cortices
+Deiters Nucleus
+Dendritic Spine
+Dentate Nucleus
+Devic's Disease
+Devics Syndrome
+DHPR Deficiency
+Duanes Syndrome
+Dupres Syndrome
+Dyscoordination
+Efferent Neuron
+Elective Mutism
+Entorhinal Area
+Fabry's Disease
+Facial Neuritis
+Farbers Disease
+Fasciolar Gyrus
+Febrile Seizure
+Fila Olfactoria
+Filum Terminale
+Folling Disease
+Forels Field H1
+Forels Field H2
+GALC Deficiency
+GALK Deficiency
+GALT Deficiency
+Gasser Ganglion
+Gehrigs Disease
+GLB1 Deficiency
+Global Amnesias
+Glomus Aorticum
+Gyrus Angularis
+Gyrus Orbitalis
+Hakims Syndrome
+Hemiplegic Gait
+HexA Deficiency
+HiB Meninigitis
+Hortons Disease
+Hypersomnolence
+Infantile Spasm
+Kearns Syndrome
+Klumpke's Palsy
+Krabbes Disease
+Krause End Bulb
+Lacunar Infarct
+Laryngeal Nerve
+Leber's Disease
+Leudet Tinnitus
+Lichtheims Sign
+Lindaus Disease
+Lissencephaly 1
+Lobus Frontalis

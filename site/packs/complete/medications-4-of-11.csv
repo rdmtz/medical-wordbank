@@ -1,53 +1,3 @@
-diflorasone diacetate
-doxepin hydrochloride
-emedastine difumarate
-erythromycin estolate
-erythromycin stearate
-esmolol hydrochloride
-estradiol hemihydrate
-ferric carboxymaltose
-fesoterodine fumarate
-fludarabine phosphate
-flumethasone pivalate
-follitropin alfa/beta
-fosamprenavir calcium
-fostamatinib disodium
-Gallium Citrate Ga 67
-gemifloxacin mesylate
-gemtuzumab ozogamicin
-gilteritinib fumarate
-glutathione disulfide
-haloperidol decanoate
-ibrexafungerp citrate
-imlunestrant tosylate
-inotuzumab ozogamicin
-insulin glargine-aglr
-insulin glargine-aldy
-insulin glargine-yfgn
-iothalamate meglumine
-isoproterenol sulfate
-larotrectinib sulfate
-levalbuterol tartrate
-levallorphan tartrate
-levamlodipine maleate
-loteprednol etabonate
-lumateperone tosylate
-magnesium trisilicate
-mephentermine sulfate
-mesoridazine besylate
-methacholine chloride
-methantheline bromide
-methenamine hippurate
-motixafortide acetate
-mycophenolate mofetil
-netarsudil dimesylate
-nitrofurantoin sodium
-norethindrone acetate
-omadacycline tosylate
-oseltamivir phosphate
-pancrelipase (amylase
-paramethasone acetate
-peginterferon alfa-2a
 peginterferon alfa-2b
 peginterferon beta-1a
 pegulicianine acetate
@@ -69,7 +19,6 @@ simethicone-cellulose
 sitagliptin phosphate
 sodium chromate cr-51
 sodium phenylbutyrate
-sodium phosphate p-32
 solifenacin succinate
 sotalol hydrochloride
 sumatriptan succinate
@@ -149,7 +98,6 @@ osilodrostat phosphate
 ozanimod hydrochloride
 paliperidone palmitate
 pemetrexed dipotassium
-penicillin v potassium
 phenyl aminosalicylate
 pitavastatin magnesium
 prazosin hydrochloride
@@ -496,7 +444,6 @@ anisotropine methylbromide
 bendamustine hydrochloride
 besifloxacin hydrochloride
 betamethasone dipropionate
-cellulose sodium phosphate
 clomipramine hydrochloride
 copanlisib dihydrochloride
 daridorexant hydrochloride
@@ -635,7 +582,6 @@ meclocycline sulfosalicylate
 metoclopramide hydrochloride
 ropeginterferon alfa-2b-njft
 sodium polystyrene sulfonate
-sterile water for irrigation
 technetium tc-99m depreotide
 trientine tetrahydrochloride
 tripelennamine hydrochloride
@@ -776,35 +722,25 @@ technetium tc-99m pyro/trimeta phosphates kit
 amphetamine aspartate/dextroamphetamine sulfate
 conjugated estrogens/medroxyprogesterone acetate
 technetium tc-99m sodium pertechnetate generator
-Air
 Avc
 Bss
 Fml
 Gvs
-Hms
 Ibu
-K+8
-Nix
 Ocl
 Pbz
 Pce
 Qwo
 Sps
-Ssd
-Tao
 Ulo
 Yaz
 Alli
 Alyq
-Amen
 Axid
 Azor
-Cu-7
-Dial
 Doca
 Duac
 Edex
-Ella
 Emla
 Eryc
 Evdi
@@ -816,11 +752,9 @@ Ifex
 Ismo
 Ivra
 Izba
-K+10
 Kyra
 Luzu
 Mili
-Muse
 Ofev
 Ogen
 Olux
@@ -840,8 +774,6 @@ Xepi
 Ziac
 Zide
 Zmax
-8-mop
-A/t/s
 Aceon
 Actiq
 Adbry
@@ -878,7 +810,6 @@ Beyaz
 Bicnu
 Bidil
 Bkemv
-Botox
 Bucet
 Calan
 Capex
@@ -924,8 +855,6 @@ Giazo
 Glydo
 Gynix
 Halog
-Hc #1
-Hc #4
 Hicon
 Hivid
 Hulio
@@ -937,7 +866,6 @@ Iplex
 Iquix
 Ixifi
 Jalyn
-K-tab
 Ketek
 Kuvan
 Kwell
@@ -951,9 +879,6 @@ Luvox
 Luxiq
 Lygen
 Mavik
-Md-50
-Md-60
-Md-76
 Metra
 Midol
 Miebo
@@ -963,7 +888,6 @@ Mvasi
 Myfed
 Naqua
 Neffy
-Nikki
 Nityr
 Omvoh
 Onmel
@@ -981,7 +905,6 @@ Paser
 Phexx
 Pivya
 Povan
-Q-pam
 Qdolo
 Qlosi
 Qnasl
@@ -998,3 +921,80 @@ Rufen
 Serax
 Sheur
 Siliq
+Skyla
+Slynd
+Sosol
+Sprix
+Sular
+Sulla
+Sutab
+Syeda
+Symfi
+Taltz
+Tarka
+Taxol
+Temaz
+Tenex
+Teril
+Ticar
+Tigan
+Tolak
+Tpoxx
+Trest
+Tylox
+Urese
+Uzedy
+Vanos
+Vevye
+Vexol
+Vfend
+Videx
+Vioxx
+Vituz
+Vonjo
+Vosol
+Vpriv
+Vtama
+Vuity
+Vumon
+Vyduo
+Vyloy
+Wakix
+Wilpo
+Wymox
+Wyost
+Xbryk
+Xgeva
+Xromi
+Xtoro
+Xyrem
+Xywav
+Xyzal
+Yaela
+Yonsa
+Yutiq
+Zagam
+Zerit
+Ziana
+Zilxi
+Zimhi
+Zingo
+Zomig
+Zosyn
+Zyban
+Zyflo
+Zylet
+Zymar
+Zynyz
+Abanta
+Abreva
+Acanya
+Acilac
+Acthar
+Actron
+Acular
+Aczone
+Adagen
+Adalat
+Adphen
+Adquey

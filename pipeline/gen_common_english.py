@@ -21,20 +21,48 @@ the artifact, so the pipeline itself stays stdlib-only and reproducible.
 
 from __future__ import annotations
 
-import csv
+
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MASTER = ROOT / "output" / "master" / "medical-wordbank-master.csv"
+sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "pipeline"))
+
 OUT = ROOT / "data" / "curated" / "common_english.txt"
 
 # Tuning knob. 3.5 removes clearly-common words (pneumonia 3.74, artery 3.65,
 # brace 3.72) while keeping the moderately-technical ones (cholera 3.29,
 # meningitis 3.20, carcinoma 3.15). Lower it to ~3.0 for a stricter,
 # "specialty-only" list; raise it to be more permissive.
-THRESHOLD = 3.5
+THRESHOLD = 3.0
+
+
+def _raw_tokens() -> set[str]:
+    """Every token the PARSERS produce, before any filtering.
+
+    Critically this scans raw parser output, not the built master. Scanning the
+    master would be self-defeating: a word already dropped ("fear") no longer
+    appears there, so it would fall out of this list and sneak straight back in
+    on the next rebuild. Ask the sources, not the survivors.
+    """
+    import importlib
+
+    from build_master import SOURCES
+
+    tokens: set[str] = set()
+    for module_name, func_name, arg in SOURCES:
+        if not Path(arg).exists():
+            print(f"  skip {module_name}: missing {arg}")
+            continue
+        mod = importlib.import_module(module_name)
+        for rec in getattr(mod, func_name)(arg):
+            for t in re.split(r"[^A-Za-z]+", rec.term):
+                if t:
+                    tokens.add(t.lower())
+    return tokens
 
 
 def main() -> None:
@@ -43,11 +71,7 @@ def main() -> None:
     except ImportError:
         sys.exit("wordfreq not installed. See this file's docstring.")
 
-    tokens: set[str] = set()
-    for r in csv.DictReader(open(MASTER, encoding="utf-8")):
-        for t in re.split(r"[^A-Za-z]+", r["term"]):
-            if t:
-                tokens.add(t.lower())
+    tokens = _raw_tokens()
 
     common = sorted(t for t in tokens if zipf_frequency(t, "en") >= THRESHOLD)
     header = (

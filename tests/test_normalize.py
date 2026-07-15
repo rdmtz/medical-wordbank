@@ -67,15 +67,32 @@ class OrdinaryEnglishFilter(unittest.TestCase):
                   "atrial fibrillation", "Pseudopseudohypoparathyroidism"]:
             self.assertFalse(is_ordinary_english(self._rec(w)), f"should keep: {w!r}")
 
-    def test_exempts_required_and_proper_nouns(self):
+    def test_no_exemption_for_common_drugs_or_eponyms(self):
+        # The bar is uniqueness, with no special pleading: a common drug goes
+        # even though it's a Top-250 drug, and an eponym whose every word is
+        # ordinary ("Bell palsy") goes too — neither teaches the recognizer
+        # anything it doesn't already have.
         from pipeline.normalize import is_ordinary_english
-        # aspirin is ordinary English BUT explicitly required (ClinCalc Top 250)
-        self.assertFalse(is_ordinary_english(
+        self.assertTrue(is_ordinary_english(
             self._rec("aspirin", category="medications", source="Drugs@FDA|ClinCalc Top 250")))
-        # brand names, abbreviations and eponyms are exempt by construction
-        self.assertFalse(is_ordinary_english(self._rec("Advil", category="medications", brand=True)))
+        self.assertTrue(is_ordinary_english(self._rec("Bell palsy", category="eponyms")))
+        # ...but a drug the recognizer actually fumbles stays, Top 250 or not
+        self.assertFalse(is_ordinary_english(
+            self._rec("metoprolol", category="medications", source="ClinCalc Top 250")))
+
+    def test_abbreviations_are_the_one_exemption(self):
+        # "BID" is not the word "bid": speech-to-text will never emit the
+        # capitalised form, so it IS new information.
+        from pipeline.normalize import is_ordinary_english
+        self.assertFalse(is_ordinary_english(self._rec("BID", category="abbreviations")))
         self.assertFalse(is_ordinary_english(self._rec("MI", category="abbreviations")))
-        self.assertFalse(is_ordinary_english(self._rec("Bell palsy", category="eponyms")))
+
+    def test_phrase_kept_only_if_some_word_is_unique(self):
+        from pipeline.normalize import is_ordinary_english
+        # every word ordinary -> nothing new -> drop
+        self.assertTrue(is_ordinary_english(self._rec("heart failure")))
+        # one unfamiliar word -> earns its place
+        self.assertFalse(is_ordinary_english(self._rec("atrial fibrillation")))
 
 
 class NormalizePass(unittest.TestCase):
@@ -84,16 +101,16 @@ class NormalizePass(unittest.TestCase):
 
     def test_drops_plural_when_singular_present(self):
         recs = [self._rec("Resorption"), self._rec("Resorptions"),
-                self._rec("Leukemia"), self._rec("Leukemias")]
+                self._rec("Pheochromocytoma"), self._rec("Pheochromocytomas")]
         kept, stats = normalize_records(recs)
         terms = {r.term for r in kept}
-        self.assertEqual(terms, {"Resorption", "Leukemia"})
+        self.assertEqual(terms, {"Resorption", "Pheochromocytoma"})
         self.assertEqual(stats["plural_dupes"], 2)
 
     def test_keeps_standalone_plural_with_no_singular(self):
-        # "Measles" has no "Measle" in the corpus -> must survive
-        kept, _ = normalize_records([self._rec("Measles"), self._rec("Mumps")])
-        self.assertEqual({r.term for r in kept}, {"Measles", "Mumps"})
+        # "Ascites" has no "Ascite" in the corpus -> must survive
+        kept, _ = normalize_records([self._rec("Ascites"), self._rec("Mumps")])
+        self.assertEqual({r.term for r in kept}, {"Ascites", "Mumps"})
 
     def test_rejects_and_strips(self):
         recs = [self._rec("Skate (Fish)", category="microbiology"),
@@ -109,11 +126,11 @@ class NormalizePass(unittest.TestCase):
     def test_dedupe_keeps_first_surface_but_merges_provenance(self):
         # First record wins the surface form and category; the duplicate's
         # provenance is absorbed, not discarded.
-        recs = [self._rec("Cholera", source="MeSH"),
-                self._rec("cholera", source="ICD-10-CM")]
+        recs = [self._rec("Cholecystectomy", source="MeSH"),
+                self._rec("cholecystectomy", source="ICD-10-CM")]
         kept, _ = normalize_records(recs)
         self.assertEqual(len(kept), 1)
-        self.assertEqual(kept[0].term, "Cholera")
+        self.assertEqual(kept[0].term, "Cholecystectomy")
         self.assertEqual(kept[0].source, "MeSH|ICD-10-CM")
 
     def test_dedupe_merges_priority_specialty_and_definition(self):

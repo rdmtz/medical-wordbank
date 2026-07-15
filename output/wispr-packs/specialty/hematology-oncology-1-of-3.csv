@@ -70,7 +70,6 @@ Fanconi anemia
 Kaposi sarcoma
 Burkitt lymphoma
 Hodgkin lymphoma
-Kawasaki disease
 DiGeorge syndrome
 Niemann-Pick disease
 Dupuytren contracture
@@ -81,10 +80,9 @@ von Willebrand disease
 Wiskott-Aldrich syndrome
 Zollinger-Ellison syndrome
 Chyle
-Lymph
+Cysts
 Myoma
 Nevus
-Anemia
 Favism
 Glioma
 Lipoma
@@ -92,7 +90,6 @@ Myxoma
 Poroma
 Ranula
 Scurvy
-Spleen
 Vipoma
 Abscess
 Adenoma
@@ -106,16 +103,12 @@ Sarcoma
 Thecoma
 Thymoma
 Chordoma
-Leukemia
-Lymphoma
-Melanoma
 Mucocele
 Odontoma
 Seminoma
 Teratoma
 Acanthoma
 Anaplasia
-Carcinoma
 Cementoma
 Chalazion
 Chondroma
@@ -123,6 +116,7 @@ Cytopenia
 Germinoma
 Granuloma
 Hamartoma
+Jaw Cysts
 Leiomyoma
 Papilloma
 Pinealoma
@@ -130,11 +124,11 @@ Splenosis
 Syringoma
 Adenomyoma
 Angiomyoma
+Bone Cysts
 Branchioma
 Ecchymosis
 Ependymoma
 Gastrinoma
-Heinz Body
 Hemangioma
 Infarction
 Insulinoma
@@ -148,9 +142,7 @@ Sarcoma 37
 Acrospiroma
 Angiolipoma
 Astrocytoma
-Breast Cyst
 Cystadenoma
-Fetal Blood
 Gliosarcoma
 Glucagonoma
 Kernicterus
@@ -216,11 +208,11 @@ Myopericytoma
 Neuroblastoma
 Neurothekeoma
 Osteoblastoma
+Ovarian Cysts
 Paraganglioma
 Pilomatrixoma
 Struma Ovarii
 Synovial Cyst
-Thoracic Duct
 Thrombophilia
 WAGR Syndrome
 Adenocarcinoma
@@ -228,7 +220,6 @@ Angiomyolipoma
 Avian Leukosis
 Carcinogenesis
 Carcinosarcoma
-Carney Complex
 Chondromatosis
 Chondrosarcoma
 Epidermal Cyst
@@ -244,7 +235,6 @@ Klatskin Tumor
 Leiomyomatosis
 Leiomyosarcoma
 Meigs Syndrome
-Mongolian Spot
 Myoepithelioma
 Osteochondroma
 Popliteal Cyst
@@ -277,7 +267,6 @@ Medulloblastoma
 Mesenteric Cyst
 Myofibromatosis
 Palatine Tonsil
-Pancreatic Cyst
 Parovarian Cyst
 Peyer's Patches
 Phyllodes Tumor
@@ -287,7 +276,6 @@ Somatostatinoma
 Splenic Rupture
 Teratocarcinoma
 beta-Thalassemia
-Blood Buffy Coat
 Choledochal Cyst
 Cocarcinogenesis
 Cryoglobulinemia
@@ -308,12 +296,10 @@ Pheochromocytoma
 Proteus Syndrome
 Rhabdomyosarcoma
 Thrombocytopenia
-Wandering Spleen
 Adenomatoid Tumor
 alpha-Thalassemia
 Barrett Esophagus
 Bronchogenic Cyst
-Carcinoma in Situ
 Castleman Disease
 Craniopharyngioma
 delta-Thalassemia
@@ -332,7 +318,6 @@ Oligodendroglioma
 Pancoast Syndrome
 Polycythemia Vera
 Purpura Fulminans
-Sickle Cell Trait
 Thyroglossal Cyst
 Uveoparotid Fever
 Adrenal Rest Tumor
@@ -340,7 +325,6 @@ Agammaglobulinemia
 Bursa of Fabricius
 Carotid Body Tumor
 Cholangiocarcinoma
-Composite Lymphoma
 Cystadenocarcinoma
 Hemangiopericytoma
 Leukemoid Reaction
@@ -357,7 +341,6 @@ Aberrant Crypt Foci
 Adenomyoepithelioma
 Dermatofibrosarcoma
 Febrile Neutropenia
-Granular Cell Tumor
 Heterotaxy Syndrome
 Histiocytic Sarcoma
 Limbic Encephalitis
@@ -367,9 +350,7 @@ Neurofibromatosis 1
 Neurofibromatosis 2
 Osteochondromatosis
 Pelger-Huet Anomaly
-Sentinel Lymph Node
 Thromboinflammation
-Basal Cell Carcinoma
 Denys-Drash Syndrome
 Dysgammaglobulinemia
 Erythrocyte Membrane
@@ -387,11 +368,9 @@ Neoplastic Processes
 Pagetoid Reticulosis
 Platelet-Rich Fibrin
 Platelet-Rich Plasma
-Transfusion Reaction
 Tumor Lysis Syndrome
 Urticaria Pigmentosa
 Eccrine Porocarcinoma
-Factor XII Deficiency
 Fetofetal Transfusion
 Glomus Jugulare Tumor
 Hemoglobin SC Disease
@@ -410,7 +389,6 @@ Biotinidase Deficiency
 Dyskeratosis Congenita
 Endodermal Sinus Tumor
 Eosinophilic Granuloma
-Factor XIII Deficiency
 Gray Platelet Syndrome
 Hypergammaglobulinemia
 Lymphomatoid Papulosis
@@ -418,7 +396,6 @@ Plasmablastic Lymphoma
 Pseudomyxoma Peritonei
 Pseudothrombocytopenia
 Pulmonary Eosinophilia
-22q11 Deletion Syndrome
 Birt-Hogg-Dube Syndrome
 Carcinoid Heart Disease
 Erdheim-Chester Disease
@@ -429,7 +406,6 @@ Pallister-Hall Syndrome
 Adrenocortical Carcinoma
 Bernard-Soulier Syndrome
 Breast Cancer Lymphedema
-Breast Carcinoma In Situ
 Buschke-Lowenstein Tumor
 Chediak-Higashi Syndrome
 Enzootic Bovine Leukosis
@@ -452,7 +428,6 @@ Hermanski-Pudlak Syndrome
 Kasabach-Merritt Syndrome
 Polycystic Ovary Syndrome
 Sertoli-Leydig Cell Tumor
-Small Cell Lung Carcinoma
 T Follicular Helper Cells
 Adenomatous Polyposis Coli
 Common Bile Duct Neoplasms
@@ -511,13 +486,13 @@ Central Nervous System Venous Angioma
 Histiocytic Necrotizing Lymphadenitis
 Jacobsen Distal 11q Deletion Syndrome
 Non-Muscle Invasive Bladder Neoplasms
-Transfusion-Related Acute Lung Injury
 Disseminated Intravascular Coagulation
 Enteropathy-Associated T-Cell Lymphoma
 Immunoglobulin Light-chain Amyloidosis
 Paraneoplastic Cerebellar Degeneration
 Autoimmune Lymphoproliferative Syndrome
 Chemotherapy-Induced Febrile Neutropenia
+Congenital Bone Marrow Failure Syndromes
 Glucosephosphate Dehydrogenase Deficiency
 Growth Hormone-Secreting Pituitary Adenoma
 Angiolymphoid Hyperplasia with Eosinophilia
@@ -535,7 +510,6 @@ IgG
 IgM
 PNP
 APDS
-Cyst
 HPFH
 IHES
 LHES
@@ -549,45 +523,35 @@ HTLV-1
 Bandemia
 Ganglion
 Neoplasm
-Malignant
 Basophilia
-Congenital
 Multifocal
 Pilar Cyst
 Hemorrhagic
 Mediastinal
 Monocytosis
-Sickle-cell
 ABL-negative
 ABL-positive
 ALK-negative
 ALK-positive
 Angiosarcoma
-Hb-C disease
 Hyposplenism
 Desmoid Tumor
 Extranodal NK
 Fibroadenosis
-Hb-SS disease
 Lymphoblastic
-MALT Lymphoma
 Myelofibrosis
 Myelophthisis
 Plasmacytosis
-Solitary Cyst
 Non-follicular
 Pilonidal Cyst
 Sebaceous Cyst
 Sezary disease
 Aplastic Anemia
-B-Cell Lymphoma
 Benign Neoplasm
 Cowden Syndrome
-Genetic anomaly
 Lymphocytopenia
 Myeloid Sarcoma
 Perineural Cyst
-T-Cell Lymphoma
 Waldeyer's ring
 Allergic Purpura
 Enteropathy-type
@@ -608,43 +572,29 @@ Thalassemia Minor
 Coagulation defect
 Corpus Luteum Cyst
 Cyclic neutropenia
-Epstein-Barr Virus
-Malignant Melanoma
 Malignant Neoplasm
-Mast-Cell Leukemia
 Monocytic leukemia
 Nezelof's syndrome
-Nutritional anemia
 Osteomyelofibrosis
 Sarcoid meningitis
-Accidental puncture
 Acquired hemophilia
-Antibody deficiency
 Barrett's Esophagus
 Follicular Lymphoma
-Hairy Cell Leukemia
 Marchiafava-Micheli
 Sarcoid arthropathy
 Sarcoid myocarditis
-Sickle Cell Disease
 Submucous leiomyoma
 Hemorrhagic Disorder
 IgG4-Related Disease
 Intramural leiomyoma
-Liver Cell Carcinoma
-Mantle-Cell Lymphoma
 Non-Hodgkin Lymphoma
-Plasma Cell Leukemia
 Refractory cytopenia
 Subserosal leiomyoma
-Adult T-cell lymphoma
 Ectopic ACTH Syndrome
-Hereditary deficiency
 Hereditary Lymphedema
 Hyperimmunoglobulin E
 Intraductal Carcinoma
 Meckel's Diverticulum
-Merkel Cell Carcinoma
 Monoclonal Gammopathy
 Postprocedural seroma
 Sarcoid iridocyclitis
@@ -654,9 +604,6 @@ Systemic Mastocytosis
 Benign carcinoid tumor
 Cutaneous Mastocytosis
 Delta-beta thalassemia
-Hereditary persistence
-Iron-Deficiency Anemia
-Lambert-Eaton Syndrome
 Sarcoid pyelonephritis
 Atypical Squamous Cells
 Familial erythrocytosis
@@ -677,20 +624,16 @@ Acquired Hemolytic Anemia
 Antiphospholipid antibody
 Combined immunodeficiency
 Cutaneous T-Cell Lymphoma
-Graft-Versus-Host Disease
 Hereditary Elliptocytosis
 Hermansky-Pudlak Syndrome
 Intraoperative hemorrhage
 Malignant carcinoid tumor
 Postprocedural hemorrhage
-Protein deficiency anemia
 Prothrombin gene mutation
 Benign lipomatous neoplasm
 Congenital agranulocytosis
 Idiopathic aplastic anemia
 Malignant Pleural Effusion
-Peripheral T-Cell Lymphoma
-Small cell B-cell lymphoma
 Autoimmune Hemolytic Anemia
 Extramedullary plasmacytoma
 Follicular lymphoma grade I
@@ -708,7 +651,6 @@ Malignant mast cell neoplasm
 Multiple cranial nerve palsy
 Qualitative platelet defects
 Transcobalamin II deficiency
-Diffuse Large B-Cell Lymphoma
 Follicular lymphoma grade III
 Hemoglobin E-beta thalassemia
 Hepatosplenic T-cell lymphoma
@@ -716,7 +658,6 @@ Langerhans Cell Histiocytosis
 Leukocyte adhesion deficiency
 Lymphocyte function antigen-1
 PTEN Hamartoma Tumor Syndrome
-Vitamin B12 deficiency anemia
 Adenosine deaminase deficiency
 Anaplastic Large-Cell Lymphoma
 Familial Adenomatous Polyposis
@@ -728,8 +669,6 @@ Immune Reconstitution Syndrome
 Ruvalcaba-Myhre-Smith Syndrome
 Acquired von Willebrand disease
 Disseminated malignant neoplasm
-Hereditary factor IX deficiency
-Hereditary factor XI deficiency
 Hereditary sideroblastic anemia
 Immune Thrombocytopenic Purpura
 Malignant inflammatory neoplasm
@@ -749,7 +688,6 @@ Lymphocyte-rich Hodgkin lymphoma
 Warm autoimmune hemolytic anemia
 Atypical Chronic Myeloid Leukemia
 Glucose-6-phosphate dehydrogenase
-Hereditary factor VIII deficiency
 Nonfamilial hypogammaglobulinemia
 Polyclonal hypergammaglobulinemia
 Sickle-cell thalassemia beta plus
@@ -780,8 +718,6 @@ Lymphocytic Variant Hypereosinophilic Syndrome
 Subcutaneous panniculitis-like T-cell lymphoma
 Antineoplastic chemotherapy induced pancytopenia
 Immune-mediated heparin-induced thrombocytopenia
-NF1
-NF2
 ANLL
 ATLL
 DCIS
@@ -811,15 +747,14 @@ AML M3
 CFU-GM
 GM-CFU
 HEMPAS
-MEA 2a
-MEA 2b
+Lymphs
 PEComa
 Serums
 Thymus
 Tonsil
 Adenoid
+Anemias
 Angioma
-Cancers
 Dermoid
 Epiloia
 Fibroid
@@ -830,8 +765,6 @@ MEA IIa
 MEA IIb
 MEN IIa
 MEN IIb
-MuSK MG
-NK Cell
 Plasmas
 Adenitis
 Basophil
@@ -839,29 +772,30 @@ CFU-GEMM
 Chalazia
 Chloroma
 CIK Cell
-CNS Cyst
 GEMM-CFU
 Hemocyte
 Hepatoma
 Insuloma
-Jaw Cyst
 LAK Cell
 Monocyte
 NKT Cell
 Platelet
 Tfh Cell
 Blue Nevi
-Bone Cyst
 Breg Cell
 Carcinoid
 Chlorosis
+CNS Cysts
 EHS Tumor
 Halo Nevi
 Hibernoma
 iNKT Cell
+Leukemias
 Leukocyte
 Luteinoma
+Lymphomas
 MAIT Cell
+Melanomas
 Metastase
 Monoblast
 Myelocyte
@@ -874,8 +808,8 @@ Scorbutus
 Synovioma
 Treg Cell
 Adenopathy
-Baker Cyst
 Blue Nevus
+Carcinomas
 Cylindroma
 Eosinophil
 Erythremia
@@ -885,7 +819,6 @@ Hemophilia
 Histiocyte
 Jaagsiekte
 Keratocyst
-Lymph Node
 Lymphatism
 Lymphocyte
 Macrophage
@@ -899,35 +832,28 @@ Oncocytoma
 Otas Nevus
 Plasmacyte
 Schwannoma
-Skin Moles
 Spherocyte
 Type 3 VWD
 Wilm Tumor
 Acanthocyte
 Angiomyxoma
-Anus Cancer
 Astroglioma
+Baker Cysts
 Cholangioma
 Chorangioma
-Cord Bloods
 Dysembryoma
 Enchondroma
 Epithelioma
 Erythrocyte
-Ewing Tumor
-Eye Cancers
 Fetal Edema
 Fibromyxoma
 Glomangioma
 Granulocyte
 Haemophilia
 HbS Disease
-Helper Cell
 Hidradenoma
-Jaw Cancers
 Jurkat Cell
 Leukostases
-Lip Cancers
 Lymphocoele
 Megaloblast
 Myoblastoma
@@ -948,26 +874,20 @@ Spitz Nevus
 Tarlov Cyst
 Thrombocyte
 Thymic Cyst
-Veiled Cell
-Anal Cancers
 B-Lymphocyte
-B16 Melanoma
-Baker's Cyst
 Bednar Tumor
-Blast Phases
+Breast Cysts
 Cecal Cancer
 Chemodectoma
 CNS Neoplasm
 Colloid Cyst
 Conn Adenoma
-Conn Disease
 Disgerminoma
 Ear Neoplasm
 Erythroblast
 Ewings Tumor
 Eye Neoplasm
 Fibromatosis
-Head Cancers
 Hemic System
 Hemophilia C
 HIE Syndrome
@@ -977,20 +897,13 @@ ILEUM Cancer
 Inducer Cell
 Jaw Neoplasm
 Kupffer Cell
-Lateral Cyst
 LGL Leukemia
 Lip Neoplasm
-Lung Cancers
 Lymphocytoma
 Mixed Glioma
 Myelomatosis
-Nasal Cancer
-Neck Cancers
 Neurothecoma
-Nose Cancers
 Optic Glioma
-Oral Cancers
-Ovarian Cyst
 Ovary Cancer
 Perineurioma
 Pineal Tumor
@@ -998,3 +911,90 @@ Plasmocytoma
 Podoconiosis
 Premyelocyte
 Promyelocyte
+Rectal Tumor
+Reticulocyte
+Rous Sarcoma
+Splenoptosis
+T-Lymphocyte
+Thrombopenia
+Thymic Tumor
+Thymus Tumor
+VCF Syndrome
+Vulva Cancer
+WAGR Complex
+Wilm's Tumor
+Wilms' Tumor
+A-Thalassemia
+Anal Neoplasm
+Androblastoma
+Anus Neoplasm
+Astroblastoma
+Avian Sarcoma
+B1 Lymphocyte
+B16 Melanomas
+B2 Lymphocyte
+Bednars Tumor
+Blood Plasmas
+Boeck Disease
+Boeck Sarcoid
+Bone Neoplasm
+Burkitt Tumor
+Chondrosteoma
+Chorioadenoma
+Chorioangioma
+Conns Disease
+EGPA Disorder
+Elephantiases
+Ewing Sarcoma
+Fetal Hydrops
+Fibroid Tumor
+Fibroodontoma
+Gangliocytoma
+Ganglion Cyst
+Grawitz Tumor
+Haemophilia B
+Hageman Trait
+HBOC Syndrome
+Head Neoplasm
+HEMPAS Anemia
+Hypernephroma
+Iris Neoplasm
+Job Syndromes
+Juvenile DFSP
+Larynx Cancer
+Lateral Cysts
+Leucocythemia
+Lung Neoplasm
+Lymphoid Cell
+Lymphosarcoma
+Megakaryocyte
+Meig Syndrome
+Merkle Tumors
+Metamyelocyte
+Neck Neoplasm
+Neoplasm Site
+Neurotheceoma
+Nose Neoplasm
+Oral Neoplasm
+Osler Disease
+Owren Disease
+Penile Cancer
+Pilomatricoma
+Pinealocytoma
+Pineoblastoma
+Pontine Tumor
+Pronormoblast
+Rectal Cancer
+Rectum Cancer
+Sentinal Node
+Skin Neoplasm
+Subependymoma
+Syringadenoma
+T4 Lymphocyte
+T8 Lymphocyte
+Testis Cancer
+Thymic Cancer
+Thymus Cancer
+Tonsil Cancer
+Tracheal Cyst
+Tumorigeneses

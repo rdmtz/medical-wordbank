@@ -50,9 +50,9 @@ Bruch membrane
 Meibomian gland
 Canal of Schlemm
 Descemet membrane
-Marcus Gunn pupil
 Argyll Robertson pupil
 Uvea
+Cysts
 Edema
 Spasm
 Cornea
@@ -60,13 +60,11 @@ Iritis
 Miosis
 Myopia
 Pannus
-Retina
 Sclera
 Aphakia
 Choroid
 Hyphema
 Paresis
-Rupture
 Scotoma
 Uveitis
 Albinism
@@ -74,18 +72,15 @@ Aniridia
 Cataract
 Coloboma
 Diplopia
-Glaucoma
 Trachoma
 Vitiligo
 Amblyopia
-Blindness
 Chalazion
 Ectropion
 Entropion
 Esotropia
 Exostosis
 Exotropia
-Eyelashes
 Granuloma
 Hordeolum
 Hyperopia
@@ -95,11 +90,9 @@ Pterygium
 Retinitis
 Scleritis
 Siderosis
-Anesthesia
 Anisocoria
 Asthenopia
 Cellulitis
-Hemorrhage
 Meibomitis
 Panuveitis
 Pinguecula
@@ -116,7 +109,6 @@ Keratoconus
 Papilledema
 Periostitis
 Photophobia
-Tonic Pupil
 Anophthalmos
 Ciliary Body
 Enophthalmos
@@ -125,7 +117,6 @@ Fundus Oculi
 Macula Lutea
 Adie Syndrome
 Anisometropia
-Aqueous Humor
 Arcus Senilis
 Blepharospasm
 Canaliculitis
@@ -151,7 +142,6 @@ Corneal Injury
 Corneal Stroma
 Dacryocystitis
 Ectopia Lentis
-Eye Hemorrhage
 Gyrate Atrophy
 Hydrophthalmos
 Hypertrichosis
@@ -164,15 +154,12 @@ Susac Syndrome
 Uveal Melanoma
 Amaurosis Fugax
 Behcet Syndrome
-Bowman Membrane
 Chorioretinitis
 Corneal Opacity
 Endophthalmitis
 Eye Abnormality
 Fovea Centralis
-Horner Syndrome
 Mobius Syndrome
-Night Blindness
 Ophthalmoplegia
 Panophthalmitis
 Schlemm's Canal
@@ -197,8 +184,6 @@ Lacrimal Apparatus
 Ocular Hypotension
 Optic Nerve Glioma
 Orbital Cellulitis
-Retinal Detachment
-Retinal Hemorrhage
 Retinal Vasculitis
 Sjogren's Syndrome
 Corneal Perforation
@@ -212,21 +197,16 @@ White Dot Syndromes
 Diabetic Retinopathy
 Exfoliation Syndrome
 Keratoconjunctivitis
-Low Tension Glaucoma
 Macular Degeneration
 Neuromyelitis Optica
-Retinal Degeneration
 Retinitis Pigmentosa
 Tolosa-Hunt Syndrome
 Aleutian Mink Disease
 Bardet-Biedl Syndrome
-Blood-Aqueous Barrier
-Blood-Retinal Barrier
 Capsule Opacification
 Graves Ophthalmopathy
 Kearns-Sayre Syndrome
 Ophthalmia Neonatorum
-Posterior Eye Segment
 Septo-Optic Dysplasia
 Acanthamoeba Keratitis
 Foveomacular Retinitis
@@ -266,7 +246,6 @@ Corneal Wavefront Aberration
 Fuchs' Endothelial Dystrophy
 Corneal Endothelial Cell Loss
 Opsoclonus-Myoclonus Syndrome
-Posterior Capsule of the Lens
 Vitelliform Macular Dystrophy
 Retinal Arterial Macroaneurysm
 Photoreceptor Connecting Cilium
@@ -274,7 +253,6 @@ Retinal Rod Photoreceptor Cells
 Central Serous Chorioretinopathy
 Retinal Cone Photoreceptor Cells
 Uveomeningoencephalitic Syndrome
-Artificial Lens Implant Migration
 Iridocorneal Endothelial Syndrome
 Polypoidal Choroidal Vasculopathy
 Familial Exudative Vitreoretinopathy
@@ -282,10 +260,7 @@ Persistent Hyperplastic Primary Vitreous
 Retinal Photoreceptor Cell Inner Segment
 Retinal Photoreceptor Cell Outer Segment
 Congenital Cranial Dysinnervation Disorders
-Folds
-Palsy
 Drusen
-Diffuse
 Chloasma
 Dacryops
 Epiphora
@@ -293,7 +268,6 @@ Eversion
 Hypopyon
 Hypotony
 Luxation
-Scarring
 Stenosis
 Chalcosis
 Deformity
@@ -304,15 +278,12 @@ Madarosis
 Puckering
 Sjogren's
 Tenonitis
-Tributary
 Xeroderma
 Dacryolith
-Epithelial
 Leucocoria
 Brow ptosis
 Cyclophoria
 Cyclotropia
-Enlargement
 Keratopathy
 Neovascular
 Ocular pain
@@ -329,7 +300,6 @@ Macular cyst
 Symblepharon
 Achromatopsia
 Chalazion eye
-Day Blindness
 Descemetocele
 Deuteranomaly
 Hemophthalmos
@@ -342,13 +312,10 @@ Pingueculitis
 Retinal Edema
 Exudative cyst
 Goniosynechiae
-Horseshoe tear
-Parasitic cyst
 Photokeratitis
 Corneal abscess
 Corneal ectasia
 Dermatochalasis
-Legal Blindness
 Myogenic ptosis
 Ocular Albinism
 Pseudopterygium
@@ -363,7 +330,6 @@ Chalazion eyelid
 Corneal deposits
 Corneal disorder
 Double pterygium
-Duane's Syndrome
 Harada's disease
 Idiopathic cysts
 Lacrimal fistula
@@ -374,19 +340,14 @@ Retinal ischemia
 Senile ectropion
 Senile entropion
 Sjogren Syndrome
-Vascular anomaly
 Vitreous abscess
-Absolute glaucoma
 Acquired stenosis
 Amblyopia suspect
 Amyloid pterygium
-Bowman's Membrane
 Capsular glaucoma
 Central pterygium
 Choroidal rupture
 Eyelid retraction
-Glare sensitivity
-Horner's Syndrome
 Macular keratitis
 Mechanical ptosis
 Ophthalmia nodosa
@@ -403,9 +364,7 @@ Anterior scleritis
 Anterior synechiae
 Conjunctival cysts
 Conjunctival edema
-Convergence Excess
 Corneal staphyloma
-Cortical Blindness
 Hordeolum externum
 Hordeolum internum
 Implantation cysts
@@ -415,7 +374,6 @@ Posterior cyclitis
 Punctate keratitis
 Ring corneal ulcer
 Venous Engorgement
-Visual distortions
 Vitreous membranes
 Allergic dermatitis
 Bullous keratopathy
@@ -435,7 +393,6 @@ Regular astigmatism
 Staphyloma posticum
 Sympathetic Uveitis
 Thyroid orbitopathy
-Traction detachment
 Vertical strabismus
 Age-related cataract
 Anterior dislocation
@@ -444,13 +401,9 @@ Blepharochalasis eye
 Blepharophimosis eye
 Congenital Nystagmus
 Conjunctival xerosis
-Crystalline deposits
 Deep vascularization
-Floppy iris syndrome
-Lattice degeneration
 Mechanical ectropion
 Mechanical entropion
-Neonatal obstruction
 Nodular episcleritis
 Peripheral pterygium
 Refractive amblyopia
@@ -485,7 +438,6 @@ Mycotic corneal ulcer
 Posterior dislocation
 Pupillary abnormality
 Serous conjunctivitis
-Transient visual loss
 Vernal Conjunctivitis
 Vertical heterophoria
 Vitreous degeneration
@@ -506,14 +458,11 @@ Ulcerative blepharitis
 Vitreomacular adhesion
 Vogt-Koyanagi syndrome
 Accommodative component
-Anatomical narrow angle
 Blepharochalasis eyelid
 Blepharophimosis eyelid
-Brown's sheath syndrome
 Central corneal opacity
 Chorioretinal disorders
 Conjunctival hemorrhage
-Generalized contraction
 Hypersecretion glaucoma
 Ligneous conjunctivitis
 Oculocutaneous Albinism
@@ -521,13 +470,8 @@ Paralytic Lagophthalmos
 Retinal micro-aneurysms
 Retrolental Fibroplasia
 Scleromalacia perforans
-Unqualified visual loss
 Vitreoretinal dystrophy
-Acquired night blindness
 Alternating heterophoria
-Blindness eye category 3
-Blindness eye category 4
-Blindness eye category 5
 Conjunctival concretions
 Eyelid retraction eyelid
 Hereditary Optic Atrophy
@@ -537,7 +481,6 @@ Internal Ophthalmoplegia
 Mechanical lagophthalmos
 Perforated corneal ulcer
 Squamous blepharitis eye
-Total retinal detachment
 Total traumatic cataract
 Cicatricial Lagophthalmos
 Convergence Insufficiency
@@ -551,10 +494,8 @@ Localized vascularization
 Macular corneal dystrophy
 Microcystoid degeneration
 Parasitic endophthalmitis
-Paving stone degeneration
 Serous retinal detachment
 Argentous corneal deposits
-Congenital night blindness
 Conjunctival pigmentations
 Glaucomatous optic atrophy
 Granular corneal dystrophy
@@ -600,7 +541,6 @@ Flat anterior chamber hypotony
 Hereditary choroidal dystrophy
 Paralytic lagophthalmos eyelid
 Scotoma involving central area
-Abnormal retinal correspondence
 Mechanical lagophthalmos eyelid
 Medial rectus muscle entrapment
 Meibomian gland dysfunction eye
@@ -631,7 +571,6 @@ Meibomian gland dysfunction eyelid
 Psychophysical visual disturbances
 Superior oblique muscle entrapment
 Transient retinal artery occlusion
-Intermittent angle-closure glaucoma
 Abnormal innervation syndrome eyelid
 Anterior subcapsular polar infantile
 Progressive External Ophthalmoplegia
@@ -645,16 +584,13 @@ Exudative age-related macular degeneration
 Nonexudative age-related macular degeneration
 CPEO
 Stye
-Cones
 GEMSS
 MEWDS
 NAION
 APMPPE
-Eyelid
 LGMD2K
 MDDGA1
 Phoria
-Pupils
 Squint
 DIDMOAD
 Leukoma
@@ -664,8 +600,8 @@ Hordeola
 Amaurosis
 Ametropia
 DIDMOADUD
-Eye Pains
 Eyestrain
+Glaucomas
 Macropsia
 Micropsia
 Polyopsia
@@ -677,29 +613,22 @@ Nyctalopia
 Ophthalmia
 Opsoclonus
 Papillitis
-Tear Ducts
 Trichiases
 Adies Pupil
 Aphakic Eye
 Buphthalmos
-Eye Cancers
 Goblet Cell
 Hemeralopia
 Hypertropia
 Maculopathy
-Optic Discs
-Optic Disks
 Ora Serrata
-Retinal Rod
 Adie's Pupil
 Anophthalmia
-Choked Disks
 Corneal Scar
 Episcleritis
 Esodeviation
 Exodeviation
 Eye Neoplasm
-Fixed Pupils
 Fukuyama CMD
 Haller Layer
 Heterophoria
@@ -712,27 +641,20 @@ MEB Syndrome
 Oculomycosis
 Optic Glioma
 Pupillotonia
-Retinal Cone
-Retinal Hole
-Retinal Tear
 Ring Scotoma
 Scleral Spur
-Small Pupils
 Tarsal Gland
 VKH Syndrome
 WAGR Complex
 Amacrine Cell
-Aqueous Flare
 Arcus Corneae
 Cornea Injury
 Corneal Arcus
 Deutan Defect
 Devic Disease
-Duane Anomaly
 Ectopic Pupil
 Eyelid Ptosis
 Fuchs Atrophy
-Iris Melanoma
 Iris Neoplasm
 Keyhole Pupil
 Lacrimal Duct
@@ -742,27 +664,22 @@ Ocular Fundus
 Optic Papilla
 Protan Defect
 Pseudoaphakia
-Retinal Break
-Retinal Tumor
 Retinoschises
 Sattler Layer
 Schlemm Canal
 Tritan Defect
 Uveal Disease
 Angioid Streak
+Aqueous Humors
 Behcet Disease
-Cones and Rods
 Corneal Damage
 Corneal Limbus
 Corneal Trauma
 Corpus Ciliare
 Corpus Ciliari
 Dacryoadenitis
-Deformed Pupil
 Devic Syndrome
 Devics Disease
-Duane Syndrome
-Eyelid Disease
 Farsightedness
 Graefe Disease
 Haller's Layer
@@ -785,15 +702,11 @@ OKT Deficiency
 Pagon Syndrome
 Polypoidal CNV
 Quadrantanopia
-Retinal Cancer
 Retinal Glioma
-Retinal Neuron
-Rods and Cones
 Schlemms Canal
 Sclera Disease
 Sector Scotoma
 Sicca Syndrome
-Skew Deviation
 Tenons Capsule
 Uveal Neoplasm
 Vitreous Humor
@@ -807,11 +720,11 @@ Bruchs Membrane
 Central Scotoma
 Chemke Syndrome
 Choroid Disease
-Color Blindness
 Corneal Disease
 Devic's Disease
 Devics Syndrome
 Duanes Syndrome
+Eye Hemorrhages
 Eyelid Neoplasm
 Fuchs Dystrophy
 Kearns Syndrome
@@ -829,11 +742,8 @@ Ocular Toxicity
 Optic Atrophy 1
 Quadrantanopsia
 Retinal Dialyse
-Retinal Disease
-River Blindness
 Sattler's Layer
 Scleral Disease
-Simple Glaucoma
 Solar Retinitis
 Susacs Syndrome
 Tenon's Capsule
@@ -852,10 +762,8 @@ Cogan's Syndrome
 Complexus Basali
 Conjunctival Sac
 Corneal Abrasion
-Crystalline Lens
 Devic's Syndrome
 DIDMOAD Syndrome
-Eye Axial Length
 Furrow Keratitis
 Glaucoma Simplex
 Graefe's Disease
@@ -880,14 +788,11 @@ Orbital Neoplasm
 Pupillary Miosis
 Refractive Error
 Retinal Neoplasm
-Retinal Rod Cell
 Rotary Nystagmus
 Subnormal Vision
 Susac's Syndrome
-Suspect Glaucoma
 Warburg Syndrome
 Alstroms Syndrome
-Anterior Chambers
 Basedow's Disease
 Behcet's Syndrome
 Bernard Syndromes
@@ -896,7 +801,6 @@ Choroidal Disease
 Constricted Pupil
 Corneal Dystrophy
 Cortical Diplopia
-Eye Manifestation
 Fukuyama Syndrome
 Fundus of the Eye
 Hallgren Syndrome
@@ -905,23 +809,19 @@ Leber's Amaurosis
 Macular Dystrophy
 Mixed Astigmatism
 Optic Disc Drusen
-Optic Nerve Heads
 Paracecal Scotoma
 Parinaud Syndrome
 Persistent Miosis
 Posterior Uveitis
-Potts Puffy Tumor
 Primary Esotropia
 Primary Exotropia
 Pupillary Anomaly
 Rebound Nystagmus
-Retinal Cone Cell
 Rod Photoreceptor
 See-Saw Nystagmus
 Sjogrens Syndrome
-Third-Nerve Palsy
+Suspect Glaucomas
 Vertical Diplopia
-Acquired Blindness
 Aicardi's Syndrome
 Alstrom's Syndrome
 Binasal Hemianopia
@@ -931,7 +831,6 @@ Chandlers Syndrome
 Choroidal Effusion
 Choroidal Melanoma
 Choroidal Neoplasm
-Complete Blindness
 Cone Photoreceptor
 Corneal Epithelium
 CPEO with Myopathy
@@ -956,23 +855,16 @@ Progressive Myopia
 Ptosis Sympathetic
 Pupil Malformation
 Pupillary Disorder
-Rod Inner Segments
-Rod Outer Segments
 Rod-Cone Dystrophy
 Secondary Cataract
-Sector Pupil Palsy
 Tunica Conjunctiva
 Vertical Nystagmus
-Visual Impairments
 Wolfram Syndrome 1
 Altitudinal Scotoma
-Bilateral Blindness
 Binasal Hemianopsia
 Blink Lagophthalmos
 Centrocecal Scotoma
-CHARGE Associations
 Comitant Strabismus
-Cone Inner Segments
 Congenital Aniridia
 Conjugate Nystagmus
 Corneal Astigmatism
@@ -996,5 +888,113 @@ Membranous Cataract
 Monocular Blindness
 Oblique Astigmatism
 Ocular Tuberculosis
-Open Angle Glaucoma
 Optic Nerve Traumas
+Optic Papilla Edema
+Paracentral Scotoma
+Parinaud's Syndrome
+Pathological Myopia
+Permanent Nystagmus
+Premacular Fibrosis
+Preretinal Membrane
+Pupillary Occlusion
+Pupillary Paralyses
+Pupillary Paralysis
+Refractive Diplopia
+Refractive Disorder
+Retinal Detachments
+Retinal Hemorrhages
+Retinal Perforation
+Retraction Syndrome
+Secondary Esotropia
+Secondary Exotropia
+Stargardt Disease 1
+Suppurative Uveitis
+Temporary Nystagmus
+Third-Nerve Traumas
+Unilateral Diplopia
+Choroidal Detachment
+Choroidal Hemorrhage
+Cone-Rod Dystrophy 2
+Conjugate Gaze Spasm
+Conjunctival Disease
+Corneal Angiogenesis
+Deaf-Blind Syndromes
+Divergent Strabismus
+Exfoliation Glaucoma
+Exfoliative Syndrome
+Groenouw's Dystrophy
+Holmes-Adie Syndrome
+Horizontal Nystagmus
+Intermediate Uveitis
+Intraocular Melanoma
+Irvine-Gass Syndrome
+Kjer's Optic Atrophy
+Melanoma Of The Uvea
+Neovascular Glaucoma
+Ocular Herpes Zoster
+Ocular Toxoplasmosis
+Oculomotor Paralysis
+Open-Angle Glaucomas
+Opsoclonus Myoclonus
+Optic Atrophy Type 1
+Optic Nerve Avulsion
+Optic Nerve Ischemia
+Optic Nerve Neoplasm
+Pathologic Nystagmus
+Postcataract Aphakia
+Retinal Glioblastoma
+Retraction Nystagmus
+Rotational Nystagmus
+Scleral Venous Sinus
+Sclerocorneal Limbus
+Septooptic Dysplasia
+Suprachoroidal Space
+Ulcerative Keratitis
+Uveoretinal Coloboma
+Atopic Conjunctivitis
+Bilateral Blindnesses
+Bitemporal Hemianopia
+Branch Vein Occlusion
+Ciliary Body Melanoma
+Ciliary Photoreceptor
+Compensative Glaucoma
+Conjunctival Neoplasm
+Convergence Nystagmus
+Convergent Strabismus
+Eye Motility Disorder
+Fundus Flavimaculatus
+Graefe-Usher Syndrome
+Hall-Hittner Syndrome
+Homonymous Hemianopia
+Hyperopic Astigmatism
+Inclusion Blennorrhea
+Intermittent Diplopia
+Leber's Optic Atrophy
+Low Tension Glaucomas
+Necrotizing Scleritis
+NMO Spectrum Disorder
+Ocular Herpes Simplex
+Ocular Onchocerciases
+Ocular Onchocerciasis
+Oculomotor Neuropathy
+Optic Nerve Contusion
+Palpebral Conjunctiva
+Pseudoophthalmoplegia
+Retinal Degenerations
+Retinal Ganglion Cell
+Retinal Macroaneurysm
+Retinal Neuroblastoma
+Retinal Photoreceptor
+Scintillating Scotoma
+Sinus Venosus Sclerae
+Suppression Amblyopia
+Symptomatic Nystagmus
+Third-Nerve Paralyses
+Traumatic Aphakic Eye
+Vitelliform Dystrophy
+Acute Retinal Necrosis
+Altidudinal Hemianopia
+Best Macular Dystrophy
+Bitemporal Hemianopsia
+Cellophane Maculopathy
+Closed-Angle Glaucomas

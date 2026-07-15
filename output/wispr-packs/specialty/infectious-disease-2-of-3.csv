@@ -1,32 +1,3 @@
-Rhodospirillum
-Rickettsiaceae
-Scopulariopsis
-Spirochaetales
-Sporotrichosis
-Staphylococcus
-Superinfection
-Supraglottitis
-Tabes Dorsalis
-Thiotrichaceae
-Trichinellosis
-Trombiculiasis
-Vaccinia virus
-Varicellovirus
-Vibrio mimicus
-Viral Zoonosis
-Whooping Cough
-Wigglesworthia
-Acidaminococcus
-Actinomycetales
-Aggregatibacter
-Alpharetrovirus
-Anaplasmataceae
-Ancylostomiasis
-Angiostrongylus
-Arcanobacterium
-Avihepadnavirus
-Babesia microti
-Bacillus cereus
 Bacillus firmus
 Betacoronavirus
 Bifidobacterium
@@ -76,7 +47,6 @@ Mycoplasmatales
 Nasopharyngitis
 Neisseria sicca
 Nematospiroides
-Neonatal Sepsis
 Nippostrongylus
 Nostoc muscorum
 Novirhabdovirus
@@ -115,7 +85,6 @@ Uukuniemi virus
 Veillonellaceae
 Verrucomicrobia
 Vibrio cholerae
-West Nile virus
 Yersinia pestis
 Acetobacteraceae
 Actinobacillosis
@@ -135,7 +104,6 @@ Bacteriophage T4
 Bacteriophage T7
 Batrachochytrium
 Beijerinckiaceae
-Blackwater Fever
 Bluetongue virus
 Bordetella avium
 Bronchopneumonia
@@ -165,7 +133,6 @@ Helminthosporium
 Herpes Genitalis
 Hymenolepis nana
 Lactobacillaceae
-Latent Infection
 Leuconostocaceae
 Lipothrixviridae
 Magnetospirillum
@@ -190,7 +157,6 @@ Pansporablastina
 Papillomaviridae
 Paracoccidioides
 Paratuberculosis
-Pelvic Infection
 Planctomycetales
 Plasmodium ovale
 Plasmodium vivax
@@ -207,7 +173,6 @@ Rickettsia akari
 Rickettsia felis
 Rickettsia typhi
 Rinderpest virus
-Ross River virus
 Saccharomycopsis
 Salmonella typhi
 Schistosomatidae
@@ -246,7 +211,6 @@ Campylobacterales
 Carnobacteriaceae
 Chikungunya Fever
 Chikungunya virus
-Columbia SK virus
 Coxiella burnetii
 Cryptosporidiidae
 Cryptosporidiosis
@@ -259,24 +223,22 @@ Ethmoid Sinusitis
 Exanthema Subitum
 Fasciola hepatica
 Flavobacteriaceae
+Flea Infestations
 Fournier Gangrene
 Fowl adenovirus A
 Frontal Sinusitis
 Gluconacetobacter
 Helicobacteraceae
 Heligmosomatoidea
-Hepatitis A virus
-Hepatitis B virus
-Hepatitis E virus
 Hyalohyphomycosis
 Hyphomicrobiaceae
-Influenza A virus
-Influenza B virus
 Lawsonia Bacteria
 Lemierre Syndrome
+Lice Infestations
 Lymphocryptovirus
 Malignant Catarrh
 Metastrongyloidea
+Mite Infestations
 Mycoplasma dispar
 Neisseria cinerea
 Neurospora crassa
@@ -304,6 +266,7 @@ Staphylococcaceae
 Streptomycetaceae
 Subdural Effusion
 Thermoactinomyces
+Tick Infestations
 Torque teno virus
 Vibrio vulnificus
 Visna-maedi virus
@@ -346,18 +309,15 @@ Entomoplasmataceae
 Erythema Induratum
 Gammaherpesvirinae
 Gordonia Bacterium
-Gram-Positive Rods
 Haemophilus somnus
 Heartwater Disease
 Helicobacter felis
 HIV Seropositivity
 Hydrogenophilaceae
-Influenza in Birds
 Klebsiella oxytoca
 Lacticaseibacillus
 Lactococcus lactis
 Lumpy Skin Disease
-Maize streak virus
 Micrococcus luteus
 Micromonosporaceae
 Mycoplasma hominis
@@ -392,9 +352,7 @@ Thermoanaerobacter
 Treponema pallidum
 Trichostrongylosis
 Vibrio cholerae O1
-Yellow fever virus
 Actinobacillus suis
-African Swine Fever
 Aliivibrio fischeri
 Alphainfluenzavirus
 Alphapapillomavirus
@@ -433,7 +391,6 @@ Granuloma Inguinale
 Haemophilus ducreyi
 Helicobacter pylori
 Kappapapillomavirus
-Latent Tuberculosis
 Limbic Encephalitis
 Maxillary Sinusitis
 Meningoencephalitis
@@ -481,7 +438,6 @@ Aspergillus nidulans
 Avian Leukosis Virus
 Bacteriophage lambda
 Bacteroides fragilis
-Border disease virus
 Bordetella pertussis
 Borrelia burgdorferi
 Burkholderia cepacia
@@ -489,7 +445,6 @@ Caldicellulosiruptor
 Campylobacter jejuni
 Campylobacter rectus
 Candida parapsilosis
-Chicken anemia virus
 Chlamydial Pneumonia
 Citrobacter freundii
 Clostridium chauvoei
@@ -512,7 +467,6 @@ Maus Elberfeld virus
 Megasphaera elsdenii
 Mink enteritis virus
 Mink Viral Enteritis
-Minute Virus of Mice
 Mycobacterium leprae
 Mycobacterium xenopi
 Mycoplasma hyorhinis
@@ -535,7 +489,6 @@ Streptomyces griseus
 Streptomyces rimosus
 Tannerella forsythia
 Thermus thermophilus
-Tobacco Mosaic Virus
 Vesicular Stomatitis
 Vibrio alginolyticus
 Wuchereria bancrofti
@@ -552,7 +505,6 @@ Burkholderia gladioli
 Chagas Cardiomyopathy
 Chlamydia trachomatis
 Citrobacter rodentium
-Classical Swine Fever
 Clostridium botulinum
 Clostridium butyricum
 Clostridium symbiosum
@@ -570,7 +522,6 @@ Gardnerella vaginalis
 Gluconobacter oxydans
 Hathewaya histolytica
 Helicobacter mustelae
-Hepatitis Delta Virus
 Klebsiella pneumoniae
 Lactobacillus gasseri
 Legionnaires' Disease
@@ -630,8 +581,6 @@ Desulfovibrio vulgaris
 Ectothiorhodospiraceae
 Enterobacter aerogenes
 Francisella tularensis
-Gram-Negative Bacteria
-Gram-Positive Bacteria
 Haemophilus influenzae
 Helicobacter hepaticus
 Hemorrhagic Septicemia
@@ -708,7 +657,6 @@ Mycobacterium abscessus
 Mycobacterium fortuitum
 Mycobacterium smegmatis
 Mycoplasma conjunctivae
-Newcastle disease virus
 Paracoccus pantotrophus
 Pediococcus pentosaceus
 Penicillium chrysogenum
@@ -722,7 +670,6 @@ Rheumatic Heart Disease
 Rhizobium leguminosarum
 Rhodobacter sphaeroides
 Rhodospirillum centenum
-Rift Valley fever virus
 Saccharomyces boulardii
 Schistosoma haematobium
 Schistosomiasis mansoni
@@ -736,7 +683,6 @@ Xanthomonas vesicatoria
 Yaba monkey tumor virus
 Yersinia enterocolitica
 Acetivibrio thermocellus
-Atypical Bacterial Forms
 Azorhizobium caulinodans
 Bartonella bacilliformis
 Bifidobacterium animalis
@@ -749,7 +695,6 @@ Clostridium beijerinckii
 Corynebacterium pyogenes
 Encephalitozoon cuniculi
 Enzootic Bovine Leukosis
-Equine Infectious Anemia
 Halorhodospira halophila
 Hidradenitis Suppurativa
 Infectious Mononucleosis
@@ -763,22 +708,18 @@ Methylococcus capsulatus
 Mycoplasma gallisepticum
 Mycoplasma hyopneumoniae
 Mycoplasma ovipneumoniae
-Nitrogen-Fixing Bacteria
 Paracoccus denitrificans
 Pediococcus acidilactici
 Porphyromonas gingivalis
 Pseudomonas chlororaphis
-Radiation Leukemia Virus
 Saccharomyces cerevisiae
 Schistosomiasis japonica
 Streptococcus agalactiae
 Streptococcus pneumoniae
 Streptococcus salivarius
-Sulfur-Reducing Bacteria
 Taylorella equigenitalis
 Thiocapsa roseopersicina
 Acute Retroviral Syndrome
-African Swine Fever Virus
 Agrobacterium tumefaciens
 AKR murine leukemia virus
 Allergic Fungal Sinusitis
@@ -790,7 +731,6 @@ Campylobacter upsaliensis
 Clostridium cellulovorans
 Clostridium tetanomorphum
 Clostridium tyrobutyricum
-Colorado tick fever virus
 Cytomegalovirus Retinitis
 Dolichospermum flos-aquae
 Fusobacterium necrophorum
@@ -800,13 +740,11 @@ Lactobacillus delbrueckii
 Lactobacillus leichmannii
 Leuconostoc mesenteroides
 Mammalian orthoreovirus 3
-Mason-Pfizer monkey virus
 Mycobacterium haemophilum
 Mycoplasma bovigenitalium
 Paraclostridium sordellii
 Pasteurella pneumotropica
 Prevotella melaninogenica
-Salmonella Food Poisoning
 Streptococcus intermedius
 Streptomyces antibioticus
 Streptomyces aureofaciens
@@ -835,7 +773,6 @@ Mycobacterium tuberculosis
 Pectobacterium carotovorum
 Peste-des-Petits-Ruminants
 Porphyromonas endodontalis
-Post-Lyme Disease Syndrome
 Postpoliomyelitis Syndrome
 Sandfly fever Naples virus
 Schistosomiasis haematobia
@@ -852,10 +789,8 @@ Aggregatibacter aphrophilus
 AIDS-Associated Nephropathy
 Aleutian Mink Disease Virus
 Angiostrongylus cantonensis
-Classical Swine Fever Virus
 Corynebacterium diphtheriae
 Desulfovibrio desulfuricans
-Double Stranded RNA Viruses
 Harvey murine sarcoma virus
 Infectious bronchitis virus
 Jaagsiekte sheep retrovirus
@@ -863,15 +798,11 @@ Limosilactobacillus reuteri
 Methylobacterium extorquens
 Molluscum contagiosum virus
 Mycobacterium avium Complex
-Nairobi sheep disease virus
 Nontuberculous Mycobacteria
-Pelvic Inflammatory Disease
 Reticuloendotheliosis virus
 Staphylococcus haemolyticus
 Streptococcus milleri Group
-White spot syndrome virus 1
 Yersinia pseudotuberculosis
-African Horse Sickness Virus
 Bacteroides thetaiotaomicron
 Bifidobacterium adolescentis
 Burkholderia cepacia complex
@@ -883,7 +814,6 @@ Clostridium botulinum type E
 Clostridium botulinum type F
 Clostridium botulinum type G
 Faecalibacterium prausnitzii
-Foot-and-Mouth Disease Virus
 Friend murine leukemia virus
 Human T-lymphotropic virus 1
 Human T-lymphotropic virus 2
@@ -918,12 +848,10 @@ Simian T-lymphotropic virus 2
 Simian T-lymphotropic virus 3
 Staphylococcal Food Poisoning
 Geobacillus stearothermophilus
-Gram-Negative Aerobic Bacteria
 Primate T-lymphotropic virus 1
 Primate T-lymphotropic virus 2
 Primate T-lymphotropic virus 3
 Staphylococcal Skin Infections
-Tobacco mosaic satellite virus
 Uropathogenic Escherichia coli
 Actinobacillus pleuropneumoniae
 Epidermodysplasia Verruciformis
@@ -951,7 +879,6 @@ Infectious Bovine Rhinotracheitis
 Spotted Fever Group Rickettsiosis
 Trager duck spleen necrosis virus
 Acquired Immunodeficiency Syndrome
-Bovine Respiratory Disease Complex
 Corynebacterium pseudotuberculosis
 Enterohemorrhagic Escherichia coli
 Lymphocytic choriomeningitis virus
@@ -977,7 +904,6 @@ Yersinia pseudotuberculosis Infections
 Carbapenem-Resistant Enterobacteriaceae
 Infectious hematopoietic necrosis virus
 Leptospira interrogans serovar canicola
-Central Nervous System Fungal Infections
 Gram-Negative Chemolithotrophic Bacteria
 Gram-Positive Endospore-Forming Bacteria
 Leptospira interrogans serovar australis
@@ -989,12 +915,86 @@ Simian Acquired Immunodeficiency Syndrome
 Bifidobacterium longum subspecies infantis
 Gram-Negative Facultatively Anaerobic Rods
 Vancomycin-Resistant Staphylococcus aureus
-Central Nervous System Parasitic Infections
 Central Nervous System Protozoal Infections
 Extraintestinal Pathogenic Escherichia coli
 Methicillin-Resistant Staphylococcus aureus
 Mycobacterium avium subsp. paratuberculosis
 Severe Fever with Thrombocytopenia Syndrome
-Middle East Respiratory Syndrome Coronavirus
 Mycobacterium avium-intracellulare Infection
 Porcine Reproductive and Respiratory Syndrome
+Gram-Negative Oxygenic Photosynthetic Bacteria
+Xenotropic murine leukemia virus-related virus
+Leptospira interrogans serovar icterohaemorrhagiae
+Porcine Postweaning Multisystemic Wasting Syndrome
+Streptococcus gallolyticus subspecies gallolyticus
+BCG
+HPS
+DMAC
+HCPS
+SARS
+STEC
+Gumma
+HTLV-1
+HTLV-I
+Zoster
+Ameboma
+Gangosa
+HTLV-II
+Sealpox
+Subacute
+Cutaneous
+H. pylori
+Monkeypox
+Pyothorax
+Varicella
+Anogenital
+Eumycetoma
+Hantavirus
+Urban raby
+Viral wart
+B. fragilis
+Latent yaws
+Nocardiosis
+Pediculosis
+Phthiriasis
+Pneumonitis
+Shigellosis
+Spirillosis
+Syngamiasis
+Tinea nigra
+Acanthamoeba
+Black Piedra
+Dengue Fever
+Dipylidiasis
+Naegleriasis
+Paravaccinia
+Penicillosis
+Plantar wart
+Pseudocowpox
+Tinea barbae
+Tinea manuum
+Typhus fever
+White Piedra
+Aural myiasis
+Bartonellosis
+Brugia timori
+Chromomycosis
+Dicroceliasis
+H. influenzae
+K. pneumoniae
+M. pneumoniae
+Megaesophagus
+Norwalk Agent
+Rickettsiosis
+Sandfly Fever
+Sylvatic raby
+Tinea Unguium
+Wound myiasis
+Actinomycetoma
+Allescheriasis
+Bubonic Plague
+C. perfringens
+E. chaffeensis
+Hyperkeratosis
+Mumps orchitis
+Ocular myiasis

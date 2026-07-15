@@ -9,10 +9,10 @@
       "file": "starter-core.csv",
       "part": 1,
       "of": 1,
-      "terms": 1000
+      "terms": 999
      }
     ],
-    "terms": 1000
+    "terms": 999
    },
    {
     "tier": "start",
@@ -34,44 +34,32 @@
     "pack": "Cardiology",
     "files": [
      {
-      "file": "specialty/cardiology-1-of-3.csv",
+      "file": "specialty/cardiology-1-of-2.csv",
       "part": 1,
-      "of": 3,
+      "of": 2,
       "terms": 1000
      },
      {
-      "file": "specialty/cardiology-2-of-3.csv",
+      "file": "specialty/cardiology-2-of-2.csv",
       "part": 2,
-      "of": 3,
-      "terms": 1000
-     },
-     {
-      "file": "specialty/cardiology-3-of-3.csv",
-      "part": 3,
-      "of": 3,
-      "terms": 144
+      "of": 2,
+      "terms": 965
      }
     ],
-    "terms": 2144
+    "terms": 1965
    },
    {
     "tier": "specialty",
     "pack": "Pulmonology",
     "files": [
      {
-      "file": "specialty/pulmonology-1-of-2.csv",
+      "file": "specialty/pulmonology.csv",
       "part": 1,
-      "of": 2,
-      "terms": 1000
-     },
-     {
-      "file": "specialty/pulmonology-2-of-2.csv",
-      "part": 2,
-      "of": 2,
-      "terms": 3
+      "of": 1,
+      "terms": 878
      }
     ],
-    "terms": 1003
+    "terms": 878
    },
    {
     "tier": "specialty",
@@ -87,10 +75,10 @@
       "file": "specialty/gastroenterology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 445
+      "terms": 278
      }
     ],
-    "terms": 1445
+    "terms": 1278
    },
    {
     "tier": "specialty",
@@ -106,10 +94,10 @@
       "file": "specialty/nephrology-urology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 302
+      "terms": 171
      }
     ],
-    "terms": 1302
+    "terms": 1171
    },
    {
     "tier": "specialty",
@@ -144,10 +132,10 @@
       "file": "specialty/psychiatry.csv",
       "part": 1,
       "of": 1,
-      "terms": 891
+      "terms": 718
      }
     ],
-    "terms": 891
+    "terms": 718
    },
    {
     "tier": "specialty",
@@ -169,10 +157,10 @@
       "file": "specialty/endocrinology-3-of-3.csv",
       "part": 3,
       "of": 3,
-      "terms": 874
+      "terms": 687
      }
     ],
-    "terms": 2874
+    "terms": 2687
    },
    {
     "tier": "specialty",
@@ -238,10 +226,10 @@
       "file": "specialty/rheumatology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 496
+      "terms": 405
      }
     ],
-    "terms": 1496
+    "terms": 1405
    },
    {
     "tier": "specialty",
@@ -257,10 +245,10 @@
       "file": "specialty/dermatology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 458
+      "terms": 380
      }
     ],
-    "terms": 1458
+    "terms": 1380
    },
    {
     "tier": "specialty",
@@ -270,10 +258,10 @@
       "file": "specialty/ob-gyn.csv",
       "part": 1,
       "of": 1,
-      "terms": 805
+      "terms": 659
      }
     ],
-    "terms": 805
+    "terms": 659
    },
    {
     "tier": "specialty",
@@ -305,19 +293,13 @@
     "pack": "Emergency Medicine",
     "files": [
      {
-      "file": "specialty/emergency-medicine-1-of-2.csv",
+      "file": "specialty/emergency-medicine.csv",
       "part": 1,
-      "of": 2,
-      "terms": 1000
-     },
-     {
-      "file": "specialty/emergency-medicine-2-of-2.csv",
-      "part": 2,
-      "of": 2,
-      "terms": 76
+      "of": 1,
+      "terms": 916
      }
     ],
-    "terms": 1076
+    "terms": 916
    },
    {
     "tier": "specialty",
@@ -333,10 +315,10 @@
       "file": "specialty/surgery-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 572
+      "terms": 389
      }
     ],
-    "terms": 1572
+    "terms": 1389
    },
    {
     "tier": "specialty",
@@ -358,10 +340,10 @@
       "file": "specialty/orthopedics-3-of-3.csv",
       "part": 3,
       "of": 3,
-      "terms": 409
+      "terms": 229
      }
     ],
-    "terms": 2409
+    "terms": 2229
    },
    {
     "tier": "specialty",
@@ -377,10 +359,10 @@
       "file": "specialty/ophthalmology-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 528
+      "terms": 369
      }
     ],
-    "terms": 1528
+    "terms": 1369
    },
    {
     "tier": "specialty",
@@ -396,10 +378,10 @@
       "file": "specialty/ent-2-of-2.csv",
       "part": 2,
       "of": 2,
-      "terms": 473
+      "terms": 329
      }
     ],
-    "terms": 1473
+    "terms": 1329
    },
    {
     "tier": "specialty",
@@ -409,10 +391,10 @@
       "file": "specialty/radiology.csv",
       "part": 1,
       "of": 1,
-      "terms": 716
+      "terms": 568
      }
     ],
-    "terms": 716
+    "terms": 568
    },
    {
     "tier": "specialty",
@@ -422,10 +404,10 @@
       "file": "specialty/lab-pathology.csv",
       "part": 1,
       "of": 1,
-      "terms": 683
+      "terms": 552
      }
     ],
-    "terms": 683
+    "terms": 552
    }
   ],
   "universal": [
@@ -437,10 +419,10 @@
       "file": "universal/abbreviations.csv",
       "part": 1,
       "of": 1,
-      "terms": 762
+      "terms": 765
      }
     ],
-    "terms": 762
+    "terms": 765
    },
    {
     "tier": "universal",
@@ -450,10 +432,10 @@
       "file": "universal/eponyms.csv",
       "part": 1,
       "of": 1,
-      "terms": 739
+      "terms": 617
      }
     ],
-    "terms": 739
+    "terms": 617
    },
    {
     "tier": "universal",
@@ -463,10 +445,10 @@
       "file": "universal/top-250-drugs.csv",
       "part": 1,
       "of": 1,
-      "terms": 526
+      "terms": 515
      }
     ],
-    "terms": 526
+    "terms": 515
    }
   ],
   "complete": [
@@ -538,285 +520,249 @@
       "file": "complete/medications-11-of-11.csv",
       "part": 11,
       "of": 11,
-      "terms": 303
+      "terms": 62
      }
     ],
-    "terms": 10303
+    "terms": 10062
    },
    {
     "tier": "complete",
     "pack": "Diseases & Conditions",
     "files": [
      {
-      "file": "complete/diseases-conditions-1-of-21.csv",
+      "file": "complete/diseases-conditions-1-of-19.csv",
       "part": 1,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-2-of-21.csv",
+      "file": "complete/diseases-conditions-2-of-19.csv",
       "part": 2,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-3-of-21.csv",
+      "file": "complete/diseases-conditions-3-of-19.csv",
       "part": 3,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-4-of-21.csv",
+      "file": "complete/diseases-conditions-4-of-19.csv",
       "part": 4,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-5-of-21.csv",
+      "file": "complete/diseases-conditions-5-of-19.csv",
       "part": 5,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-6-of-21.csv",
+      "file": "complete/diseases-conditions-6-of-19.csv",
       "part": 6,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-7-of-21.csv",
+      "file": "complete/diseases-conditions-7-of-19.csv",
       "part": 7,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-8-of-21.csv",
+      "file": "complete/diseases-conditions-8-of-19.csv",
       "part": 8,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-9-of-21.csv",
+      "file": "complete/diseases-conditions-9-of-19.csv",
       "part": 9,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-10-of-21.csv",
+      "file": "complete/diseases-conditions-10-of-19.csv",
       "part": 10,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-11-of-21.csv",
+      "file": "complete/diseases-conditions-11-of-19.csv",
       "part": 11,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-12-of-21.csv",
+      "file": "complete/diseases-conditions-12-of-19.csv",
       "part": 12,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-13-of-21.csv",
+      "file": "complete/diseases-conditions-13-of-19.csv",
       "part": 13,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-14-of-21.csv",
+      "file": "complete/diseases-conditions-14-of-19.csv",
       "part": 14,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-15-of-21.csv",
+      "file": "complete/diseases-conditions-15-of-19.csv",
       "part": 15,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-16-of-21.csv",
+      "file": "complete/diseases-conditions-16-of-19.csv",
       "part": 16,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-17-of-21.csv",
+      "file": "complete/diseases-conditions-17-of-19.csv",
       "part": 17,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-18-of-21.csv",
+      "file": "complete/diseases-conditions-18-of-19.csv",
       "part": 18,
-      "of": 21,
+      "of": 19,
       "terms": 1000
      },
      {
-      "file": "complete/diseases-conditions-19-of-21.csv",
+      "file": "complete/diseases-conditions-19-of-19.csv",
       "part": 19,
-      "of": 21,
-      "terms": 1000
-     },
-     {
-      "file": "complete/diseases-conditions-20-of-21.csv",
-      "part": 20,
-      "of": 21,
-      "terms": 1000
-     },
-     {
-      "file": "complete/diseases-conditions-21-of-21.csv",
-      "part": 21,
-      "of": 21,
-      "terms": 870
+      "of": 19,
+      "terms": 832
      }
     ],
-    "terms": 20870
+    "terms": 18832
    },
    {
     "tier": "complete",
     "pack": "Anatomy",
     "files": [
      {
-      "file": "complete/anatomy-1-of-6.csv",
+      "file": "complete/anatomy-1-of-5.csv",
       "part": 1,
-      "of": 6,
+      "of": 5,
       "terms": 1000
      },
      {
-      "file": "complete/anatomy-2-of-6.csv",
+      "file": "complete/anatomy-2-of-5.csv",
       "part": 2,
-      "of": 6,
+      "of": 5,
       "terms": 1000
      },
      {
-      "file": "complete/anatomy-3-of-6.csv",
+      "file": "complete/anatomy-3-of-5.csv",
       "part": 3,
-      "of": 6,
+      "of": 5,
       "terms": 1000
      },
      {
-      "file": "complete/anatomy-4-of-6.csv",
+      "file": "complete/anatomy-4-of-5.csv",
       "part": 4,
-      "of": 6,
+      "of": 5,
       "terms": 1000
      },
      {
-      "file": "complete/anatomy-5-of-6.csv",
+      "file": "complete/anatomy-5-of-5.csv",
       "part": 5,
-      "of": 6,
-      "terms": 1000
-     },
-     {
-      "file": "complete/anatomy-6-of-6.csv",
-      "part": 6,
-      "of": 6,
-      "terms": 196
+      "of": 5,
+      "terms": 357
      }
     ],
-    "terms": 5196
+    "terms": 4357
    },
    {
     "tier": "complete",
     "pack": "Procedures",
     "files": [
      {
-      "file": "complete/procedures-1-of-6.csv",
+      "file": "complete/procedures-1-of-5.csv",
       "part": 1,
-      "of": 6,
+      "of": 5,
       "terms": 1000
      },
      {
-      "file": "complete/procedures-2-of-6.csv",
+      "file": "complete/procedures-2-of-5.csv",
       "part": 2,
-      "of": 6,
+      "of": 5,
       "terms": 1000
      },
      {
-      "file": "complete/procedures-3-of-6.csv",
+      "file": "complete/procedures-3-of-5.csv",
       "part": 3,
-      "of": 6,
+      "of": 5,
       "terms": 1000
      },
      {
-      "file": "complete/procedures-4-of-6.csv",
+      "file": "complete/procedures-4-of-5.csv",
       "part": 4,
-      "of": 6,
+      "of": 5,
       "terms": 1000
      },
      {
-      "file": "complete/procedures-5-of-6.csv",
+      "file": "complete/procedures-5-of-5.csv",
       "part": 5,
-      "of": 6,
-      "terms": 1000
-     },
-     {
-      "file": "complete/procedures-6-of-6.csv",
-      "part": 6,
-      "of": 6,
-      "terms": 978
+      "of": 5,
+      "terms": 601
      }
     ],
-    "terms": 5978
+    "terms": 4601
    },
    {
     "tier": "complete",
     "pack": "Microbiology",
     "files": [
      {
-      "file": "complete/microbiology-1-of-5.csv",
+      "file": "complete/microbiology-1-of-4.csv",
       "part": 1,
-      "of": 5,
+      "of": 4,
       "terms": 1000
      },
      {
-      "file": "complete/microbiology-2-of-5.csv",
+      "file": "complete/microbiology-2-of-4.csv",
       "part": 2,
-      "of": 5,
+      "of": 4,
       "terms": 1000
      },
      {
-      "file": "complete/microbiology-3-of-5.csv",
+      "file": "complete/microbiology-3-of-4.csv",
       "part": 3,
-      "of": 5,
+      "of": 4,
       "terms": 1000
      },
      {
-      "file": "complete/microbiology-4-of-5.csv",
+      "file": "complete/microbiology-4-of-4.csv",
       "part": 4,
-      "of": 5,
-      "terms": 1000
-     },
-     {
-      "file": "complete/microbiology-5-of-5.csv",
-      "part": 5,
-      "of": 5,
-      "terms": 256
+      "of": 4,
+      "terms": 879
      }
     ],
-    "terms": 4256
+    "terms": 3879
    },
    {
     "tier": "complete",
     "pack": "Laboratory",
     "files": [
      {
-      "file": "complete/laboratory-1-of-2.csv",
+      "file": "complete/laboratory.csv",
       "part": 1,
-      "of": 2,
-      "terms": 1000
-     },
-     {
-      "file": "complete/laboratory-2-of-2.csv",
-      "part": 2,
-      "of": 2,
-      "terms": 169
+      "of": 1,
+      "terms": 915
      }
     ],
-    "terms": 1169
+    "terms": 915
    },
    {
     "tier": "complete",
@@ -826,10 +772,10 @@
       "file": "complete/abbreviations.csv",
       "part": 1,
       "of": 1,
-      "terms": 762
+      "terms": 765
      }
     ],
-    "terms": 762
+    "terms": 765
    },
    {
     "tier": "complete",
@@ -839,10 +785,10 @@
       "file": "complete/eponyms.csv",
       "part": 1,
       "of": 1,
-      "terms": 739
+      "terms": 617
      }
     ],
-    "terms": 739
+    "terms": 617
    }
   ]
  }

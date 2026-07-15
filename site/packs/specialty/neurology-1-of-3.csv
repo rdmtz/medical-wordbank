@@ -12,14 +12,12 @@ NMS
 NPH
 SAH
 TBI
-TIA
 APAP
 CIDP
 MMSE
 MoCA
 SIADH
 HYDROmorphone
-Soma
 Advil
 Aleve
 Mobic
@@ -36,7 +34,6 @@ codeine
 Imitrex
 Roxicet
 Vicodin
-caffeine
 Celebrex
 Depakene
 Depakote
@@ -48,7 +45,6 @@ Fiorinal
 Flexeril
 Lamictal
 Lidoderm
-morphine
 naloxone
 Naprosyn
 naproxen
@@ -91,10 +87,8 @@ carbamazepine
 levetiracetam
 oxcarbazepine
 valproic acid
-nicotine patch
 cyclobenzaprine
 lidocaine patch
-Bell palsy
 Broca area
 Cornu Ammonis
 Pompe disease
@@ -106,12 +100,8 @@ Cushing disease
 Gaucher disease
 Meissner plexus
 Foramen of Monro
-Sheehan syndrome
 Alzheimer disease
 Angelman syndrome
-Marcus Gunn pupil
-Parkinson disease
-Tay-Sachs disease
 Gasserian ganglion
 Korsakoff syndrome
 Pacinian corpuscle
@@ -126,7 +116,7 @@ Charcot-Marie-Tooth disease
 Duchenne muscular dystrophy
 Kuru
 Pons
-Mania
+Tics
 Spasm
 Anomia
 Ataxia
@@ -135,10 +125,8 @@ Miosis
 Mutism
 Stupor
 Tetany
-Tremor
 Ageusia
 Agnosia
-Amnesia
 Anosmia
 Aphasia
 Aphonia
@@ -151,7 +139,6 @@ Scotoma
 Scrapie
 Syncope
 Trismus
-Vertigo
 Agraphia
 Amygdala
 Botulism
@@ -159,10 +146,8 @@ Cerebrum
 Deafness
 Delirium
 Diplopia
-Dyslexia
 Dystonia
 Ependyma
-Epilepsy
 Habenula
 Lethargy
 Meninges
@@ -181,7 +166,6 @@ Amblyopia
 Anhedonia
 Arachnoid
 Athetosis
-Blindness
 Catalepsy
 Cataplexy
 Catatonia
@@ -192,7 +176,6 @@ Dysphonia
 Echolalia
 Esotropia
 Exotropia
-Illusions
 Lewy Body
 Meningism
 Microglia
@@ -200,8 +183,6 @@ Myoclonus
 Neocortex
 Neuralgia
 Neuroglia
-Paralysis
-Pia Mater
 Pinealoma
 Tauopathy
 Acromegaly
@@ -213,7 +194,6 @@ Dysarthria
 Hemiplegia
 Hoarseness
 Meningioma
-Meningitis
 Narcolepsy
 Neurilemma
 Nissl Body
@@ -221,12 +201,9 @@ Paraplegia
 Pseudoraby
 Sarcopenia
 Strabismus
-Stuttering
 Synkinesis
-Taste Buds
 Allesthesia
 Anencephaly
-Aortic Body
 Brain Edema
 Dyscalculia
 Epithalamus
@@ -252,7 +229,6 @@ Pyomyositis
 Subthalamus
 Sural Nerve
 Synesthesia
-Tonic Pupil
 Ulnar Nerve
 Vagus Nerve
 Carotid Body
@@ -260,14 +236,12 @@ Cauda Equina
 Diencephalon
 Encephalitis
 Fibromyalgia
-Frontal Lobe
 Gait Apraxia
 Hyperalgesia
 Hyperkinesis
 Hypophysitis
 Hypothalamus
 Microcephaly
-Muscle Cramp
 Neurofibroma
 Optic Chiasm
 Pineal Gland
@@ -275,7 +249,6 @@ Polymyositis
 Porencephaly
 Prolactinoma
 Quadriplegia
-Radial Nerve
 Raphe Nuclei
 Somnambulism
 Sulfatidosis
@@ -289,7 +262,6 @@ Blepharospasm
 Brain Abscess
 Celiac Plexus
 Cerebral Crus
-Cervical Cord
 Citrullinemia
 Dentate Gyrus
 Encephalocele
@@ -321,14 +293,11 @@ Reye Syndrome
 Sciatic Nerve
 Septal Nuclei
 Sleep Bruxism
-Spinal Nerves
 Syringomyelia
 Telencephalon
-Temporal Lobe
 WAGR Syndrome
 Abducens Nerve
 Brain Ischemia
-Cerebral Palsy
 Choroid Plexus
 Cisterna Magna
 Cochlear Nerve
@@ -338,7 +307,6 @@ Corpora Allata
 Embolic Stroke
 Gangliosidosis
 Homocystinuria
-Insular Cortex
 Lafora Disease
 Megalencephaly
 Meige Syndrome
@@ -350,7 +318,6 @@ Motor Endplate
 MPTP Poisoning
 Myelencephalon
 Occipital Lobe
-Olfactory Bulb
 Optic Neuritis
 Peroneal Nerve
 Pneumocephalus
@@ -369,7 +336,6 @@ Tuber Cinereum
 Akinetic Mutism
 Amaurosis Fugax
 Arachnoid Cysts
-Auditory Cortex
 Basal Forebrain
 Brachial Plexus
 Brain Contusion
@@ -384,7 +350,6 @@ Geniculate Body
 Globus Pallidus
 Glomus Jugulare
 Hartnup Disease
-Horner Syndrome
 Hydranencephaly
 Hypopituitarism
 Isaacs Syndrome
@@ -392,13 +357,12 @@ Ischemic Stroke
 Locus Coeruleus
 Mammillary Body
 Maxillary Nerve
-Median Eminence
 Mixed Dementias
 Mobius Syndrome
 Muscle Rigidity
+Muscle Spindles
 Nodose Ganglion
 Obturator Nerve
-Olfactory Nerve
 Oligodendroglia
 Olivary Nucleus
 Ophthalmoplegia
@@ -408,7 +372,6 @@ Pituitary Gland
 Ranvier's Nodes
 Rhombencephalon
 Septum of Brain
-Sleep Paralysis
 Spiral Ganglion
 Synucleinopathy
 Tangier Disease
@@ -425,9 +388,7 @@ Carotid Stenosis
 Cochlear Nucleus
 Encephalomalacia
 Epidural Abscess
-Essential Tremor
 Facial Neuralgia
-Facial Paralysis
 Fourth Ventricle
 Hemifacial Spasm
 Hyperargininemia
@@ -438,9 +399,8 @@ Moyamoya Disease
 Muscle Hypotonia
 Muscular Atrophy
 Myenteric Plexus
-Nodding Syndrome
+Neural Analyzers
 Oculomotor Nerve
-Olfactory Cortex
 Ophthalmic Nerve
 Orbital Myositis
 Pretectal Region
@@ -456,7 +416,6 @@ Vasomotor System
 Ventral Striatum
 Vestibular Nerve
 Wolfram Syndrome
-Arsenic Poisoning
 Cerebellar Ataxia
 Cerebellar Cortex
 Cerebellar Nuclei
@@ -466,7 +425,6 @@ Cerebral Peduncle
 Chorea Gravidarum
 Cockayne Syndrome
 Contrecoup Injury
-De Lange Syndrome
 Decerebrate State
 Encephalomyelitis
 Entorhinal Cortex
@@ -488,7 +446,6 @@ Neurofibrosarcoma
 Nucleus Accumbens
 Optic Disk Drusen
 Perforant Pathway
-Peripheral Nerves
 Perirhinal Cortex
 Polyradiculopathy
 Pontine Tegmentum
@@ -497,7 +454,6 @@ Purpura Fulminans
 Radial Neuropathy
 Sarcoglycanopathy
 Septum Pellucidum
-Sleep Deprivation
 Spinal Dysraphism
 Stellate Ganglion
 Subdural Effusion
@@ -519,8 +475,6 @@ Hypogastric Plexus
 Inferior Colliculi
 Islands of Calleja
 Lumbosacral Plexus
-Migraine with Aura
-Multiple Sclerosis
 Muscular Dystrophy
 Myotonia Congenita
 Myotonic Dystrophy
@@ -534,8 +488,6 @@ Pituitary Apoplexy
 Pseudobulbar Palsy
 Pudendal Neuralgia
 Sciatic Neuropathy
-Serotonin Syndrome
-Spinal Nerve Roots
 Status Epilepticus
 Subarachnoid Space
 Superior Colliculi
@@ -543,9 +495,7 @@ Supraoptic Nucleus
 Tardive Dyskinesia
 Tuberous Sclerosis
 Vagus Nerve Injury
-Vascular Headaches
 Zellweger Syndrome
-Cerebral Hemorrhage
 Cerebral Infarction
 Corneal Perforation
 Diabetic Neuropathy
@@ -553,7 +503,6 @@ Ganglionic Eminence
 Geniculate Ganglion
 Leukoencephalopathy
 Limbic Encephalitis
-Manganese Poisoning
 Meningoencephalitis
 Neuroacanthocytosis
 Neurofibromatosis 1
@@ -586,7 +535,6 @@ Kluver-Bucy Syndrome
 Lesch-Nyhan Syndrome
 Lingual Nerve Injury
 Maxillofacial Injury
-Motor Neuron Disease
 Neuroepithelial Body
 Neuromyelitis Optica
 Neuroschistosomiasis
@@ -602,7 +550,6 @@ Subcommissural Organ
 TDP-43 Proteinopathy
 Tolosa-Hunt Syndrome
 Trigeminal Neuralgia
-Vocal Cord Paralysis
 Abducens Nerve Injury
 Acrocallosal Syndrome
 Ataxia Telangiectasia
@@ -610,10 +557,7 @@ Autonomic Dysreflexia
 Bardet-Biedl Syndrome
 Carotid Artery Injury
 Cauda Equina Syndrome
-Cervical Rib Syndrome
-Coffin-Lowry Syndrome
 Craniocerebral Trauma
-Dandy-Walker Syndrome
 Diffuse Axonal Injury
 Hippocampal Sclerosis
 Intracranial Aneurysm
@@ -623,17 +567,15 @@ Kleine-Levin Syndrome
 Kolliker-Fuse Nucleus
 Lyme Neuroborreliosis
 Midbrain Raphe Nuclei
-Migraine without Aura
 Neuroaxonal Dystrophy
 Parahippocampal Gyrus
 Paroxysmal Hemicrania
 Pentalogy of Cantrell
 Periamygdaloid Cortex
-Post-Synaptic Density
 Psychomotor Agitation
 Psychomotor Disorders
-Respiratory Paralysis
 Septo-Optic Dysplasia
+Sleep Apnea Syndromes
 Sturge-Weber Syndrome
 Substantia Gelatinosa
 Substantia Innominata
@@ -651,15 +593,12 @@ Glossopharyngeal Nerve
 Hepatic Encephalopathy
 Idiopathic Hypersomnia
 Laryngeal Nerve Injury
-Laurence-Moon Syndrome
-Machado-Joseph Disease
 Mitochondrial Myopathy
 Musculocutaneous Nerve
 Neuroeffector Junction
 Neuromuscular Junction
 Nucleus Raphe Obscurus
 Nucleus Raphe Pallidus
-Olfactory Nerve Injury
 Optic Nerve Hypoplasia
 Parkinsonian Disorders
 Polyradiculoneuropathy
@@ -673,10 +612,8 @@ Toxic Optic Neuropathy
 Trochlear Nerve Injury
 Ventral Tegmental Area
 Autoimmune Hypophysitis
-Charles Bonnet Syndrome
 Coccidioidal Meningitis
 Cubital Tunnel Syndrome
-Drug Resistant Epilepsy
 Frontotemporal Dementia
 Giant Axonal Neuropathy
 Guillain-Barre Syndrome
@@ -693,7 +630,6 @@ Neurogenic Inflammation
 Oculomotor Nerve Injury
 Orthostatic Intolerance
 Pallister-Hall Syndrome
-Spinal Cord Dorsal Horn
 Subarachnoid Hemorrhage
 Suprachiasmatic Nucleus
 Trigeminal Nerve Injury
@@ -719,9 +655,7 @@ Meningeal Carcinomatosis
 Microscopic Polyangiitis
 Mucopolysaccharidosis II
 Ophthalmoplegic Migraine
-Spinal Cord Ventral Horn
 Superior Olivary Complex
-Thoracic Outlet Syndrome
 Trigeminal Motor Nucleus
 Alcohol Amnestic Disorder
 Argininosuccinic Aciduria
@@ -743,8 +677,6 @@ Arnold-Chiari Malformation
 Brachial Plexus Neuropathy
 Cavernous Sinus Thrombosis
 Central Amygdaloid Nucleus
-Central Pattern Generators
-Cerebral Cortical Thinning
 Creutzfeldt-Jakob Syndrome
 Inappropriate ADH Syndrome
 Lateral Medullary Syndrome
@@ -764,8 +696,6 @@ Hypertensive Encephalopathy
 Marchiafava-Bignami Disease
 Nerve Compression Syndromes
 Persistent Vegetative State
-Pulmonary Stretch Receptors
-REM Sleep Behavior Disorder
 Sialic Acid Storage Disease
 Vertebral Artery Dissection
 Acute Febrile Encephalopathy
@@ -842,7 +772,6 @@ Hypothalamic-Pituitary-Gonadal Axis
 Peripheral Nervous System Neoplasms
 Periventricular Nodular Heterotopia
 Subacute Sclerosing Panencephalitis
-Sudden Unexpected Death in Epilepsy
 Benign Paroxysmal Positional Vertigo
 Central Nervous System Helminthiasis
 Cerebral Intraventricular Hemorrhage
@@ -861,14 +790,12 @@ Spinal Muscular Atrophies of Childhood
 Cerebellar Cognitive Affective Syndrome
 Hereditary Sensory and Motor Neuropathy
 Pyruvate Carboxylase Deficiency Disease
-Central Nervous System Fungal Infections
 Retinal Photoreceptor Cell Inner Segment
 Retinal Photoreceptor Cell Outer Segment
 Postural Orthostatic Tachycardia Syndrome
 Growth Hormone-Secreting Pituitary Adenoma
 X-Linked Emery-Dreifuss Muscular Dystrophy
 Autosomal Emery-Dreifuss Muscular Dystrophy
-Central Nervous System Parasitic Infections
 Central Nervous System Protozoal Infections
 Congenital Cranial Dysinnervation Disorders
 Hereditary Sensory and Autonomic Neuropathy
@@ -879,19 +806,13 @@ Carbamoyl-Phosphate Synthase I Deficiency Disease
 Ornithine Carbamoyltransferase Deficiency Disease
 Pyruvate Dehydrogenase Complex Deficiency Disease
 Diffuse Neurofibrillary Tangles with Calcification
-TAC
 Balo
 NDPH
-Cramp
 Devic
-Hurst
-Palsy
 SUNCT
 Apraxia
 Diplegia
 Duchenne
-Insomnia
-Migraine
 Mollaret
 Myopathy
 Parosmia
@@ -901,7 +822,6 @@ Exophoria
 Dural tear
 Dyskinesia
 Extradural
-Hereditary
 Idiopathic
 Monoplegia
 Myelopathy
@@ -915,10 +835,7 @@ Argininemia
 Cyclophoria
 Hypersomnia
 Meningismus
-Sleep Apnea
 Tyrosinemia
-Bell's Palsy
-Degeneration
 Galactosemia
 Hypoesthesia
 Iniencephaly
@@ -930,9 +847,7 @@ Phakomatosis
 Restlessness
 Sleepwalking
 Spina Bifida
-Tic Disorder
 Achromatopsia
-Day Blindness
 Retinal Edema
 Sleep Terrors
 Alpers Disease
@@ -946,7 +861,6 @@ Krabbe Disease
 Leukodystrophy
 Visual Agnosia
 Wound Botulism
-Abnormal Reflex
 Cerebral Anoxia
 Dravet Syndrome
 Facial Myokymia
@@ -954,47 +868,133 @@ General Paresis
 Hypnic Headache
 Hypomyelination
 Infant Botulism
-Legal Blindness
 Neonatal Tetany
 Perineural Cyst
 Rett's Syndrome
 Reye's Syndrome
 Werdnig-Hoffman
 Diastematomyelia
-Duane's Syndrome
 Epileptic spasms
-Hereditary motor
 Mucolipidosis IV
 Optic Papillitis
 Refsum's Disease
 Rheumatic Chorea
 Selective Mutism
 Serum neuropathy
-Todd's Paralysis
-Viral Meningitis
-Cerebral Aneurysm
 Cerebral Ischemia
-Cyclical vomiting
-Diffuse sclerosis
 Drug induced tics
 Hereditary Ataxia
-Horner's Syndrome
 Nemaline Myopathy
 Solar Retinopathy
-Abdominal Migraine
 Alcoholic myopathy
 Aseptic Meningitis
-Convergence Excess
-Cortical Blindness
 Craniorachischisis
 GM2 Gangliosidosis
 Maxillary Fracture
-Menstrual migraine
 Myoneural disorder
 Ocular Torticollis
 Paralytic syndrome
-Periodic paralysis
 Postpolio syndrome
 Pulsatile Tinnitus
-Retrograde Amnesia
-Temporal sclerosis
+Zygomatic Fracture
+Alzheimer's Disease
+Anoxic Brain Damage
+Anterograde Amnesia
+Congenital myopathy
+Dermatopolymyositis
+Drug-induced chorea
+Hemicrania continua
+Hemiplegic migraine
+Intraspinal abscess
+Meningeal adhesions
+Monocular Esotropia
+Monocular Exotropia
+Senile degeneration
+Subdural Hemorrhage
+Tourette's Disorder
+Autonomic neuropathy
+Concentric sclerosis
+Congenital Nystagmus
+Dissociative Amnesia
+Immune effector cell
+Intracranial abscess
+Myasthenic syndromes
+Neuralgic Amyotrophy
+Neurogenic arthritis
+Retrobulbar Neuritis
+Adrenomyeloneuropathy
+Alternating Exotropia
+Ataxic cerebral palsy
+Carotid Sinus Syncope
+Central demyelination
+Cervicogenic Headache
+Demyelinating Disease
+Dissociated Nystagmus
+Drug Induced Myopathy
+Drug induced myotonia
+Familial Dysautonomia
+Frontal Encephalocele
+Hemophilus Meningitis
+Japanese Encephalitis
+Mechanical Strabismus
+Melkersson's syndrome
+Meralgia Paresthetica
+Neoplasm-Related Pain
+Sleep-Related Bruxism
+Spasmodic Torticollis
+Vascular parkinsonism
+Arnold-Chiari Syndrome
+Cranial Nerve Disorder
+Drug-Induced Akathisia
+Intercostal neuropathy
+KCNQ2-related epilepsy
+Mononeuritis Multiplex
+Nonpyogenic meningitis
+Powassan Virus Disease
+Tuberculous Meningitis
+Varicella Encephalitis
+Athetoid Cerebral Palsy
+Australian Encephalitis
+California Encephalitis
+Carotid artery syndrome
+Cerebral Cryptococcosis
+Cerebrovascular Disease
+Clonic hemifacial spasm
+Geniculate Ganglionitis
+Inclusion Body Myositis
+Neurocognitive Disorder
+Obstructive Sleep Apnea
+Occipital Encephalocele
+Orthostatic Hypotension
+Pneumococcal Meningitis
+Spinal Muscular Atrophy
+Zellweger-Like Syndrome
+Alcoholic Polyneuropathy
+Cerebral Atherosclerosis
+Congenital Hydrocephalus
+Congenital Toxoplasmosis
+Genetic torsion dystonia
+Hereditary Optic Atrophy
+Internal Ophthalmoplegia
+Juvenile Dermatomyositis
+Meningococcal Meningitis
+Metabolic Encephalopathy
+Progressive Bulbar Palsy
+Streptococcal meningitis
+Benign shuddering attacks
+Classical Phenylketonuria
+Conus Medullaris Syndrome
+Convergence Insufficiency
+Critical illness myopathy
+Ischemic Optic Neuropathy
+Myalgic Encephalomyelitis
+Myotonic Chondrodystrophy
+Obstructive Hydrocephalus
+Staphylococcal meningitis
+Toxic myoneural disorders
+Wernicke's Encephalopathy
+Absence epileptic syndrome
+Adult-onset leukodystrophy
+Cerebellar stroke syndrome
+Epileptic seizures related
+Hallervorden-Spatz Disease

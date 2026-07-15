@@ -37,25 +37,31 @@ def _load_common_english() -> set[str]:
 
 COMMON_ENGLISH = _load_common_english()
 
-# Categories whose terms are exempt from the ordinary-English filter:
-#   abbreviations — intentionally short, case-carrying (MI, PE, GI)
-#   eponyms       — proper nouns whose capitalization is the point (Bell palsy)
-#   microbiology  — Latin binomials / genus names
-_ENGLISH_EXEMPT_CATEGORIES = {"abbreviations", "eponyms", "microbiology"}
+# Abbreviations are the ONE exemption, and not as a favour: an abbreviation is a
+# case-carrying token, not a word. Speech-to-text will never emit "BID" or "PRN"
+# from speech no matter how ordinary the lowercase homograph ("bid") is — the
+# capitalised form is genuinely new information, which is the whole test. Every
+# other category earns its place on frequency alone (Latin binomials and rare
+# surnames are rare by construction, so they survive without special pleading).
+_ENGLISH_EXEMPT_CATEGORIES = {"abbreviations"}
 
 
 def is_ordinary_english(record: CanonicalRecord) -> bool:
-    """True if every token is ordinary English the recognizer already knows.
+    """True if EVERY token is ordinary English the recognizer already knows.
 
-    The product is SPECIALTY vocabulary — "heart", "pain", "milk", "shock" add
-    nothing to a custom dictionary. Exempts brand names and the ClinCalc Top 250
-    (explicitly required to be present, e.g. aspirin), plus the categories above.
+    The product only earns its keep by teaching the recognizer words it doesn't
+    have. A term is dropped when none of its words is unique — so a phrase whose
+    every word is ordinary ("heart failure") goes, while one carrying a single
+    unfamiliar word ("atrial fibrillation") stays.
+
+    "Ordinary" is measured by FREQUENCY, not dictionary membership: a 1934
+    dictionary lists `thoracentesis` (Zipf 1.21) that dictation reliably fumbles,
+    and omits `MRI` (3.56) that it handles fine — so membership predicts the
+    wrong thing in both directions. See pipeline/gen_common_english.py.
     """
     if not COMMON_ENGLISH:
         return False
-    if record.category in _ENGLISH_EXEMPT_CATEGORIES or record.is_brand_name:
-        return False
-    if "ClinCalc Top 250" in (record.source or ""):
+    if record.category in _ENGLISH_EXEMPT_CATEGORIES:
         return False
     tokens = [t for t in re.split(r"[^A-Za-z]+", record.term) if t]
     return bool(tokens) and all(t.lower() in COMMON_ENGLISH for t in tokens)

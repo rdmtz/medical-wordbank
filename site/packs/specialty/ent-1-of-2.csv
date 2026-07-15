@@ -56,9 +56,7 @@ Tessalon Perles
 chlorpheniramine
 dextromethorphan
 Tussionex Pennkinetic
-Bell palsy
 Stensen duct
-Wharton duct
 Behçet disease
 Organ of Corti
 Eustachian tube
@@ -71,7 +69,6 @@ Uvula
 Cuspid
 Dentin
 Otitis
-Palate
 Ranula
 Stapes
 Aphonia
@@ -83,7 +80,6 @@ Incisor
 Malleus
 Maxilla
 Pharynx
-Vertigo
 Bicuspid
 Deafness
 Diastema
@@ -102,9 +98,9 @@ Dentition
 Dysphonia
 Epistaxis
 Glossitis
+Jaw Cysts
 Mucositis
 Parotitis
-Root Cary
 Sinusitis
 Stapedius
 Toothache
@@ -112,18 +108,13 @@ Gingivitis
 Glossalgia
 Hoarseness
 Laryngitis
-Oral Ulcer
 Oropharynx
 Otomycosis
 Petrositis
 Sialorrhea
 Stomatitis
-Taste Buds
-Tooth Germ
 Xerostomia
-Dental Cary
 Ear Auricle
-Fused Teeth
 Hyperacusis
 Hypopharynx
 Laryngismus
@@ -132,15 +123,12 @@ Macrostomia
 Mastoiditis
 Microstomia
 Nasopharynx
-Natal Teeth
 Ototoxicity
 Pharyngitis
 Presbycusis
 Prognathism
-Smear Layer
 Tonsillitis
 Cleft Palate
-Enamel Organ
 Glossoptosis
 Macroglossia
 Malocclusion
@@ -151,13 +139,10 @@ Otosclerosis
 Periodontium
 Retrognathia
 Sialadenitis
-Tooth Cervix
 Ankyloglossia
 Cholesteatoma
 Cochlear Duct
 Dens in Dente
-Dental Enamel
-Ear Cartilage
 Labial Frenum
 Labyrinthitis
 Micrognathism
@@ -169,7 +154,6 @@ Scala Tympani
 Sleep Bruxism
 Spiral Lamina
 Dental Fistula
-Dental Leakage
 Dental Papilla
 Kimura Disease
 Laryngomalacia
@@ -199,13 +183,11 @@ Meniere Disease
 Mobius Syndrome
 Nasopharyngitis
 Odontodysplasia
-Oral Hemorrhage
 Palatine Tonsil
 Root Resorption
 Scala Vestibuli
 Spiral Ganglion
 Tooth Ankylosis
-Tooth Attrition
 Usher Syndromes
 Acoustic Maculae
 Alveolar Process
@@ -214,7 +196,6 @@ Basilar Membrane
 Dentigerous Cyst
 Dentin Dysplasia
 Facial Neuralgia
-Facial Paralysis
 Hemifacial Spasm
 Myringosclerosis
 Peri-Implantitis
@@ -226,7 +207,6 @@ Tooth Resorption
 Tympanosclerosis
 Wolfram Syndrome
 Cochlear Aqueduct
-Dust Mite Allergy
 Endolymphatic Sac
 Ethmoid Sinusitis
 Frontal Sinusitis
@@ -234,7 +214,6 @@ Glomus Tympanicum
 Lemierre Syndrome
 Mikulicz' Disease
 Mouth Abnormality
-Nasal Obstruction
 Oroantral Fistula
 Periapical Tissue
 Tooth Abnormality
@@ -273,11 +252,9 @@ Periapical Granuloma
 Periodontal Ligament
 Trigeminal Neuralgia
 Vesicular Stomatitis
-Vocal Cord Paralysis
 Chronic Periodontitis
 Dentofacial Deformity
 Endolymphatic Hydrops
-Epithelial Attachment
 Perilymphatic Fistula
 Peritonsillar Abscess
 Salivary Duct Calculi
@@ -310,7 +287,6 @@ Maxillofacial Abnormality
 Otitis Media with Effusion
 Spiral Ligament of Cochlea
 Periodontal Attachment Loss
-Autoimmune Inner Ear Disease
 Focal Epithelial Hyperplasia
 Temporomandibular Joint Disc
 Velopharyngeal Insufficiency
@@ -318,7 +294,6 @@ Melkersson-Rosenthal Syndrome
 Semicircular Canal Dehiscence
 Tympanic Membrane Perforation
 Vestibulocochlear Nerve Injury
-Developmental Defects of Enamel
 Dental Enamel Hypomineralization
 Recurrent Laryngeal Nerve Injury
 Stomatognathic System Abnormality
@@ -337,14 +312,12 @@ Otorrhagia
 Glossodynia
 Granulation
 Nasal Polyp
-Bell's Palsy
 Mucosal cyst
 Aural Vertigo
 Discontinuity
 Mottled Teeth
 Periodontosis
 Sialoadenitis
-Swimmer's ear
 Oral Mucositis
 Sialolithiasis
 Facial Myokymia
@@ -352,7 +325,6 @@ Laryngeal Spasm
 Behcet's Disease
 Deaf nonspeaking
 Impacted cerumen
-Mixed conductive
 Sjogren Syndrome
 Acoustic neuritis
 Allergic Rhinitis
@@ -368,7 +340,6 @@ Central perforation
 Osseous obstruction
 Periodontal Disease
 Supernumerary Teeth
-Auditory recruitment
 Giant Cell Granuloma
 Labyrinthine Fistula
 Cochlear otosclerosis
@@ -381,7 +352,6 @@ Vertiginous syndromes
 Diffuse cholesteatosis
 Diffuse otitis externa
 Eustachian salpingitis
-Conductive Hearing Loss
 Geniculate Ganglionitis
 Postprocedural stenosis
 Eustachian tube disorder
@@ -394,30 +364,20 @@ Benign paroxysmal vertigo
 Hemorrhagic otitis externa
 Sensorineural Hearing Loss
 Toxic Epidermal Necrolysis
-Adhesive middle ear disease
 Transient ischemic deafness
 Congenital Subglottic Stenosis
 Sudden idiopathic hearing loss
 Atrophic flaccid tympanic membrane
 Otosclerosis involving oval window
-Temporary auditory threshold shift
 Extrinsic cartilagenous obstruction
 Intrinsic cartilagenous obstruction
-Central Auditory Processing Disorder
 Atrophic nonflaccid tympanic membrane
 CEJ
-NF2
 TMJ
-Ears
-Gums
-Jaws
-Lips
 Bucca
 NBCCS
 Ozena
 Anotia
-Cheeks
-Enamel
 Epulis
 Mentum
 Tartar
@@ -430,18 +390,16 @@ Choanae
 Dentine
 DIDMOAD
 Eardrum
+Enamels
 Harelip
 Otolith
+Palates
 Saccule
-Throats
-Tongues
 Utricle
 Cementum
 Denticle
-Drooling
 Epulides
 Hayfever
-Jaw Cyst
 Maxillae
 Odontome
 Openbite
@@ -450,48 +408,35 @@ Philtrum
 Premolar
 Sialitis
 Tympanum
+Vertigos
 Crossbite
 DIDMOADUD
 Dysacusis
 Ear Pinna
 Gomphosis
-Labyrinth
 Nosebleed
 Paracusis
 Sialolith
 Underbite
 Bruxomania
-Cold Sores
-Ear Canals
 Gingivosis
 Hypoacuses
 Hypoacusis
 Hypodontia
-Inner Ears
 Keratocyst
+Labyrinths
 Odontalgia
-Outer Ears
 Paracousis
 Pollinosis
 Statoconia
 Alveolalgia
-Bells Palsy
 Canker Sore
 Corti Organ
 Deaf Mutism
 Dental Sacs
-Dry Sockets
 Ear Ossicle
-ENT Disease
-Hard Palate
 Hyperacuses
 Hyperacusia
-Jaw Cancers
-Lip Cancers
-Middle Ears
-Mouth Ulcer
-Natal Tooth
-Nose Bleeds
 Oligodontia
 Oral Mucosa
 Paradentium
@@ -499,78 +444,53 @@ Parodontium
 Parotiditis
 Phonophobia
 Presbycuses
-Pulp Canals
-Root Canals
-Scala Media
-Soft Palate
 Third Molar
 TMJ Disease
-Tongue Ties
-Tooth Roots
-Tooth Wears
 Viral Croup
 Cancrum Oris
-Canine Teeth
-Canine Tooth
 Cavitas Oris
 Cementoblast
 Cortis Organ
 Dental Pulps
-Dental Wears
 Ear Neoplasm
-Facial Palsy
 Fourth Molar
 Habsburg Jaw
 Hapsburg Jaw
+Hard Palates
 Jaw Neoplasm
 Laryngospasm
-Lateral Cyst
 Lip Neoplasm
 Materia Alba
 Microglossia
 Micrognathia
-Mouth Floors
-Nasal Cancer
 Nonocclusion
-Nose Cancers
-Oral Cancers
 Oromucositis
 Parodontosis
 Rhinopharynx
-Sore Throats
+Scala Medias
 TMJ Disorder
 TMJ Syndrome
 Tooth Apices
-Tooth Crowns
 Apertognathia
-Auditory Tube
 Avulsed Tooth
 Buccal Mucosa
-Cervical Cary
 Cervix Dentis
 Corti's Organ
-Dental Arches
 Ear Vestibule
-External Ears
-Fever Blister
 Glossopyrosis
-Hairy Tongues
 Hecks Disease
 Hypopharynges
-Internal Ears
 Larynx Cancer
+Lateral Cysts
 Ludwig Angina
-Mouth Cancers
 Mouth Dryness
 Nasal Catarrh
-Nasal Disease
 Nasopharynges
 Nose Neoplasm
 Occlusal Wear
 Oral Neoplasm
 Otospongiosis
 Palatine Bone
-Pulp Chambers
 Pulp Gangrene
 Pulp Necrosis
 Retrognathism
@@ -578,17 +498,17 @@ Salivary Duct
 Stensens Duct
 Tic Doloureux
 Tonsil Cancer
-Tooth Sockets
 Whartons Duct
 Alveolar Ridge
 Aphthous Ulcer
 Apical Foramen
 Behcet Disease
-Bony Labyrinth
 Carious Dentin
 Carious Lesion
+Dental Enamels
 Dental Fissure
 Dental Overjet
+Ear Cartilages
 Edentulous Jaw
 Enamel Cuticle
 Facial Paresis
@@ -603,9 +523,6 @@ Maxillary Bone
 Mimetic Muscle
 Mottled Enamel
 Mouth Neoplasm
-Nasal Bleeding
-Nasal Blockage
-Nasal Disorder
 Nasal Neoplasm
 Nonvital Teeth
 Nonvital Tooth
@@ -617,7 +534,6 @@ Pericementitis
 Pharnyx Cancer
 Pharynx Cancer
 Pharynx Muscle
-Pollen Allergy
 Pulpless Teeth
 Pulpless Tooth
 Rhinopharynges
@@ -628,29 +544,25 @@ Sicca Syndrome
 Spiral Ganglia
 Stensen's Duct
 Tic Douloureux
-Tongue Cancers
-Tooth Crowding
 Tooth Erosions
 Tooth Luxation
 Vestibule Oris
 Vestibulopathy
 Vincent Angina
-Voice Absences
 Voice Fatigues
-Wharton's Duct
 Acoustic Macula
 Adult Dentition
 Ampullary Crest
 Basilar Papilla
+Bony Labyrinths
 Capdepont Teeth
 Costen Syndrome
 Cricopharyngeus
-Deciduous Teeth
-Deciduous Tooth
 Dental Abrasion
 Dental Alveolus
 Dental Erosions
 Dental Follicle
+Dental Leakages
 Dental Papillae
 Enamel Ageneses
 Enamel Agenesis
@@ -670,8 +582,9 @@ Leudet Tinnitus
 Mental Foramina
 Mixed Dentition
 Mylohyoid Ridge
-Ménière Vertigo
 Möbius Sequence
+Nasal Bleedings
+Nasal Blockages
 Oral Leukoedema
 Oral Moniliases
 Oral Moniliasis
@@ -682,10 +595,8 @@ Periimplantitis
 Pharynx Disease
 Rhino-sinusitis
 Romberg Disease
-Sinus Infection
 Spasmodic Croup
 Spastic Aphonia
-Spiral Ligament
 Stylopharyngeus
 Sudden Deafness
 Susacs Syndrome
@@ -705,20 +616,16 @@ von Ebner Gland
 Acoustic Neuroma
 Alveolus Dentali
 Auditory Ossicle
-Auditory Vertigo
 Auricular Cancer
 Cancer of Larynx
 Cancer of Tonsil
 CHARGE Syndromes
 Cochlear Disease
-Constant Vertigo
 Costens Syndrome
 Crista Ampullari
 Dental Ankylosis
-Dental Attrition
 Dental Fluorosis
 Dental Granuloma
-Dental Root Cyst
 DIDMOAD Syndrome
 Edentulous Mouth
 Furcation Defect
@@ -741,10 +648,10 @@ Moebius Sequence
 Moebius Spectrum
 Moebius Syndrome
 Mylohyoid Groove
-Ménières Vertigo
 Odontogenic Cyst
 Oral Candidiases
 Oral Candidiasis
+Oral Hemorrhages
 Oral Leukoplakia
 Otogenic Vertigo
 Otologic Disease
@@ -763,8 +670,6 @@ Susac's Syndrome
 Tonsillar Cancer
 Vestibule of Ear
 Vestibulum Auris
-Vocal Cord Palsy
-Vocal Fold Palsy
 Voice Hoarseness
 von Ebners Gland
 Acquired Deafness
@@ -772,7 +677,7 @@ Alveolar Osteitis
 Ampulla Hair Cell
 Atrophic Rhinitis
 Auditory Ganglion
-Auditory Toxicity
+Auditory Vertigos
 Behcet's Syndrome
 Brainstem Vertigo
 Cancer of Parotid
@@ -780,14 +685,16 @@ Cancer of Pharynx
 Clicking Tinnitus
 Cochlear Neuritis
 Congenital Epulis
+Constant Vertigos
 Cortical Deafness
 Costen's Syndrome
+Dental Attritions
+Dental Root Cysts
 Devitalized Teeth
 Devitalized Tooth
 Ductus Cochlearis
 Ear Inflammations
 Enamel Hypoplasia
-Essential Vertigo
 Facial Neuropathy
 Fenestra Cochleae
 Ganglion of Corti
@@ -795,7 +702,6 @@ Giant Cell Epulis
 Gingival Neoplasm
 Hallgren Syndrome
 Kartageners Triad
-Labyrinth Disease
 Laryngeal Disease
 Lemierres Disease
 Leudet's Tinnitus
@@ -803,7 +709,6 @@ Maxillary Atrophy
 Maxillary Disease
 Menieres Syndrome
 Mikuliczs Disease
-Ménière's Vertigo
 Nocturnal Bruxism
 Opalescent Dentin
 Oropharnyx Cancer
@@ -829,12 +734,9 @@ Ankylosis of Teeth
 Aphonia Paralytica
 Atrophic Upper Jaw
 Atrophy of Gingiva
-Auditory Hair Cell
 Bilateral Deafness
 Blindness-Deafness
-Brain Stem Vertigo
 Ciliary Dyskinesia
-CNS Origin Vertigo
 Cochlear Hair Cell
 Deafness Bilateral
 Deafness Permanent
@@ -843,6 +745,7 @@ Dentoalveolar Cyst
 Denture Stomatitis
 Ear Auricle Cancer
 Epidemic Parotitis
+Essential Vertigos
 Fifth Phacomatosis
 Fothergill Disease
 Functional Aphonia
@@ -864,25 +767,22 @@ Meniere's Syndrome
 Migrainous Vertigo
 Mikulicz's Disease
 Muscles of Pharynx
+Ménière's Vertigos
 Nasopharynx Cancer
 Nonorganic Aphonia
 Objective Tinnitus
 Oral Lichen Planus
-Oral Manifestation
 Otological Disease
 Paroxysmal Vertigo
 Periapical Disease
 Perilymphatic Duct
-Peripheral Vertigo
 Pharyngeal Disease
 Phonation Disorder
-Positional Vertigo
 Postanginal Sepses
 Postanginal Sepsis
 Pulp Mummification
 Salpingopharyngeus
 Semicircular Canal
-Subjective Vertigo
 Submaxillary Gland
 Teeth Mesial Drift
 Tonsillar Neoplasm
@@ -890,7 +790,6 @@ Vestibular Disease
 Vestibule Aqueduct
 Vocal Cord Pareses
 Vocal Cord Paresis
-Voice Disturbances
 Wolfram Syndrome 1
 Acoustic Schwannoma
 Adult Periodontitis
@@ -902,8 +801,9 @@ Apical Periodontium
 Aural Cholesteatoma
 Auricular Cartilage
 Auricular Neoplasms
+Brain Stem Vertigos
 Buccal Nerve Injury
-CHARGE Associations
+CNS Origin Vertigos
 Congenital Epulides
 Deafness Unilateral
 Deciduous Dentition
@@ -911,7 +811,6 @@ Dentine Sensitivity
 Diseases of Pharynx
 Eardrum Perforation
 Ethmoidal Sinusitis
-External Ear Canals
 Fifth-Nerve Traumas
 Giant Cell Epulides
 Gradenigos Syndrome
@@ -937,6 +836,7 @@ Oral Herpes Simplex
 Oral Leukokeratosis
 Oropharynx Neoplasm
 Otological Toxicity
+Peripheral Vertigos
 Permanent Dentition
 Pharyngeal Neoplasm
 Prelingual Deafness
@@ -944,10 +844,9 @@ Pyorrhea Alveolaris
 Salivary Duct Stone
 Secondary Dentition
 Serous Otitis Media
-Spinning Sensations
 Subjective Tinnitus
+Subjective Vertigos
 Supernumerary Tooth
-Swallowing Disorder
 Transitory Deafness
 Trifacial Neuralgia
 Unilateral Deafness
@@ -988,9 +887,7 @@ Parotid Duct Calculi
 Periodontium Atrophy
 Postintubation Croup
 Presbyvestibulopathy
-Ramsay Hunt Syndrome
 Salivary Gland Stone
-Semi-Circular Canals
 Sphenoidal Sinusitis
 Vestibular Apparatus
 Vestibular Areflexia
@@ -998,3 +895,106 @@ Vestibular Hair Cell
 Vestibular Labyrinth
 Vincent's Gingivitis
 Vincent's Stomatitis
+Vocal Cord Paralyses
+Acoustic Neurilemmoma
+Alveolar Bone Atrophy
+Aqueduct of Vestibule
+Auditory Synaptopathy
+Cancer of Ear Auricle
+Cancer of Nasopharynx
+Cancer of the Parotid
+Cancer of the Pharynx
+Cochlear Hearing Loss
+Cochlear Round Window
+Cochlear Synaptopathy
+Deafness Neurosensory
+Dental Pulp Autolyses
+Dental Pulp Autolysis
+Facial Nerve Avulsion
+Facial Pain Syndromes
+Fibromatosis Gingivae
+Gangrenous Stomatitis
+Gingival Fibromatosis
+Gorlin-Goltz Syndrome
+Graefe-Usher Syndrome
+Hall-Hittner Syndrome
+Hypopharyngeal Cancer
+Junctional Epithelium
+Kartagener's Syndrome
+Labial Herpes Simplex
+Larynx Chondromalacia
+Mesial Drift of Teeth
+Nasopharyngeal Cancer
+Neurogenic Hoarseness
+Neurosensory Deafness
+Odontogenic Dysplasia
+Parry-Romberg Disease
+Partial Ankyloglossia
+Periodontal Bone Loss
+Phagedenic Gingivitis
+Pharyngotympanic Tube
+Purulent Otitis Media
+Retrocochlear Disease
+Salivary Gland Cancer
+Teeth Mesial Movement
+Trigeminal Neuropathy
+Velopharyngeal Muscle
+Vestibular Neuropathy
+Vestibular Schwannoma
+Acquired Ear Deformity
+Alveolodental Ligament
+Alveolodental Membrane
+Auditory Hyperesthesia
+Cementoenamel Junction
+Cochlear Nerve Disease
+Cranial Nerve V Injury
+Cricopharyngeus Muscle
+Dental Enamel Erosions
+Ectopic Tooth Eruption
+Epileptiform Neuralgia
+Hyperkinetic Dysphonia
+Juvenile Periodontitis
+Laryngeal Nerve Trauma
+Laryngeal Tuberculosis
+Maxillary Sinus Cancer
+Nasopharyngeal Disease
+Noise Induced Tinnitus
+Oral Hairy Leukoplakia
+Oropharyngeal Neoplasm
+Paranasal Sinus Cancer
+Parry-Romberg Syndrome
+Periodontal Resorption
+Salivary Duct Calculus
+Salivary Gland Disease
+Sebaceous Lymphadenoma
+Secretory Otitis Media
+Sensoryneural Deafness
+Stomatognathic Disease
+Teeth Mesial Migration
+Transitional Dentition
+Tuberculosis of Larynx
+Tympanic Calcification
+Vestibular Dysfunction
+Vestibule of the Mouth
+Acquired Nose Deformity
+Apical Alveolar Abscess
+Apical Periodontal Cyst
+Atrophy of Periodontium
+Burning Mouth Syndromes
+Central Origin Vertigos
+Cheilitis Granulomatosa
+Childhood Sleep Bruxism
+Cochlea Spiral Ligament
+Cochlear Nerve Disorder
+Congenital Micrognathia
+Cracked Tooth Syndromes
+Dentin Hypersensitivity
+Dentoalveolar Ankylosis
+Dentofacial Abnormality
+Diseases of Nasopharynx
+Endodontic Inflammation
+External Ear Cartilages
+Familial Tooth Ageneses
+Familial Tooth Agenesis
+Familial Vestibulopathy
+Gingivo-Osseous Atrophy

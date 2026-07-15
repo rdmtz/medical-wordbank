@@ -8,7 +8,6 @@ UCx
 PCN-VK
 TMP-SMX
 Cipro
-Z-Pak
 Zyvox
 Amoxil
 Avelox
@@ -61,21 +60,16 @@ metronidazole
 clarithromycin
 nitrofurantoin
 sulfamethoxazole
-Bell palsy
 Kaposi sarcoma
 Reiter syndrome
 Whipple disease
 Burkitt lymphoma
 Creutzfeldt-Jakob disease
-HIV
 Loa
 Kuru
 Loma
 Raby
 Yaws
-Fungi
-HIV-1
-HIV-2
 Mucor
 Mumps
 Phoma
@@ -96,18 +90,16 @@ Pannus
 Pichia
 Piedra
 Pyuria
-Sepsis
 Taenia
 Vibrio
+Yeasts
 Abscess
 Absidia
-Anthrax
 Aquifex
 Babesia
 Candida
 Cestoda
 Chancre
-Cholera
 Dekkera
 Delftia
 Dickeya
@@ -119,12 +111,9 @@ Erwinia
 Fowlpox
 Frankia
 Gemella
-L Forms
 Lacazia
-Leprosy
 Loiasis
 Lyngbya
-Measles
 Mycosis
 Myiasis
 Necator
@@ -143,7 +132,6 @@ Xylella
 Anabaena
 Azoarcus
 Bacillus
-BK Virus
 Borrelia
 Botulism
 Brucella
@@ -165,7 +153,6 @@ Impetigo
 Inovirus
 Isavirus
 Isospora
-JC Virus
 Kingella
 Kluyvera
 Listeria
@@ -187,8 +174,6 @@ Rhizopus
 Rotifera
 Serratia
 Shigella
-Smallpox
-Syphilis
 Toxocara
 Trachoma
 Vaccinia
@@ -345,9 +330,6 @@ Eurotiales
 Filariasis
 Flavivirus
 Fusariosis
-GB virus A
-GB virus B
-GB virus C
 Geotrichum
 Giardiasis
 Gibberella
@@ -371,7 +353,6 @@ Mannheimia
 Mansonella
 Mardivirus
 Mengovirus
-Meningitis
 Microvirus
 Mobiluncus
 Morganella
@@ -415,7 +396,6 @@ Rhodovulum
 Rickettsia
 Riemerella
 Rinderpest
-Salmonella
 SARS-CoV-2
 Sequivirus
 Setariasis
@@ -481,14 +461,12 @@ Clavibacter
 Clostridium
 Coccidiosis
 Coinfection
-Coronavirus
 Cronobacter
 Cucumovirus
 Cupriavidus
 Cysticercus
 Deinococcus
 Dirofilaria
-DNA Viruses
 Echinostoma
 Echovirus 9
 Endotoxemia
@@ -570,7 +548,6 @@ Rhizoctonia
 Rhodobacter
 Rhodococcus
 Rhodotorula
-RNA Viruses
 Roniviridae
 Roseobacter
 Rubulavirus
@@ -578,7 +555,6 @@ Rudiviridae
 Schistosoma
 Secoviridae
 Selenomonas
-Seoul virus
 Simbu virus
 Sordariales
 Sparganosis
@@ -696,7 +672,6 @@ Leptotrichia
 Liberibacter
 Lung Abscess
 Luteoviridae
-Lyme Disease
 Marburgvirus
 Marinobacter
 Mediterranea
@@ -729,7 +704,6 @@ Planktothrix
 Plectrovirus
 Pleistophora
 Polyomavirus
-Rabies virus
 Respirovirus
 Retroviridae
 Rhabditoidea
@@ -849,7 +823,6 @@ Leptospirosis
 Liver Abscess
 Mamastrovirus
 Marek Disease
-Measles virus
 Mesocestoides
 Mesorhizobium
 Methylococcus
@@ -985,7 +958,6 @@ Picornavirales
 Picornaviridae
 Planctomycetes
 Planococcaceae
-Plum Pox Virus
 Polydnaviridae
 Polymenophorea
 Polyomaviridae
@@ -998,3 +970,31 @@ Rhinosinusitis
 Rhizobium etli
 Rhodocyclaceae
 Rhodomicrobium
+Rhodospirillum
+Rickettsiaceae
+Scopulariopsis
+Spirochaetales
+Sporotrichosis
+Staphylococcus
+Superinfection
+Supraglottitis
+Tabes Dorsalis
+Thiotrichaceae
+Trichinellosis
+Trombiculiasis
+Vaccinia virus
+Varicellovirus
+Vibrio mimicus
+Viral Zoonosis
+Wigglesworthia
+Acidaminococcus
+Actinomycetales
+Aggregatibacter
+Alpharetrovirus
+Anaplasmataceae
+Ancylostomiasis
+Angiostrongylus
+Arcanobacterium
+Avihepadnavirus
+Babesia microti
+Bacillus cereus
