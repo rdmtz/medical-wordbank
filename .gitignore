@@ -21,3 +21,7 @@ venv/
 design/
 # Internal QA sampling artifacts.
 output/qa-samples/
+
+# Staged copy of site/ for deploying, and local Workers state
+.public/
+.wrangler/

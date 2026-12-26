@@ -29,9 +29,9 @@ This repo owns the wordbank end to end: pipeline, data, packs, the download page
 licence, docs and deploy. It is **not** part of the staghorn.ai repo and none of
 its files live there.
 
-It shares exactly one thing with Staghorn — **the domain**. The page is served by
-Staghorn's nginx out of its docroot, so `./deploy` writes to a path underneath
-it. That path is the entire coupling. See [DEPLOY.md](DEPLOY.md).
+It shares exactly one thing with Staghorn — **the domain**. A route sends its one
+path there to this project's own Cloudflare Worker, which `./deploy` publishes.
+That path is the entire coupling. See [DEPLOY.md](DEPLOY.md).
 
 ## What it produces
 

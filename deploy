@@ -6,12 +6,11 @@
 #   1. regenerates site/ from the current data (so the page can never ship
 #      counts that disagree with the files it links to),
 #   2. sanity-gates the build (refuses to publish a broken/empty page),
-#   3. rsyncs site/ straight to the server.
+#   3. deploys site/ to its own Cloudflare Worker (staghorn-wordbank).
 #
 # This project is INDEPENDENT of the staghorn.ai repo. It shares exactly one
-# thing with Staghorn: the domain. The page is served out of Staghorn's nginx
-# docroot, so the deploy target path lives under /docker/staghorn/ — that path
-# is the whole of the coupling. Nothing here reads or writes the staghorn.ai
+# thing with Staghorn: the domain. A route sends its one path to this Worker —
+# that path is the whole of the coupling. Nothing here reads or writes the staghorn.ai
 # repo, and staghorn.ai holds none of this project's files.
 #
 # See DEPLOY.md for the details and the failure modes.
@@ -19,10 +18,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-REMOTE="root@31.97.13.197"
-# The live docroot is shared with Staghorn's own site and with POPper. We only
-# ever write our own subdirectory.
-DOCROOT="/docker/staghorn/site/treasure/medical-wordbank-for-wispr/"
+SLUG="treasure/medical-wordbank-for-wispr"
 
 echo "· rebuilding site/ from current data"
 python3 pipeline/build_site.py
@@ -41,9 +37,9 @@ fi
 echo "· gate passed ($PACKS packs)"
 
 # --- publish ----------------------------------------------------------------
-# --delete IS correct here: we own this directory exclusively, and stale packs
-# from an older build must not linger. It is scoped to our own subdirectory, so
-# it can never touch Staghorn's homepage or POPper.
-rsync -av --delete site/ "$REMOTE:$DOCROOT"
+# A fresh staging copy each time, so stale packs from an older build never linger.
+rm -rf .public && mkdir -p ".public/$SLUG"
+cp -R site/. ".public/$SLUG/"
+npx --yes wrangler@4 deploy
 
-echo "✓ live at https://staghorn.ai/treasure/medical-wordbank-for-wispr/"
+echo "✓ live at https://staghorn.ai/$SLUG/"

@@ -47,12 +47,6 @@ Every CSV obeys Wispr's import limits: **≤1,000 rows, ≤3 MB, ≤60 chars per
 single column, no header, UTF-8. Terms inside each pack are ordered by priority,
 so importing only part 1 still gets the most valuable terms.
 
-## No nginx config needed
-
-Unlike `/treasure/POPper/` (which needs a case-insensitivity block in
-`deploy/default.conf`), this slug is **all-lowercase**, so stock `location /` plus
-the `index` directive serve it. Nothing to add.
-
 ## Licensing
 
 The compilation is **CC BY 4.0**; the underlying terminologies (NLM MeSH, CDC,
