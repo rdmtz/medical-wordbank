@@ -40,6 +40,7 @@ echo "· gate passed ($PACKS packs)"
 # A fresh staging copy each time, so stale packs from an older build never linger.
 rm -rf .public && mkdir -p ".public/$SLUG"
 cp -R site/. ".public/$SLUG/"
+cp _headers .public/_headers  # security headers, applied by Cloudflare
 npx --yes wrangler@4 deploy
 
 echo "✓ live at https://staghorn.ai/$SLUG/"
