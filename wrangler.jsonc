@@ -4,10 +4,9 @@
   "name": "staghorn-wordbank",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
-  "assets": { "directory": "./.public" }
-  // At the DNS switch, once staghorn.ai is a zone in this account, add:
-  // "routes": [
-  //   { "pattern": "staghorn.ai/treasure/medical-wordbank-for-wispr*", "zone_name": "staghorn.ai" },
-  //   { "pattern": "www.staghorn.ai/treasure/medical-wordbank-for-wispr*", "zone_name": "staghorn.ai" }
-  // ]
+  "assets": { "directory": "./.public" },
+  "routes": [
+    { "pattern": "staghorn.ai/treasure/medical-wordbank-for-wispr*", "zone_name": "staghorn.ai" },
+    { "pattern": "www.staghorn.ai/treasure/medical-wordbank-for-wispr*", "zone_name": "staghorn.ai" }
+  ]
 }
